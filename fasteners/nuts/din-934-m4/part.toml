@@ -1,0 +1,48 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "din-934-m4"
+description = "Hex nut DIN 934 M4"
+manufacturer = "DIN 934 (generated)"
+mpn = "DIN 934 M4"
+category = "fastener"
+subcategory = "nuts"
+tags = ["a2", "belmetric", "din 934", "fastener", "generated", "m4", "nuts", "stainless"]
+source = "generated from the DIN 934 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the bore is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/hex-nut-a2-stainless-din-934/"
+
+[model]
+file = "din-934-m4.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "din934", size = "M4", pitch = 0.7, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-4.0415, -3.5, 0.0], [4.0415, 3.5, 3.2]]
+size_mm = [8.083, 7.0, 3.2]
+volume_mm3 = 93.655
+sha256 = "38071b79ad650dd0061ff8e5138d32abd016cb409e635906dd9f75db362ee378"
+size_bytes = 46781
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the DIN 934 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "DIN 934"
+size = "M4"
+pitch_mm = 0.7
+height_mm = 3.2
+across_flats_mm = 7.0
+threads = "cosmetic (nominal diameter)"
+materials = "A2-50 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "NR4SS", url = "https://belmetric.com/hex-nut-a2-stainless-din-934/", material = "A2-50 Stainless Steel", finish = "Plain", standard = "DIN 934 (ISO 4032)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pNR4SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/NR4SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/nuts/din-934-a2-m4"]
+collector = "harvest-models/scripts/fasteners.py"

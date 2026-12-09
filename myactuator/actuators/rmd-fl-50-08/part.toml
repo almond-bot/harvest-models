@@ -1,0 +1,87 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-FL-50-08 (Hall)"
+vendor = "myactuator"
+number = "RMD-FL-50-08"
+mpn = "RMD-FL-50-08"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-FL-50 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-fl-50-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FL_50_08_Hall.STEP?v=1757456705"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_FL_50_08_Hall.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FL_50_08_Hall.STEP?v=1757456705"
+sha256 = "a3378d08a0191ce92db66b7958ea1128c0ec68b9f25e3c9490efac55fab54919"
+size_bytes = 12764764
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 148
+solids = 148
+assembly = false
+body_names = ["FL-50-08-霍尔"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "a3378d08a0191ce92db66b7958ea1128c0ec68b9f25e3c9490efac55fab54919"
+loads_in_ocp = true
+triangles = 36875
+volume_mm3 = 18365.056
+bbox_mm = [[-25.0, -62.773, -7.65], [25.0, 26.106, 22.087]]
+size_mm = [50.0, 88.879, 29.737]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-50-08-INSTALLATION_DRAWING.pdf?v=1751472829", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-50-15-INSTALLATION_DRAWING.pdf?v=1751472829", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Motor_Assembly_Drawing.pdf?v=1751436799"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-FL-50-08"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FL_50_08_Hall.STEP?v=1757456705"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FL_50_08_Hall.STEP?v=1757456705"
+source_page = "https://aifitlab.com/products/myactuator-rmd-fl-50-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Motor"]
+
+[specs]
+voltage = "48V"
+rated_speed = "3800RPM / 5200RPM"
+rated_torque = "0.51N.m / 0.3N.m"
+rated_current = "4.3A(rms) / 3.9A(rms)"
+peak_torque = "1.5N.m / 0.96N.m"
+peak_current = "12.9A(rms) / 12.48A(rms)"
+mass = "0.16Kg / 0.12Kg"
+
+[specs_raw]
+Model = "RMD-FL-50-15 / RMD-FL-50-08"
+"Input Voltage" = "48V"
+"No-Load Current" = "0.38A / 0.35A"
+"Rated Speed" = "3800RPM / 5200RPM"
+"Rated Torque" = "0.51N.m / 0.3N.m"
+"Rated Power" = "203W / 163W"
+"Rated Current" = "4.3A(rms) / 3.9A(rms)"
+"Peak Torque" = "1.5N.m / 0.96N.m"
+"Peak Current" = "12.9A(rms) / 12.48A(rms)"
+Efficiency = ">81% / >83%"
+"Motor Back-EMF Constant" = "8.12Vdc/Krpm / 5.37Vdc/Krpm"
+"Module Torque Constant" = "0.12N.m/A / 0.08N.m/A"
+"Motor Phase Resistance" = "0.7Ω / 0.62Ω"
+"Motor Phase Inductance" = "0.47mH / 0.43mH"
+"Pole Pair" = "10"
+"3 Phase Connection" = "Y"
+"Encoder/Sensor Type" = "Hall+INC"
+Weight = "0.16Kg / 0.12Kg"
+"Insulation Grade" = "F"

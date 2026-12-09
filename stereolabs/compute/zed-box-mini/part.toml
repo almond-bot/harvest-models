@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED Box Mini (with Wi-Fi and fan)"
+vendor = "stereolabs"
+number = "ZED Box Mini (with Wi-Fi and fan)"
+mpn = "ZED Box Mini (with Wi-Fi and fan)"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED Box Mini (with Wi-Fi and fan) (Embedded PC)"
+category = "compute"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box-mini/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/55ca1dd6963900107c748407d0c2de1d166b3784.step/ZED%20Box%20Mini%20Wifi%20with%20fan.step"
+subcategory = "compute"
+
+[model]
+file = "ZED Box Mini Wifi with fan.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/55ca1dd6963900107c748407d0c2de1d166b3784.step/ZED%20Box%20Mini%20Wifi%20with%20fan.step"
+sha256 = "2be7c6addc2487543f915d65dee6f65850929409d2691f750c5fae65208ad2fa"
+size_bytes = 32987621
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 194
+solids = 168
+assembly = true
+body_names = ["Configuration 1", "240726 - ZED StreamerBox - Heatsink", "ZED streamer Box - PCB spacer", "PCB", "Board", "Open CASCADE STEP translator 7.5 5.1.1", "J501", "c-2309413-1-1-3d", "MH701", "MH700", "Download_STEP_9774065151 (rev1)", "J2003", "S2B-XH-A", "SxB-XH-A_2", "pin^SxB-XH-A ass_bent", "MH1700", "MH1600", "Download_STP_9774025151R_rev1", "J1400", "1332071", "CUC-HDMI-J1ST-AH_HAF-SMD", "J800", "CUI_DEVICES_TBP01R1W-508-02GR", "SW1801", "PTS645VN13SMTR92LFS", "SW1800", "PTS645VN13SMTR92LFS_1", "PTS645VN13SMTR92LFS_PART1", "J2002", "J2001", "CUI_DEVICES_TBP02R1W-381-03BE", "J2000", "61201021721_Download_STP_61201021721_rev1", "61201021621", "6120xx21721_PIN", "6120xx21721_PIN_LONGUE", "J1800", "10103594", "J1700", "6274159824", "J1600", "6274159024", "J1500", "SI-51009-F", "J1300", "0484050003", "Open CASCADE STEP translator 7.5 5.236.1.1", "Open CASCADE STEP translator 7.5 5.236.1.2", "J1201", "J1200"]
+authoring_tool = "Autodesk Translation Framework v13.20.0.188"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }"
+thumbnail_sha256 = "2be7c6addc2487543f915d65dee6f65850929409d2691f750c5fae65208ad2fa"
+loads_in_ocp = true
+triangles = 268739
+volume_mm3 = 196084.021
+bbox_mm = [[-51.8, 3.5, -0.4], [51.98, 57.1, 152.75]]
+size_mm = [103.78, 53.6, 153.15]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/2ac21aa8bbe9db2a0f5f07d5ce89d3ad502bdf1f.pdf/ZED Box Mini Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED Box Mini (with Wi-Fi and fan)"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/55ca1dd6963900107c748407d0c2de1d166b3784.step/ZED%20Box%20Mini%20Wifi%20with%20fan.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/55ca1dd6963900107c748407d0c2de1d166b3784.step/ZED%20Box%20Mini%20Wifi%20with%20fan.step"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box-mini/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "compute"]
+
+[specs]
+dimensions = "110 x 155 x 42mm"
+mass = "600 g"
+product_range = "Embedded PC"

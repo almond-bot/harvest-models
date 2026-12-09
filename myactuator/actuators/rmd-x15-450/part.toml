@@ -1,0 +1,104 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X15-450"
+vendor = "myactuator"
+number = "RMD-X15-450"
+mpn = "RMD-X15-450"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X15-450 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x15-450-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X15_450.STEP?v=1757516221"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_X15_450.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X15_450.STEP?v=1757516221"
+sha256 = "7bbcfa4b6fe9049fe083de7fe5f01c105fadeccb8aa8f0539613b986a6248f1b"
+size_bytes = 4290504
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 6
+solids = 6
+assembly = true
+body_names = ["8MT.034.013-V1_Default<按加工>", "8MT.013.033-V1_Default<按加工>", "XMT.105.016-V1_Default<按加工>", "1MT.054.008-V1", "XMT.106.007-V1_Default<按加工>", "XMT.105.024-V1_Default<按加工>", "8MT.013.043-V1_Default<按加工>"]
+authoring_tool = "SolidWorks 2020"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "7bbcfa4b6fe9049fe083de7fe5f01c105fadeccb8aa8f0539613b986a6248f1b"
+loads_in_ocp = true
+triangles = 56496
+volume_mm3 = 356406.766
+bbox_mm = [[-82.996, 3.0, -82.907], [82.996, 93.0, 82.907]]
+size_mm = [165.992, 90.0, 165.814]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X15-450_Interface_Description.pdf?v=1755678996", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X15-450_Structure_diagram.pdf?v=1755678996", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X12-320_Structure_diagram.pdf?v=1755672929"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X15-450"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X15_450.STEP?v=1757516221"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X15_450.STEP?v=1757516221"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x15-450-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "20.25"
+voltage = "72V"
+no_load_speed = "108RPM"
+rated_speed = "98RPM"
+rated_torque = "145N.m"
+rated_current = "25A(rms)"
+peak_torque = "450N.m"
+peak_current = "69.2A(rms)"
+backlash = "10Arcmin"
+output_bearing = "Crossed Roller Bearings"
+encoder = "Dual Encoder ABS-17BIT(Input)/17BIT (Output)"
+interface = "CAN BUS/EtherCAT"
+mass = "3.5Kg"
+
+[specs_raw]
+"Gear Ratio" = "20.25"
+"Input Voltage" = "72V"
+"No Load Speed" = "108RPM"
+"No-Load Input Current" = "3.5A"
+"Rated Speed" = "98RPM"
+"Rated Torque" = "145N.m"
+"Rated Output Power" = "1480W"
+"Rated Phase Current" = "25A(rms)"
+"Peak Torque" = "450N.m"
+"Peak Phase Current" = "69.2A(rms)"
+Efficiency = "82.4%"
+"Motor Back-EMF Constant" = "29.9Vdc/Krpm"
+"Module Torque Constant" = "5.8N.m/A"
+"Motor Phase Resistance" = "0.08Ω"
+"Motor Phase Inductance" = "0.14mH"
+"Pole Pair" = "20"
+"3 Phase Connection" = "Y"
+"Back Drive Torque" = "4N.m"
+Backlash = "10Arcmin"
+"Output Bearing Type" = "Crossed Roller Bearings"
+"Axial Load Suffer" = "5.4KN"
+"Axial Load Stress" = "5.4KN"
+"Radial Load" = "6KN"
+Inertia = "31.6Kg.cm²"
+"Encoder Type & Interface" = "Dual Encoder ABS-17BIT(Input)/17BIT (Output)"
+"Control Accuracy" = "<0.01Degree"
+Communication = "CAN BUS/EtherCAT"
+Weight = "3.5Kg"
+"Insulation Grade" = "F"

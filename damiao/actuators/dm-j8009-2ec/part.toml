@@ -1,0 +1,98 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J8009-2EC"
+vendor = "damiao"
+number = "DM-J8009-2EC"
+mpn = "DM-J8009-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J8009-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j8009-2ec-servo-motor"
+source = "https://gitee.com/kit-miao/DM-J8009-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/dm8009-20240822.stp"
+subcategory = "actuators"
+
+[model]
+file = "dm8009-20240822.stp"
+url = "https://gitee.com/kit-miao/DM-J8009-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/dm8009-20240822.stp"
+sha256 = "2428ff0a27188c173a43bf13e437dd6ca2940f11e0dd347960915421cddb46dd"
+size_bytes = 3076919
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 3
+solids = 3
+assembly = true
+body_names = ["DM_8116_0001", "DM_8116_0002", "DM80-V3_0-240723", "DM8009-20240201"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "2428ff0a27188c173a43bf13e437dd6ca2940f11e0dd347960915421cddb46dd"
+loads_in_ocp = true
+triangles = 34884
+volume_mm3 = 348346.039
+bbox_mm = [[-49.0, 0.0, -49.0], [49.0, 61.7, 49.0]]
+size_mm = [98.0, 61.7, 98.0]
+thumbnail = ".harvest/preview.png"
+extra_files = ["DM8009 分体输出轴20240117.STEP", "DM8009输出轴端盖0231219.STEP"]
+extra_urls = ["https://gitee.com/kit-miao/DM-J8009-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/DM8009%20%E5%88%86%E4%BD%93%E8%BE%93%E5%87%BA%E8%BD%B420240117.STEP", "https://gitee.com/kit-miao/DM-J8009-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/DM8009%E8%BE%93%E5%87%BA%E8%BD%B4%E7%AB%AF%E7%9B%960231219.STEP"]
+extra_sha256 = ["80dff1f745ac44b0edfa378f3eec7b45018b77fae8ef0a3485a40a261d8f7813", "687585dc3fd7e4b4dd05b3ca95e3a9f684ae6c50a60bc9c47bc770c4873c131d"]
+extra_size_bytes = [455401, 1180112]
+extra_notes = ["split output shaft (分体输出轴), 2024-01-17", "output shaft end cap (输出轴端盖), 2023-12-19"]
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8009-2EC_Gear_Motor_User_Manual_V1.1.pdf?v=1776620181"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J8009-2EC-User_Manual-1-1.pdf?v=1767901068", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J8009_instalation_drawing.pdf?v=1748573276", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-j8009-2ec-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual", "https://gitee.com/kit-miao/DM-J8009-2EC"]
+
+[license]
+license = "DAMIAO proprietary (public materials); downloaded from DAMIAO's Gitee on use, not redistributed"
+attribution = "DAMIAO DM-J8009-2EC"
+model_url = "https://gitee.com/kit-miao/DM-J8009-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/dm8009-20240822.stp"
+terms_url = "https://gitee.com/kit-miao/damiao"
+terms_quote = "No LICENSE file in DAMIAO's public Gitee repositories (repository licence: none). README: 'This repository is DAMIAO's public material entry point' (本仓库是达妙对外资料总入口)."
+redistribution = "unclear"
+distribution = "link-only"
+assessment = "The files are deliberately public ('public materials') but carry no licence, so copyright is reserved. This catalog does not contain the file: it links to DAMIAO's own Gitee repository, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://gitee.com/kit-miao/DM-J8009-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/dm8009-20240822.stp"
+source_page = "https://gitee.com/kit-miao/DM-J8009-2EC"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V (wide-voltage version, supporting power supply of 24V—48V)"
+peak_current = "50A"
+rated_torque = "20 N.M"
+peak_torque = "40 N.M"
+rated_speed = "24V：100rpm 48V：200rpm"
+no_load_speed = "24V：160rpm 48V：320rpm"
+gear_ratio = "9:1"
+outer_diameter = "98mm"
+height = "61.7mm"
+mass = "896g"
+encoder = "14Bit"
+interface = "CAN@1Mbps"
+
+[specs_raw]
+Model = "DM-J8009-2EC"
+"Nominal Voltage" = "24 V (wide-voltage version, supporting power supply of 24V—48V)"
+"Nominal Current" = "20A"
+"Peak Current" = "50A"
+"Nominal Torque" = "20 N.M"
+"Peak Torque" = "40 N.M"
+"Nominal Speed" = "24V：100rpm 48V：200rpm"
+"Max. No-load Speed" = "24V：160rpm 48V：320rpm"
+"Reduction Ratio" = "9:1"
+"Pole Pairs" = "21"
+"Phase Inductance" = "61μH(@25℃)"
+"Phase Resistance" = "0.09Ω(@25℃)"
+"Outer Diameter" = "98mm"
+Height = "61.7mm"
+"Motor Weight" = "896g"
+"Encoder Resolution" = "14Bit"
+"Encoder Quantity" = "2"
+"Encoder Type" = "Single-Turn Magnetic Encoder"
+"Control Interface" = "CAN@1Mbps"
+"Configuration Interface" = "UART@921600bps"

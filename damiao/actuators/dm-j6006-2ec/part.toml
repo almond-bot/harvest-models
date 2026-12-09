@@ -1,0 +1,93 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J6006-2EC"
+vendor = "damiao"
+number = "DM-J6006-2EC"
+mpn = "DM-J6006-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J6006-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j6006-2ec-servo-motor"
+source = "https://gitee.com/kit-miao/DM-J6006-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/DM-J6006-2EC_20240822_1.stp"
+subcategory = "actuators"
+
+[model]
+file = "DM-J6006-2EC_20240822_1.stp"
+url = "https://gitee.com/kit-miao/DM-J6006-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/DM-J6006-2EC_20240822_1.stp"
+sha256 = "7a04a933153f064acd7d9dfe3d19b3f65f72f30bbea9a920e0c724476b033299"
+size_bytes = 2800379
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 2
+solids = 2
+assembly = true
+body_names = ["6210_0001", "DM_6210_3D", "DM-6010-V2_1_1-221020A", "DM_6210_3D_20230507"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "7a04a933153f064acd7d9dfe3d19b3f65f72f30bbea9a920e0c724476b033299"
+loads_in_ocp = true
+triangles = 28827
+volume_mm3 = 118065.629
+bbox_mm = [[-37.894, -1.5, -38.0], [37.894, 35.0, 38.0]]
+size_mm = [75.787, 36.5, 76.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J6006-2EC-User_Manual-1-1.pdf?v=1767901068"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J6006_instalation_drawing.pdf?v=1748577805", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-j6006-2ec-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual", "https://gitee.com/kit-miao/DM-J6006-2EC"]
+
+[license]
+license = "DAMIAO proprietary (public materials); downloaded from DAMIAO's Gitee on use, not redistributed"
+attribution = "DAMIAO DM-J6006-2EC"
+model_url = "https://gitee.com/kit-miao/DM-J6006-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/DM-J6006-2EC_20240822_1.stp"
+terms_url = "https://gitee.com/kit-miao/damiao"
+terms_quote = "No LICENSE file in DAMIAO's public Gitee repositories (repository licence: none). README: 'This repository is DAMIAO's public material entry point' (本仓库是达妙对外资料总入口)."
+redistribution = "unclear"
+distribution = "link-only"
+assessment = "The files are deliberately public ('public materials') but carry no licence, so copyright is reserved. This catalog does not contain the file: it links to DAMIAO's own Gitee repository, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://gitee.com/kit-miao/DM-J6006-2EC/raw/master/3D%E6%A8%A1%E5%9E%8B/DM-J6006-2EC_20240822_1.stp"
+source_page = "https://gitee.com/kit-miao/DM-J6006-2EC"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V (wide-voltage version, supporting power supply of 24V—48V)"
+peak_current = "13A"
+rated_torque = "4 N.M"
+peak_torque = "12 N.M"
+rated_speed = "150rpm"
+no_load_speed = "240rpm"
+gear_ratio = "6:1"
+outer_diameter = "76mm"
+height = "36.5mm"
+mass = "335g"
+encoder = "14Bit"
+interface = "CAN@1Mbps"
+
+[specs_raw]
+Model = "DM-J6006-2EC"
+"Nominal Voltage" = "24 V (wide-voltage version, supporting power supply of 24V—48V)"
+"Nominal Current" = "4A"
+"Peak Current" = "13A"
+"Nominal Torque" = "4 N.M"
+"Peak Torque" = "12 N.M"
+"Nominal Speed" = "150rpm"
+"Max. No-load Speed" = "240rpm"
+"Reduction Ratio" = "6:1"
+"Pole Pairs" = "14"
+"Phase Inductance" = "305μH(25℃)"
+"Phase Resistance" = "0.33Ω(25℃)"
+"Outer Diameter" = "76mm"
+Height = "36.5mm"
+"Motor Weight" = "335g"
+"Encoder Resolution" = "14Bit"
+"Encoder Quantity" = "2"
+"Encoder Type" = "Single-Turn Magnetic Encoder"
+"Control Interface" = "CAN@1Mbps"
+"Configuration Interface" = "UART@921600bps"

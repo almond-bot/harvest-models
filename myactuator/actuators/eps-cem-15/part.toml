@@ -1,0 +1,95 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator EPS-CEM-15"
+vendor = "myactuator"
+number = "EPS-CEM-15"
+mpn = "EPS-CEM-15"
+manufacturer = "MyActuator"
+description = "MyActuator EPS-CEM-15 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-eps-cem-15-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_EPS_CEM_15.step?v=1757256723"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_EPS_CEM_15.step"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_EPS_CEM_15.step?v=1757256723"
+sha256 = "11bf10a0ed301d976b297c73359abf0dc0a6c8124a9117ad7ebe7a87b8605c28"
+size_bytes = 2690174
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 0
+assembly = false
+body_names = ["CEM-15"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "11bf10a0ed301d976b297c73359abf0dc0a6c8124a9117ad7ebe7a87b8605c28"
+loads_in_ocp = true
+triangles = 26474
+bbox_mm = [[-35.0, -11.5, -34.973], [35.0, 64.816, 34.973]]
+size_mm = [70.0, 76.316, 69.946]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_EPS-CEM-15-E-N_Motor_installation_drawing.pdf?v=1755672701"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator EPS-CEM-15"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_EPS_CEM_15.step?v=1757256723"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_EPS_CEM_15.step?v=1757256723"
+source_page = "https://aifitlab.com/products/myactuator-eps-cem-15-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "1:30"
+voltage = "48V"
+no_load_speed = "170RPM"
+rated_speed = "140RPM"
+rated_torque = "9N·m"
+peak_torque = "15N·m"
+peak_current = "6.5A"
+backlash = "<5arcmin"
+encoder = "ABS+17bit (Input) / 17bit (Output)"
+interface = "CAN BUS & EtherCAT"
+mass = "0.81kg"
+
+[specs_raw]
+"Gear Ratio" = "1:30"
+"Nominal Voltage" = "48V"
+"No-load Speed" = "170RPM"
+"Nominal Speed" = "140RPM"
+"Nominal Torque" = "9N·m"
+"Nominal Output Power" = "132W"
+"Nominal Phase Current" = "2.3A"
+"Peak Torque" = "15N·m"
+"Peak Phase Current" = "6.5A"
+"Motor Back EMF Constant" = "5.58Vdc/Krpm"
+"Module Torque Constant" = "2.4N·m/A"
+"Motor Winding Resistance" = "0.62Ω"
+"Motor Winding Inductance" = "0.43mH"
+"Number of Pole Pairs" = "10 pairs"
+"Wiring Method" = "Y"
+Backlash = "<5arcmin"
+"Max Axial Load" = "1kN"
+"Max Radial Load" = "2kN"
+"Moment of Inertia" = "0.7kg·cm²"
+"Encoder Type" = "ABS+17bit (Input) / 17bit (Output)"
+"Repeat Positioning Accuracy" = "<0.01°"
+"Communication Protocol" = "CAN BUS & EtherCAT"
+Weight = "0.81kg"
+"Insulation Class" = "F"

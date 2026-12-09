@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED Link Duo"
+vendor = "stereolabs"
+number = "ZED Link Duo"
+mpn = "ZED Link Duo"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED Link Duo (Capture Card)"
+category = "electronics"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-link-capture-card/gmsl2/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/27043197ac4215ebb9dc34ad9a628852a79af040.step/%5BZEDLink%5D%20ZEDLink%20Duo%20Rev1.step"
+subcategory = "capture-cards"
+
+[model]
+file = "[ZEDLink] ZEDLink Duo Rev1.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/27043197ac4215ebb9dc34ad9a628852a79af040.step/%5BZEDLink%5D%20ZEDLink%20Duo%20Rev1.step"
+sha256 = "575fd870b199e51686cc57b95ead1b70fef157f8397813bf4b05e19b10f0cb7d"
+size_bytes = 7059568
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 24
+solids = 21
+assembly = true
+body_names = ["Capture card GMSL", "E3653_A03_ALLEGRO_PCB", "CUI_DEVICES_PJ-082BH_ASM", "CUI_DEVICES_PJ-082BH_1_ASM", "PJ-082BH3-2-1-SOLID1", "PJ-082BH8-2-1-SOLID1", "PJ-082BH1-2-1-SOLID1", "PJ-082BH2-2-1-SOLID1", "PJ-082BH10-2-1-SOLID1", "PJ-082BH11-2-1-SOLID1", "PJ-082BH6-2-1-SOLID1", "PJ-082BH7-2-1-SOLID1", "PJ-082BH5-2-1-SOLID1", "PJ-082BH12-2-1-SOLID1", "PJ-082BH9-2-1-SOLID1", "PJ-082BH4-2-1-SOLID1", "C-1-1734248-5-E-3D", "TSM-105-01-T-DV_ASM", "TSM-105-01-T-DV_1_ASM", "T-1S6-16_-01-5-DV_", "TSM-105-01-DV_BODY", "C-1-2304168-9-B-3D", "QTH-060-04-H-D-A-TR", "LTQTH-060-04-H-D-A_lower_terminal", "T-1G1-04_imp", "T-1S60-04(-060-04-D)_pin", "TQTH-060-04-H-D-A-TR_terminal"]
+authoring_tool = "Autodesk Translation Framework v12.4.0.73"
+schema = "AUTOMOTIVE_DESIGN { 1 0 10303 214 3 1 1 }"
+thumbnail_sha256 = "575fd870b199e51686cc57b95ead1b70fef157f8397813bf4b05e19b10f0cb7d"
+loads_in_ocp = true
+triangles = 63435
+volume_mm3 = 8970.169
+bbox_mm = [[-19.6, -53.885, -15.639], [19.6, 40.735, 13.449]]
+size_mm = [39.2, 94.62, 29.089]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/917f28656b640bfdb4d056294e9aad9ad5fc77be.pdf/ZED Link Capture Card Duo - Datasheet - V1.3 - 2026-09-08.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED Link Duo"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/27043197ac4215ebb9dc34ad9a628852a79af040.step/%5BZEDLink%5D%20ZEDLink%20Duo%20Rev1.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/27043197ac4215ebb9dc34ad9a628852a79af040.step/%5BZEDLink%5D%20ZEDLink%20Duo%20Rev1.step"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-link-capture-card/gmsl2/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "capture-cards"]
+
+[specs]
+dimensions = "95mm x 39mm x 30mm3.74\" x 1.54\" x 1.18\""
+mass = "35 g"
+product_range = "Capture Card"

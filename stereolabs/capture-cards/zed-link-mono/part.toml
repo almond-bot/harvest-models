@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED Link Mono"
+vendor = "stereolabs"
+number = "ZED Link Mono"
+mpn = "ZED Link Mono"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED Link Mono (Capture Card)"
+category = "electronics"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-link-capture-card/gmsl2/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/b9714121b4ee7e8c6fd66f28064a2670957a2509.step/%5BZEDLink%5D%20ZEDLink%20Mono%20Rev1.step"
+subcategory = "capture-cards"
+
+[model]
+file = "[ZEDLink] ZEDLink Mono Rev1.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/b9714121b4ee7e8c6fd66f28064a2670957a2509.step/%5BZEDLink%5D%20ZEDLink%20Mono%20Rev1.step"
+sha256 = "87e8e90bc1b0d18ebf931f907666f075e689465774aa9fe800548fb7027beddf"
+size_bytes = 1271030
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 4
+solids = 4
+assembly = true
+body_names = ["SL ZED LINK SINGLE V1.0_STP_20240204", "sl zed link single v1.020240131", "sl zed link single v1.020240131_1", "1237161600", "SWR201-NRTN-S02-SA-WH", "87759-0674"]
+authoring_tool = "Autodesk Translation Framework v13.20.0.188"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }"
+thumbnail_sha256 = "87e8e90bc1b0d18ebf931f907666f075e689465774aa9fe800548fb7027beddf"
+loads_in_ocp = true
+triangles = 33930
+volume_mm3 = 2041.451
+bbox_mm = [[-194.171, -109.836, 665.292], [-166.171, -66.286, 675.292]]
+size_mm = [28.0, 43.55, 10.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/ed099edda155c7882917611604571e0d5ea14cfb.pdf/ZED Link Capture Card Mono - Datasheet - V1.2 - 2026-09-08.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED Link Mono"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/b9714121b4ee7e8c6fd66f28064a2670957a2509.step/%5BZEDLink%5D%20ZEDLink%20Mono%20Rev1.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/b9714121b4ee7e8c6fd66f28064a2670957a2509.step/%5BZEDLink%5D%20ZEDLink%20Mono%20Rev1.step"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-link-capture-card/gmsl2/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "capture-cards"]
+
+[specs]
+dimensions = "28mm x 43.6mm x 12.3mm0.98\" x 1.72\" x 0.48\""
+mass = "25 g"
+product_range = "Capture Card"

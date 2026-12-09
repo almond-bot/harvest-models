@@ -1,0 +1,58 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED R Max HDR - Wide lens"
+vendor = "stereolabs"
+number = "ZED R Max HDR - Wide lens"
+mpn = "ZED R Max HDR - Wide lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED R Max HDR - Wide lens (Stereo Camera)"
+category = "camera"
+product_url = "https://www.stereolabs.com/en-us/3dmodels"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/8a36b2739a5a1dba31b10260e8dfcb56ed6b59b7.step/ZED R Max HDR - Wide lens.step"
+subcategory = "stereo-cameras"
+
+[model]
+file = "ZED R Max HDR - Wide lens.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/8a36b2739a5a1dba31b10260e8dfcb56ed6b59b7.step/ZED R Max HDR - Wide lens.step"
+sha256 = "55687a000443d8b47683f8e9c69a6e8723579e91642a0569d8172d220a0d1a74"
+size_bytes = 5747435
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 3
+solids = 2
+assembly = true
+body_names = ["ZED R Max HDR - Wide lens", "ZED R Max HDR", "Field of View"]
+authoring_tool = "FreeCAD"
+schema = "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }"
+thumbnail_sha256 = "55687a000443d8b47683f8e9c69a6e8723579e91642a0569d8172d220a0d1a74"
+loads_in_ocp = true
+triangles = 65057
+volume_mm3 = 472059.551
+bbox_mm = [[-112.06, -30.168, -28.972], [130.268, 49.867, 46.528]]
+size_mm = [242.329, 80.035, 75.5]
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED R Max HDR - Wide lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/8a36b2739a5a1dba31b10260e8dfcb56ed6b59b7.step/ZED R Max HDR - Wide lens.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/8a36b2739a5a1dba31b10260e8dfcb56ed6b59b7.step/ZED R Max HDR - Wide lens.step"
+source_page = "https://www.stereolabs.com/en-us/3dmodels"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "stereo-cameras"]
+
+[specs]
+dimensions = "230.5mm x 45.0mm x 41.2mm"
+mass = "853g"
+product_range = "Stereo Camera"

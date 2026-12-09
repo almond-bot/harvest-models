@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED R HDR - Wide lens"
+vendor = "stereolabs"
+number = "ZED R HDR - Wide lens"
+mpn = "ZED R HDR - Wide lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED R HDR - Wide lens (Stereo Camera)"
+category = "camera"
+product_url = "https://www.stereolabs.com/en-us/3dmodels"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/11d330eb87b7ec948bdb9179f121f6b9e0d1aa8e.step/ZED R HDR - Wide lens.step"
+subcategory = "stereo-cameras"
+
+[model]
+file = "ZED R HDR - Wide lens.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/11d330eb87b7ec948bdb9179f121f6b9e0d1aa8e.step/ZED R HDR - Wide lens.step"
+sha256 = "321e9984dcd5210bc15195e8d1188af42b0918f3c108356643b31cdeb65917d0"
+size_bytes = 5158386
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 3
+solids = 2
+assembly = true
+body_names = ["ZED R HDR - Wide lens", "Field of View"]
+authoring_tool = "FreeCAD"
+schema = "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }"
+thumbnail_sha256 = "321e9984dcd5210bc15195e8d1188af42b0918f3c108356643b31cdeb65917d0"
+loads_in_ocp = true
+triangles = 61688
+volume_mm3 = 382146.956
+bbox_mm = [[-86.56, -30.168, -28.972], [104.768, 49.867, 46.528]]
+size_mm = [191.329, 80.035, 75.5]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/35b3fec3dd2766c168a6e9448bb849319b557caf.pdf/ZED R HDR - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED R HDR - Wide lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/11d330eb87b7ec948bdb9179f121f6b9e0d1aa8e.step/ZED R HDR - Wide lens.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/11d330eb87b7ec948bdb9179f121f6b9e0d1aa8e.step/ZED R HDR - Wide lens.step"
+source_page = "https://www.stereolabs.com/en-us/3dmodels"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "stereo-cameras"]
+
+[specs]
+dimensions = "179.5mm x 45.0mm x 41.2mm"
+mass = "733g"
+product_range = "Stereo Camera"

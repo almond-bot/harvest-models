@@ -1,0 +1,72 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO USB to CAN module"
+vendor = "damiao"
+number = "USB2CAN"
+mpn = "USB2CAN"
+manufacturer = "DAMIAO"
+description = "DAMIAO USB to CAN/CANFD Module"
+category = "electronics"
+product_url = "https://aifitlab.com/products/damiao-usb-to-can-canfd-module"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/damiao_usbcan.step?v=1776153698"
+subcategory = "modules"
+
+[model]
+file = "damiao_usbcan.step"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/damiao_usbcan.step?v=1776153698"
+sha256 = "9ba44bff41e91a0bf1a037f738a227cab8acf3eab1bbffd94b67f9430e89a224"
+size_bytes = 16031351
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 220
+solids = 79
+assembly = true
+body_names = ["PCB", "Board", "Open CASCADE STEP translator 7.5 1.1.1", "R14", "R0402", "6552507920", "Extruded", "R13", "U8", "SO-8", "U7", "sot-23-3-infineon", "R12", "0603_R", "6309242144", "F3", "User Library-MF-FSMF020X_FUSE0603", "F2", "C20", "0603_C", "6552502400", "C19", "C18", "6517451216", "Open CASCADE STEP translator 7.5 1.11.1.1", "Open CASCADE STEP translator 7.5 1.11.1.2", "Open CASCADE STEP translator 7.5 1.11.1.3", "C17", "6517444176", "Open CASCADE STEP translator 7.5 1.12.1.1", "Open CASCADE STEP translator 7.5 1.12.1.2", "Open CASCADE STEP translator 7.5 1.12.1.3", "C16", "P2", "DSIC01LSGET", "3D_PCB1_2023-07-02 (2).step", "SW1.step", "SW-SMD_DSIC01LSGET.step", "SOLID.step", "C15", "D2", "User Library-powerdi123", "D1", "User Library-V1812HD", "K_X_F6rper_1", "Anschl_X_FCsse_1", "R11", "R10", "L1", "ACT1210-510-2P-TL00"]
+authoring_tool = "Open CASCADE 7.5"
+schema = "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }"
+thumbnail_sha256 = "9ba44bff41e91a0bf1a037f738a227cab8acf3eab1bbffd94b67f9430e89a224"
+loads_in_ocp = true
+triangles = 127756
+volume_mm3 = 1945.931
+bbox_mm = [[-25.527, -40.877, -1.6], [22.573, -22.877, 4.399]]
+size_mm = [48.1, 18.0, 5.999]
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO USB2CAN"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/damiao_usbcan.step?v=1776153698"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/damiao_usbcan.step?v=1776153698"
+source_page = "https://aifitlab.com/products/damiao-usb-to-can-canfd-module"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "modules"]
+
+[specs_raw]
+"USB to CANFD module" = "1"
+"Power cable: Type-C data cable" = "1"
+"Debug serial cable: GH1.25 connecting cable – 3-pin (opposite-side, 300mm)" = "1"
+"Debug CAN cable: GH1.25 connecting cable – 2-pin (opposite-side, 300mm)" = "1"
+"USB to TTL" = "Supports"
+"SDK for secondary development" = "Supports"
+SocketCAN = "Supports"
+"CAN FD" = "Supports"
+"Baud rate from 1000 to 5 KBPS" = "Supports"
+"MIT motor debugging" = "Supports"
+"USB to UART function" = "Supports"
+"Compact size" = "39*18mm"
+"USB to 4-channel CAN FD" = "Supports"
+"ECAT to 4-channel CAN FD" = "Supports"
+"Gigabit Ethernet to 4-channel CAN FD" = "Supports"
+"UDP to SocketCAN" = "Supports"

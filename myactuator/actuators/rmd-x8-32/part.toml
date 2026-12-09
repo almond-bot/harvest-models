@@ -1,0 +1,103 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X8-32"
+vendor = "myactuator"
+number = "RMD-X8-32"
+mpn = "RMD-X8-32"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X8-32 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x8-32-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_32.STEP?v=1757517003"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_X8_32.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_32.STEP?v=1757517003"
+sha256 = "a02182922fc5a4f961ecd321a80d3ddc302017cdd1a963d2fd99021e5e2725e7"
+size_bytes = 6386606
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 65
+solids = 13
+assembly = true
+body_names = ["XMT.109.013_Default<按加工>", "铁芯 6210", "6801-2Z P5  D12xD21x5_Default<按加工>", "8MT.034.031_Default<按加工>", "磁铁D9X3", "8MT.013.101-V1", "销钉D4X15", "内六角圆柱头螺丝 M4_M4x14  12.9级黑", "XMT.102.012_Default<按加工>", "6709-2Z P5  D45xD55x6_Default<按加工>", "686-2Z P5  D6xD13x5_Default<按加工>", "RMD-X8-P9-30-R", "内六角沉头螺丝 M3_M3x6  12.9级黑", "8MT.391.016"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "a02182922fc5a4f961ecd321a80d3ddc302017cdd1a963d2fd99021e5e2725e7"
+loads_in_ocp = true
+triangles = 58694
+volume_mm3 = 80590.619
+bbox_mm = [[-48.0, -3.8, -48.0], [48.0, 37.4, 47.994]]
+size_mm = [96.0, 41.2, 95.994]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-X8-32-Information.pdf?v=1756986006"
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X8-32"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_32.STEP?v=1757517003"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_32.STEP?v=1757517003"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x8-32-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "9"
+voltage = "24V"
+no_load_speed = "277RPM"
+rated_speed = "244RPM"
+rated_torque = "8N.m"
+rated_current = "6.2A(rms)"
+peak_torque = "32N.m"
+peak_current = "30A(rms)"
+backlash = "8Arcmin"
+output_bearing = "Deep Groove Ball Bearings"
+encoder = "Single Encoder ABS-18BIT"
+interface = "RS485"
+mass = "0.55Kg"
+
+[specs_raw]
+"Gear Ratio" = "9"
+"Input Voltage" = "24V"
+"No Load Speed" = "277RPM"
+"No-Load Input Current" = "0.9A"
+"Rated Speed" = "244RPM"
+"Rated Torque" = "8N.m"
+"Rated Output Power" = "204W"
+"Rated Phase Current" = "6.2A(rms)"
+"Peak Torque" = "32N.m"
+"Peak Phase Current" = "30A(rms)"
+Efficiency = "82%"
+"Motor Back-EMF Constant" = "10.9Vdc/Krpm"
+"Module Torque Constant" = "1.3N.m/A"
+"Motor Phase Resistance" = "0.13Ω"
+"Motor Phase Inductance" = "0.081mH"
+"Pole Pair" = "21"
+"3 Phase Connection" = "Δ"
+"Back Drive Torque" = "0.8N.m"
+Backlash = "8Arcmin"
+"Output Bearing Type" = "Deep Groove Ball Bearings"
+"Axial Load Suffer" = "0.6KN"
+"Axial Load Stress" = "0.6KN"
+"Radial Load" = "2KN"
+Inertia = "1.43Kg.cm²"
+"Encoder Type & Interface" = "Single Encoder ABS-18BIT"
+"Control Accuracy" = "<0.01Degree"
+Communication = "RS485"
+Weight = "0.55Kg"
+"Insulation Grade" = "F"

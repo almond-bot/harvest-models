@@ -1,0 +1,66 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED 2i"
+vendor = "stereolabs"
+number = "ZED 2i"
+mpn = "ZED 2i"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED 2i (Stereo Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zed/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/1eae249387d9bde53972abbe470483024c31c6fb.step/ZED2i.step"
+subcategory = "stereo-cameras"
+
+[model]
+file = "ZED2i.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/1eae249387d9bde53972abbe470483024c31c6fb.step/ZED2i.step"
+sha256 = "63355c9d0856cf45fc6e49840ac589e80f4587e38ddf6b6b3144ec9fa279e14a"
+size_bytes = 3681669
+format = "step"
+units = "m"
+units_declared = true
+bodies = 9
+solids = 7
+assembly = true
+body_names = ["ZED 2i Narrow", "Front case - ZED 2i", "Rear case - ZED 2i", "Camera Component - Body - ZED 2i - 4.6mm - Cover", "Board & connector ZED 2i <1>", "USB Type C Port", "Board (1) <1>", "Right Lens Holder", "Narrow lens <2>", "DSL958R-650-F2.0 -光锥图", "Narrow lens 4.6mm", "Narrow lens <1>", "PCB ZED2i"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.216"
+schema = "AUTOMOTIVE_DESIGN {1 0 10303 214 3 1 1}"
+thumbnail_sha256 = "63355c9d0856cf45fc6e49840ac589e80f4587e38ddf6b6b3144ec9fa279e14a"
+loads_in_ocp = true
+triangles = 39213
+volume_mm3 = 85296.107
+bbox_mm = [[-124.279, -45.51, -8.736], [50.968, 10.208, 21.515]]
+size_mm = [175.247, 55.719, 30.25]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED 2i.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/b913901ae1b0d61eb3dc496ea40eb2b65ef30cf6.step/ZED 2i.step"]
+extra_sha256 = ["8189d0325a88c7b1d986bed46da7f0263a67eb33403e67a8b7ffb40a9ac6513d"]
+extra_size_bytes = [1735509]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/b3b10bc2ff6699917f6eb6253e771b9c33cef890.pdf/ZED 2i - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED 2i"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/1eae249387d9bde53972abbe470483024c31c6fb.step/ZED2i.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/1eae249387d9bde53972abbe470483024c31c6fb.step/ZED2i.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zed/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "stereo-cameras"]
+
+[specs]
+dimensions = "175mm x 30mm x 43 mm"
+mass = "230 g"
+product_range = "Stereo Camera"

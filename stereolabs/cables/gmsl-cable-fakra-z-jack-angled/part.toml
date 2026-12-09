@@ -1,0 +1,59 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "GMSL2 cable connector - FAKRA Z 90° angled jack (female)"
+vendor = "stereolabs"
+number = "GMSL2 cable connector - FAKRA Z 90° angled jack (female)"
+mpn = "GMSL2 cable connector - FAKRA Z 90° angled jack (female)"
+manufacturer = "Stereolabs"
+description = "Stereolabs GMSL2 cable connector - FAKRA Z 90° angled jack (female) (GMSL2 Cable)"
+category = "cable"
+product_url = "https://docs.stereolabs.com/docs/products/accessories/cables/gmsl2-cables"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/f97bda3167d3b4d5a915f1ccde97b15796253d84.step/GMSL%20Cable%20-%20Fakra-Z%20Jack%20angled.STEP"
+subcategory = "cables"
+
+[model]
+file = "GMSL Cable - Fakra-Z Jack angled.STEP"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/f97bda3167d3b4d5a915f1ccde97b15796253d84.step/GMSL%20Cable%20-%20Fakra-Z%20Jack%20angled.STEP"
+sha256 = "3229400faaf527645b01574f1fc19741ddaa50d4edcd663189a51bfd4e6d1e43"
+size_bytes = 3403456
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 8
+solids = 8
+assembly = false
+body_names = ["fakra-Z Jack  angled"]
+authoring_tool = "SolidWorks 2022"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "3229400faaf527645b01574f1fc19741ddaa50d4edcd663189a51bfd4e6d1e43"
+loads_in_ocp = true
+triangles = 9454
+volume_mm3 = 1473.11
+bbox_mm = [[-4.1, -4.95, -13.5], [19.6, 4.75, 9.0]]
+size_mm = [23.7, 9.7, 22.5]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/5e6000357620db56f0ec57cb522b6377880c4790.pdf/GMSL2 Cables - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs GMSL2 cable connector - FAKRA Z 90° angled jack (female)"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/f97bda3167d3b4d5a915f1ccde97b15796253d84.step/GMSL%20Cable%20-%20Fakra-Z%20Jack%20angled.STEP"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/f97bda3167d3b4d5a915f1ccde97b15796253d84.step/GMSL%20Cable%20-%20Fakra-Z%20Jack%20angled.STEP"
+source_page = "https://docs.stereolabs.com/docs/products/accessories/cables/gmsl2-cables"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "cables"]
+
+[specs]
+product_range = "GMSL2 Cable"

@@ -1,0 +1,96 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J10010L-2EC"
+vendor = "damiao"
+number = "DM-J10010L-2EC"
+mpn = "DM-J10010L-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J10010L-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j10010l-2ec-servo-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010L_2EC_Motor.zip?v=1757491133"
+subcategory = "actuators"
+
+[model]
+file = "DAMIAO_DM_J10010L_2EC_Motor.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010L_2EC_Motor.zip?v=1757491133"
+sha256 = "c9df4b76899ec5a236807b730850aad79093ced8f75c1c0446defe10879ed57a"
+size_bytes = 25400688
+archive_member = "DAMIAO_DM_J10010L_2EC_Motor.STEP"
+archive_sha256 = "4f8c06d86480ecc3680b6c95200640783a48763e03029f608ef01cdbbe335bd9"
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 1
+assembly = true
+body_names = ["ZHUTI.stp", "HOUGAI.stp", "dm-j10010l-0730_1", "PCB_1.stp", "dm-j10010l-0730_1.stp"]
+authoring_tool = "SolidWorks 2022"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "c9df4b76899ec5a236807b730850aad79093ced8f75c1c0446defe10879ed57a"
+loads_in_ocp = true
+triangles = 179183
+volume_mm3 = 24237.51
+bbox_mm = [[-60.0, -68.935, -60.0], [60.0, -13.235, 60.0]]
+size_mm = [120.0, 55.7, 120.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J10010L-2EC-User_Manual-1-1.pdf?v=1767901070"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J10010L_instalation_drawing.pdf?v=1748580206", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-j10010l-2ec-v11-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-J10010L-2EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010L_2EC_Motor.zip?v=1757491133"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010L_2EC_Motor.zip?v=1757491133"
+source_page = "https://aifitlab.com/products/damiao-dm-j10010l-2ec-servo-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "48 V (wide-voltage version, supporting power supply of 24V—48V)"
+peak_current = "95A"
+rated_torque = "40 N.M"
+peak_torque = "120 N.M"
+rated_speed = "70rpm@24V 100rpm@48V"
+no_load_speed = "100rpm@24V 200rpm@48V"
+gear_ratio = "10:1"
+outer_diameter = "120mm"
+height = "53mm(Excluding the protruding portion of the positioning pin, protrusion dimensions: Ø3×3mm)"
+mass = "1372g"
+encoder = "14Bit"
+interface = "CAN@1Mbps"
+
+[specs_raw]
+Model = "DM-J10010L-2EC"
+"Nominal Voltage" = "48 V (wide-voltage version, supporting power supply of 24V—48V)"
+"Nominal Current" = "23.5A"
+"Peak Current" = "95A"
+"Nominal Torque" = "40 N.M"
+"Peak Torque" = "120 N.M"
+"Nominal Speed" = "70rpm@24V 100rpm@48V"
+"Max. No-load Speed" = "100rpm@24V 200rpm@48V"
+"Reduction Ratio" = "10:1"
+"Pole Pairs" = "21"
+"Phase Inductance" = "85μH"
+"Phase Resistance" = "0.11Ω"
+"Outer Diameter" = "120mm"
+Height = "53mm(Excluding the protruding portion of the positioning pin, protrusion dimensions: Ø3×3mm)"
+"Motor Weight" = "1372g"
+"Encoder Resolution" = "14Bit"
+"Encoder Quantity" = "2"
+"Encoder Type" = "Single-Turn Magnetic Encoder"
+"Control Interface" = "CAN@1Mbps"
+"Configuration Interface" = "UART@921600bps"

@@ -1,0 +1,66 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED X Nano"
+vendor = "stereolabs"
+number = "ZED X Nano"
+mpn = "ZED X Nano"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED X Nano (Stereo Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zedx/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/a27240eac20ecacc111f2b0949c014cd0618a1f9.step/ZED%20X%20Nano.step"
+subcategory = "stereo-cameras"
+
+[model]
+file = "ZED X Nano.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/a27240eac20ecacc111f2b0949c014cd0618a1f9.step/ZED%20X%20Nano.step"
+sha256 = "e2d9ad81ffe660cf5cba1d06600ef4aaf568f03047dfd206a54ca8c8b58c0b55"
+size_bytes = 3240453
+format = "step"
+units = "m"
+units_declared = true
+bodies = 25
+solids = 15
+assembly = true
+body_names = ["ZED X NANO", "Hexalobular socket cheese head screw M2x5 ISO14580", "Hexalobular socket cheese head screw M2x20 ISO14580", "Camera Component - Body - NANO - Cover", "Camera Component - ZED X - Label - ID", "Camera Component - Lens Holder - NANO", "Camera Component - Body - NANO - Tape", "Camera Component - Lens <1>", "FoV", "Lens", "Image plane", "Camera Component - Lens <2>", "GMSL - Fakra Connector Neutral Type Z <1>", "ZED-XG120-ASM_SMB-JACK-TO-FAKRA-PLUG-ADAPTER v1", "Camera Component - Connector - FAKRA Plug", "Camera Component - Body - NANO - Rear", "Camera Component - Body - NANO - Front"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.212"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }"
+thumbnail_sha256 = "e2d9ad81ffe660cf5cba1d06600ef4aaf568f03047dfd206a54ca8c8b58c0b55"
+loads_in_ocp = true
+triangles = 59930
+volume_mm3 = 5974726.607
+bbox_mm = [[-165.526, -157.022, -81.491], [165.526, 31.3, 111.991]]
+size_mm = [331.053, 188.322, 193.482]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED X Nano-2.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/e991fff0d67eea10454dac95070f1254f5e170da.step/ZED X Nano.step"]
+extra_sha256 = ["7be988547784fd7fa5d767b5d1043547bbf7074b5db5598e335204732c1817cf"]
+extra_size_bytes = [1579980]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/0773533430fb2fb97f9eb9f2e865a4264b93efef.pdf/ZED X Nano - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED X Nano"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/a27240eac20ecacc111f2b0949c014cd0618a1f9.step/ZED%20X%20Nano.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/a27240eac20ecacc111f2b0949c014cd0618a1f9.step/ZED%20X%20Nano.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zedx/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "stereo-cameras"]
+
+[specs]
+dimensions = "42.0mm x 30.5mm x 33.8mm"
+mass = "75g"
+product_range = "Stereo Camera"

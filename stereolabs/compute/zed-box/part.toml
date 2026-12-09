@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED Box"
+vendor = "stereolabs"
+number = "ZED Box"
+mpn = "ZED Box"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED Box (Embedded PC)"
+category = "compute"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/af38895b3621e3aac56de5da6e1bd7d8abccb27a.step/ZED_Box_Orin_NX16.step"
+subcategory = "compute"
+
+[model]
+file = "ZED_Box_Orin_NX16.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/af38895b3621e3aac56de5da6e1bd7d8abccb27a.step/ZED_Box_Orin_NX16.step"
+sha256 = "279c57deb7b2fde34a9678d5235df0fd1a9f3bf3f52768234400cf63f54a936c"
+size_bytes = 8045157
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 83
+solids = 71
+assembly = true
+body_names = ["(Non enregistré)", "[Zed Box Orin NX] Lower case_prt v55", "Capture card GMSL v4", "C-1-2304168-9-B-3D", "[ZEDBox Orin NX] Heatsink_prt v18", "[ZED Box Orin NX] Logo_prt v3", "[ZEDBox Orin NX] GMSL Faceplate V2_prt v7", "Antennes v1", "Vis t阾e plate M2x5 v6", "[ZED Box Orin NX] Antenna plug v4"]
+authoring_tool = "Autodesk Translation Framework v12.4.0.73"
+schema = "AUTOMOTIVE_DESIGN { 1 0 10303 214 3 1 1 }"
+thumbnail_sha256 = "279c57deb7b2fde34a9678d5235df0fd1a9f3bf3f52768234400cf63f54a936c"
+loads_in_ocp = true
+triangles = 131295
+volume_mm3 = 631567.015
+bbox_mm = [[-65.86, -57.326, 0.0], [59.0, 52.86, 71.0]]
+size_mm = [124.86, 110.186, 71.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/c391f6bc6e6fafa47b96d01a3824f4306d1c8a6f.pdf/ZED Box Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED Box"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/af38895b3621e3aac56de5da6e1bd7d8abccb27a.step/ZED_Box_Orin_NX16.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/af38895b3621e3aac56de5da6e1bd7d8abccb27a.step/ZED_Box_Orin_NX16.step"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "compute"]
+
+[specs]
+dimensions = "118mm x 71mm x 94mm"
+mass = "~560 g **"
+product_range = "Embedded PC"

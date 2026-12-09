@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED R GS - Narrow lens"
+vendor = "stereolabs"
+number = "ZED R GS - Narrow lens"
+mpn = "ZED R GS - Narrow lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED R GS - Narrow lens (Stereo Camera)"
+category = "camera"
+product_url = "https://www.stereolabs.com/en-us/3dmodels"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/f5807747173f00bcc793c45c872872bb7e982e30.step/ZED R GS - Narrow lens.step"
+subcategory = "stereo-cameras"
+
+[model]
+file = "ZED R GS - Narrow lens.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/f5807747173f00bcc793c45c872872bb7e982e30.step/ZED R GS - Narrow lens.step"
+sha256 = "5447b347d4d64fc8188ac0864fa19825cb069600337855e8c1de6a177fbec790"
+size_bytes = 5113608
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 1
+assembly = true
+body_names = ["ZED R GS - Narrow lens", "ZED R GS", "Field of View"]
+authoring_tool = "FreeCAD"
+schema = "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }"
+thumbnail_sha256 = "5447b347d4d64fc8188ac0864fa19825cb069600337855e8c1de6a177fbec790"
+loads_in_ocp = true
+triangles = 61112
+volume_mm3 = 347769.762
+bbox_mm = [[-87.098, -5.99, -19.011], [104.23, 75.354, 56.489]]
+size_mm = [191.329, 81.344, 75.5]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/1bd02d7a16c0b2637473d71cdeb51cadbbf3301a.pdf/ZED R GS - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED R GS - Narrow lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/f5807747173f00bcc793c45c872872bb7e982e30.step/ZED R GS - Narrow lens.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/f5807747173f00bcc793c45c872872bb7e982e30.step/ZED R GS - Narrow lens.step"
+source_page = "https://www.stereolabs.com/en-us/3dmodels"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "stereo-cameras"]
+
+[specs]
+dimensions = "179.5mm x 45.0mm x 41.2mm"
+mass = "733g"
+product_range = "Stereo Camera"

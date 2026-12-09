@@ -1,0 +1,5321 @@
+[
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m2x10",
+  "sku": "SB2X10SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   3.5,
+   3.5,
+   11.3
+  ],
+  "belmetric_mm": [
+   3.4,
+   3.4,
+   11.3
+  ],
+  "diff_mm": [
+   0.1,
+   0.1,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.1,
+  "expected_mm": [
+   3.5,
+   3.5,
+   11.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m2x12",
+  "sku": "SB2X12SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   3.5,
+   3.5,
+   13.3
+  ],
+  "belmetric_mm": [
+   3.4,
+   3.4,
+   13.3
+  ],
+  "diff_mm": [
+   0.1,
+   0.1,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.1,
+  "expected_mm": [
+   3.5,
+   3.5,
+   13.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m2x4",
+  "sku": "SB2X4SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   3.5,
+   3.5,
+   5.3
+  ],
+  "belmetric_mm": [
+   3.4,
+   3.4,
+   5.3
+  ],
+  "diff_mm": [
+   0.1,
+   0.1,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.1,
+  "expected_mm": [
+   3.5,
+   3.5,
+   5.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m2x6",
+  "sku": "SB2X6SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   3.5,
+   3.5,
+   7.3
+  ],
+  "belmetric_mm": [
+   3.4,
+   3.4,
+   7.3
+  ],
+  "diff_mm": [
+   0.1,
+   0.1,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.1,
+  "expected_mm": [
+   3.5,
+   3.5,
+   7.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m2x8",
+  "sku": "SB2X8SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   3.5,
+   3.5,
+   9.3
+  ],
+  "belmetric_mm": [
+   3.4,
+   3.4,
+   9.3
+  ],
+  "diff_mm": [
+   0.1,
+   0.1,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.1,
+  "expected_mm": [
+   3.5,
+   3.5,
+   9.3
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m8x16",
+  "sku": "SF8X16SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "belmetric_mm": [
+   15.945,
+   16.0,
+   16.0
+  ],
+  "diff_mm": [
+   0.055,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.055,
+  "expected_mm": [
+   16.0,
+   16.0,
+   16.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m8x20",
+  "sku": "SF8X20SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   16.0,
+   16.0,
+   20.0
+  ],
+  "belmetric_mm": [
+   15.945,
+   16.0,
+   20.0
+  ],
+  "diff_mm": [
+   0.055,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.055,
+  "expected_mm": [
+   16.0,
+   16.0,
+   20.0
+  ]
+ },
+ {
+  "part": "fasteners/washers/iso-7089-m8",
+  "sku": "WF8SS",
+  "standard": "ISO 7089",
+  "belmetric_label": "DIN 125-A (ISO 7089)",
+  "generated_mm": [
+   1.6,
+   16.0,
+   16.0
+  ],
+  "belmetric_mm": [
+   1.6,
+   15.955,
+   16.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.045,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.045,
+  "expected_mm": [
+   1.6,
+   16.0,
+   16.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m6x12",
+  "sku": "SF6X12SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   12.0,
+   12.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   11.959,
+   12.0,
+   12.0
+  ],
+  "diff_mm": [
+   0.041,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.041,
+  "expected_mm": [
+   12.0,
+   12.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m5x10",
+  "sku": "SF5X10SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   10.0
+  ],
+  "belmetric_mm": [
+   9.966,
+   10.0,
+   10.0
+  ],
+  "diff_mm": [
+   0.034,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.034,
+  "expected_mm": [
+   10.0,
+   10.0,
+   10.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m5x12",
+  "sku": "SF5X12SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   9.966,
+   10.0,
+   12.0
+  ],
+  "diff_mm": [
+   0.034,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.034,
+  "expected_mm": [
+   10.0,
+   10.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/washers/iso-7089-m6",
+  "sku": "WF6SS",
+  "standard": "ISO 7089",
+  "belmetric_label": "DIN 125-A (ISO 7089)",
+  "generated_mm": [
+   1.6,
+   12.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   1.6,
+   11.966,
+   12.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.034,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.034,
+  "expected_mm": [
+   1.6,
+   12.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/washers/iso-7089-m5",
+  "sku": "WF5SS",
+  "standard": "ISO 7089",
+  "belmetric_label": "DIN 125-A (ISO 7089)",
+  "generated_mm": [
+   1.0,
+   10.0,
+   10.0
+  ],
+  "belmetric_mm": [
+   1.0,
+   9.972,
+   10.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.028,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.028,
+  "expected_mm": [
+   1.0,
+   10.0,
+   10.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m4x10",
+  "sku": "SF4X10SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   10.0
+  ],
+  "belmetric_mm": [
+   7.973,
+   8.0,
+   10.0
+  ],
+  "diff_mm": [
+   0.027,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.027,
+  "expected_mm": [
+   8.0,
+   8.0,
+   10.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m4x8",
+  "sku": "SF4X8SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   7.973,
+   8.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.027,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.027,
+  "expected_mm": [
+   8.0,
+   8.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/washers/iso-7089-m4",
+  "sku": "WF4SS",
+  "standard": "ISO 7089",
+  "belmetric_label": "DIN 125-A (ISO 7089)",
+  "generated_mm": [
+   0.8,
+   9.0,
+   9.0
+  ],
+  "belmetric_mm": [
+   0.8,
+   8.975,
+   9.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.025,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.025,
+  "expected_mm": [
+   0.8,
+   9.0,
+   9.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m3x6",
+  "sku": "SF3X6SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   5.98,
+   6.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.02,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.02,
+  "expected_mm": [
+   6.0,
+   6.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/washers/iso-7089-m3",
+  "sku": "WF3SS",
+  "standard": "ISO 7089",
+  "belmetric_label": "DIN 125-A (ISO 7089)",
+  "generated_mm": [
+   0.5,
+   7.0,
+   7.0
+  ],
+  "belmetric_mm": [
+   0.5,
+   6.98,
+   7.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.02,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.02,
+  "expected_mm": [
+   0.5,
+   7.0,
+   7.0
+  ]
+ },
+ {
+  "part": "fasteners/washers/iso-7089-m2-5",
+  "sku": "WF2.5SS",
+  "standard": "ISO 7089",
+  "belmetric_label": "DIN 125-A (ISO 7089)",
+  "generated_mm": [
+   0.5,
+   6.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   0.5,
+   5.983,
+   6.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.017,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.017,
+  "expected_mm": [
+   0.5,
+   6.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m6x8",
+  "sku": "SS6X8BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   5.994,
+   6.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.006,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.006,
+  "expected_mm": [
+   6.0,
+   6.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m3x6",
+  "sku": "SS3X6FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   3.0,
+   3.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   2.997,
+   3.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.003,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.003,
+  "expected_mm": [
+   3.0,
+   3.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m6x8",
+  "sku": "SS6X8FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   5.997,
+   6.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.003,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.003,
+  "expected_mm": [
+   6.0,
+   6.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m3x4",
+  "sku": "SS3X4BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   3.0,
+   3.0,
+   4.0
+  ],
+  "belmetric_mm": [
+   2.997,
+   3.0,
+   4.0
+  ],
+  "diff_mm": [
+   0.003,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.003,
+  "expected_mm": [
+   3.0,
+   3.0,
+   4.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m4x8",
+  "sku": "SS4X8FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   4.0,
+   4.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   3.998,
+   4.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.002,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.002,
+  "expected_mm": [
+   4.0,
+   4.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m8x12",
+  "sku": "SS8X12FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   7.998,
+   8.0,
+   12.0
+  ],
+  "diff_mm": [
+   0.002,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.002,
+  "expected_mm": [
+   8.0,
+   8.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m3x6",
+  "sku": "SS3X6BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   3.0,
+   3.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   2.998,
+   3.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.002,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.002,
+  "expected_mm": [
+   3.0,
+   3.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m4x8",
+  "sku": "SS4X8BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   4.0,
+   4.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   3.998,
+   4.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.002,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.002,
+  "expected_mm": [
+   4.0,
+   4.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m3x4",
+  "sku": "SS3X4FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   3.0,
+   3.0,
+   4.0
+  ],
+  "belmetric_mm": [
+   2.999,
+   3.0,
+   4.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   3.0,
+   3.0,
+   4.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m4x4",
+  "sku": "SS4X4FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   4.0,
+   4.0,
+   4.0
+  ],
+  "belmetric_mm": [
+   3.999,
+   4.0,
+   4.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   4.0,
+   4.0,
+   4.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m4x6",
+  "sku": "SS4X6FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   4.0,
+   4.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   3.999,
+   4.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   4.0,
+   4.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m5x5",
+  "sku": "SS5X5FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "belmetric_mm": [
+   4.999,
+   5.0,
+   5.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   5.0,
+   5.0,
+   5.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m5x6",
+  "sku": "SS5X6FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   5.0,
+   5.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   4.999,
+   5.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   5.0,
+   5.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m8x8",
+  "sku": "SS8X8FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   7.999,
+   8.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   8.0,
+   8.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m4x4",
+  "sku": "SS4X4BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   4.0,
+   4.0,
+   4.0
+  ],
+  "belmetric_mm": [
+   3.999,
+   4.0,
+   4.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   4.0,
+   4.0,
+   4.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m5x5",
+  "sku": "SS5X5BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "belmetric_mm": [
+   4.999,
+   5.0,
+   5.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   5.0,
+   5.0,
+   5.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m6x6",
+  "sku": "SS6X6BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   5.999,
+   6.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   6.0,
+   6.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m8x12",
+  "sku": "SS8X12BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   7.999,
+   8.0,
+   12.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   8.0,
+   8.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m8x8",
+  "sku": "SS8X8BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   7.999,
+   8.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.001,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.001,
+  "expected_mm": [
+   8.0,
+   8.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/coupling-nuts/din-6334-m5",
+  "sku": "NLONG5X15SS",
+  "standard": "DIN 6334",
+  "belmetric_label": "DIN 6334",
+  "generated_mm": [
+   8.0,
+   9.238,
+   15.0
+  ],
+  "belmetric_mm": [
+   8.0,
+   9.238,
+   15.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   9.238,
+   15.0
+  ]
+ },
+ {
+  "part": "fasteners/coupling-nuts/din-6334-m6",
+  "sku": "NLONG6X18SS",
+  "standard": "DIN 6334",
+  "belmetric_label": "DIN 6334",
+  "generated_mm": [
+   10.0,
+   11.547,
+   18.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   11.547,
+   18.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   11.547,
+   18.0
+  ]
+ },
+ {
+  "part": "fasteners/coupling-nuts/din-6334-m8",
+  "sku": "NLONG8X24SS",
+  "standard": "DIN 6334",
+  "belmetric_label": "DIN 6334",
+  "generated_mm": [
+   13.0,
+   15.011,
+   24.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   15.011,
+   24.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   15.011,
+   24.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m3x10",
+  "sku": "SF3X10SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   10.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   10.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   10.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m3x12",
+  "sku": "SF3X12SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   12.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m3x16",
+  "sku": "SF3X16SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   16.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   16.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   16.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m3x20",
+  "sku": "SF3X20SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   20.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   20.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   20.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m3x25",
+  "sku": "SF3X25SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   25.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   25.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   25.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m3x8",
+  "sku": "SF3X8SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m4x12",
+  "sku": "SF4X12SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   8.0,
+   8.0,
+   12.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   8.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m4x16",
+  "sku": "SF4X16SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   16.0
+  ],
+  "belmetric_mm": [
+   8.0,
+   8.0,
+   16.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   8.0,
+   16.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m4x20",
+  "sku": "SF4X20SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   20.0
+  ],
+  "belmetric_mm": [
+   8.0,
+   8.0,
+   20.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   8.0,
+   20.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m4x25",
+  "sku": "SF4X25SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   25.0
+  ],
+  "belmetric_mm": [
+   8.0,
+   8.0,
+   25.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   8.0,
+   25.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m4x30",
+  "sku": "SF4X30SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   30.0
+  ],
+  "belmetric_mm": [
+   8.0,
+   8.0,
+   30.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   8.0,
+   30.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m5x16",
+  "sku": "SF5X16SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   16.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   16.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   16.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m5x20",
+  "sku": "SF5X20SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   20.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   20.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   20.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m5x25",
+  "sku": "SF5X25SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   25.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   25.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   25.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m5x30",
+  "sku": "SF5X30SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   30.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   30.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   30.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m6x16",
+  "sku": "SF6X16SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   12.0,
+   12.0,
+   16.0
+  ],
+  "belmetric_mm": [
+   12.0,
+   12.0,
+   16.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   12.0,
+   12.0,
+   16.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m6x20",
+  "sku": "SF6X20SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   12.0,
+   12.0,
+   20.0
+  ],
+  "belmetric_mm": [
+   12.0,
+   12.0,
+   20.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   12.0,
+   12.0,
+   20.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m6x25",
+  "sku": "SF6X25SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   12.0,
+   12.0,
+   25.0
+  ],
+  "belmetric_mm": [
+   12.0,
+   12.0,
+   25.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   12.0,
+   12.0,
+   25.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m6x30",
+  "sku": "SF6X30SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   12.0,
+   12.0,
+   30.0
+  ],
+  "belmetric_mm": [
+   12.0,
+   12.0,
+   30.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   12.0,
+   12.0,
+   30.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m6x40",
+  "sku": "SF6X40PSS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   12.0,
+   12.0,
+   40.0
+  ],
+  "belmetric_mm": [
+   12.0,
+   12.0,
+   40.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   12.0,
+   12.0,
+   40.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m6x40",
+  "sku": "SF6X40FSS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   12.0,
+   12.0,
+   40.0
+  ],
+  "belmetric_mm": [
+   12.0,
+   12.0,
+   40.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   12.0,
+   12.0,
+   40.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m8x25",
+  "sku": "SF8X25SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   16.0,
+   16.0,
+   25.0
+  ],
+  "belmetric_mm": [
+   16.0,
+   16.0,
+   25.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   16.0,
+   16.0,
+   25.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m8x30",
+  "sku": "SF8X30SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   16.0,
+   16.0,
+   30.0
+  ],
+  "belmetric_mm": [
+   16.0,
+   16.0,
+   30.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   16.0,
+   16.0,
+   30.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m8x40",
+  "sku": "SF8X40SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   16.0,
+   16.0,
+   40.0
+  ],
+  "belmetric_mm": [
+   16.0,
+   16.0,
+   40.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   16.0,
+   16.0,
+   40.0
+  ]
+ },
+ {
+  "part": "fasteners/flat-head-screws/din-7991-m8x50",
+  "sku": "SF8X50SS",
+  "standard": "DIN 7991",
+  "belmetric_label": "ISO 10642 (DIN 7991)",
+  "generated_mm": [
+   16.0,
+   16.0,
+   50.0
+  ],
+  "belmetric_mm": [
+   16.0,
+   16.0,
+   50.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   16.0,
+   16.0,
+   50.0
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-934-m2",
+  "sku": "NR2SS",
+  "standard": "DIN 934",
+  "belmetric_label": "DIN 934 (ISO 4032)",
+  "generated_mm": [
+   1.6,
+   4.0,
+   4.619
+  ],
+  "belmetric_mm": [
+   1.6,
+   4.0,
+   4.619
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   1.6,
+   4.0,
+   4.619
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-934-m2-5",
+  "sku": "NR2.5SS",
+  "standard": "DIN 934",
+  "belmetric_label": "DIN 934 (ISO 4032)",
+  "generated_mm": [
+   2.0,
+   5.0,
+   5.774
+  ],
+  "belmetric_mm": [
+   2.0,
+   5.0,
+   5.774
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   2.0,
+   5.0,
+   5.774
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-934-m3",
+  "sku": "NR3SS",
+  "standard": "DIN 934",
+  "belmetric_label": "DIN 934 (ISO 4032)",
+  "generated_mm": [
+   2.4,
+   5.5,
+   6.351
+  ],
+  "belmetric_mm": [
+   2.4,
+   5.5,
+   6.351
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   2.4,
+   5.5,
+   6.351
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-934-m4",
+  "sku": "NR4SS",
+  "standard": "DIN 934",
+  "belmetric_label": "DIN 934 (ISO 4032)",
+  "generated_mm": [
+   3.2,
+   7.0,
+   8.083
+  ],
+  "belmetric_mm": [
+   3.2,
+   7.0,
+   8.083
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   3.2,
+   7.0,
+   8.083
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-934-m5",
+  "sku": "NR5SS",
+  "standard": "DIN 934",
+  "belmetric_label": "DIN 934 (ISO 4032)",
+  "generated_mm": [
+   4.0,
+   8.0,
+   9.238
+  ],
+  "belmetric_mm": [
+   4.0,
+   8.0,
+   9.238
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   4.0,
+   8.0,
+   9.238
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-934-m6",
+  "sku": "NR6SS",
+  "standard": "DIN 934",
+  "belmetric_label": "DIN 934 (ISO 4032)",
+  "generated_mm": [
+   5.0,
+   10.0,
+   11.547
+  ],
+  "belmetric_mm": [
+   5.0,
+   10.0,
+   11.547
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.0,
+   10.0,
+   11.547
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-934-m8",
+  "sku": "NR8SS",
+  "standard": "DIN 934",
+  "belmetric_label": "DIN 934 (ISO 4032)",
+  "generated_mm": [
+   6.5,
+   13.0,
+   15.011
+  ],
+  "belmetric_mm": [
+   6.5,
+   13.0,
+   15.011
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.5,
+   13.0,
+   15.011
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-985-m2-5",
+  "sku": "NN2.5SS",
+  "standard": "DIN 985",
+  "belmetric_label": "DIN 985 (ISO 10511)",
+  "generated_mm": [
+   3.5,
+   5.0,
+   5.774
+  ],
+  "belmetric_mm": [
+   3.5,
+   5.0,
+   5.774
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   3.5,
+   5.0,
+   5.774
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-985-m3",
+  "sku": "NN3SS",
+  "standard": "DIN 985",
+  "belmetric_label": "DIN 985 (ISO 10511)",
+  "generated_mm": [
+   4.0,
+   5.5,
+   6.351
+  ],
+  "belmetric_mm": [
+   4.0,
+   5.5,
+   6.351
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   4.0,
+   5.5,
+   6.351
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-985-m4",
+  "sku": "NN4SS",
+  "standard": "DIN 985",
+  "belmetric_label": "DIN 985 (ISO 10511)",
+  "generated_mm": [
+   5.0,
+   7.0,
+   8.083
+  ],
+  "belmetric_mm": [
+   5.0,
+   7.0,
+   8.083
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.0,
+   7.0,
+   8.083
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-985-m5",
+  "sku": "NN5SS",
+  "standard": "DIN 985",
+  "belmetric_label": "DIN 985 (ISO 10511)",
+  "generated_mm": [
+   5.0,
+   8.0,
+   9.238
+  ],
+  "belmetric_mm": [
+   5.0,
+   8.0,
+   9.238
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.0,
+   8.0,
+   9.238
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-985-m6",
+  "sku": "NN6SS",
+  "standard": "DIN 985",
+  "belmetric_label": "DIN 985 (ISO 10511)",
+  "generated_mm": [
+   6.0,
+   10.0,
+   11.547
+  ],
+  "belmetric_mm": [
+   6.0,
+   10.0,
+   11.547
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   10.0,
+   11.547
+  ]
+ },
+ {
+  "part": "fasteners/nuts/din-985-m8",
+  "sku": "NN8SS",
+  "standard": "DIN 985",
+  "belmetric_label": "DIN 985 (ISO 10511)",
+  "generated_mm": [
+   8.0,
+   13.0,
+   15.011
+  ],
+  "belmetric_mm": [
+   8.0,
+   13.0,
+   15.011
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   13.0,
+   15.011
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m3x3",
+  "sku": "SS3X3FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "belmetric_mm": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   3.0,
+   3.0,
+   3.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m5x8",
+  "sku": "SS5X8FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   5.0,
+   5.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   5.0,
+   5.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.0,
+   5.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m6x10",
+  "sku": "SS6X10FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   10.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   10.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   10.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m6x6",
+  "sku": "SS6X6FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4026-m8x10",
+  "sku": "SS8X10FLATSS",
+  "standard": "ISO 4026",
+  "belmetric_label": "ISO 4026 (DIN 913)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   10.0
+  ],
+  "belmetric_mm": [
+   8.0,
+   8.0,
+   10.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   8.0,
+   10.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m3x3",
+  "sku": "SS3X3BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "belmetric_mm": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   3.0,
+   3.0,
+   3.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m4x6",
+  "sku": "SS4X6BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   4.0,
+   4.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   4.0,
+   4.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   4.0,
+   4.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m5x6",
+  "sku": "SS5X6BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   5.0,
+   5.0,
+   6.0
+  ],
+  "belmetric_mm": [
+   5.0,
+   5.0,
+   6.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.0,
+   5.0,
+   6.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m5x8",
+  "sku": "SS5X8BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   5.0,
+   5.0,
+   8.0
+  ],
+  "belmetric_mm": [
+   5.0,
+   5.0,
+   8.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.0,
+   5.0,
+   8.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m6x10",
+  "sku": "SS6X10BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   6.0,
+   6.0,
+   10.0
+  ],
+  "belmetric_mm": [
+   6.0,
+   6.0,
+   10.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   6.0,
+   6.0,
+   10.0
+  ]
+ },
+ {
+  "part": "fasteners/set-screws/iso-4029-m8x10",
+  "sku": "SS8X10BLK",
+  "standard": "ISO 4029",
+  "belmetric_label": "DIN 916 (ISO 4029)",
+  "generated_mm": [
+   8.0,
+   8.0,
+   10.0
+  ],
+  "belmetric_mm": [
+   8.0,
+   8.0,
+   10.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.0,
+   8.0,
+   10.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m2-5x10",
+  "sku": "BSH2.5X10SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   4.5,
+   4.5,
+   12.5
+  ],
+  "belmetric_mm": [
+   4.5,
+   4.5,
+   12.5
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   4.5,
+   4.5,
+   12.5
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m2-5x12",
+  "sku": "BSH2.5X12SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   4.5,
+   4.5,
+   14.5
+  ],
+  "belmetric_mm": [
+   4.5,
+   4.5,
+   14.5
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   4.5,
+   4.5,
+   14.5
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m2-5x16",
+  "sku": "BSH2.5X16SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   4.5,
+   4.5,
+   18.5
+  ],
+  "belmetric_mm": [
+   4.5,
+   4.5,
+   18.5
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   4.5,
+   4.5,
+   18.5
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m2-5x6",
+  "sku": "BSH2.5X6SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   4.5,
+   4.5,
+   8.5
+  ],
+  "belmetric_mm": [
+   4.5,
+   4.5,
+   8.5
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   4.5,
+   4.5,
+   8.5
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m2-5x8",
+  "sku": "BSH2.5X8SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   4.5,
+   4.5,
+   10.5
+  ],
+  "belmetric_mm": [
+   4.5,
+   4.5,
+   10.5
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   4.5,
+   4.5,
+   10.5
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x10",
+  "sku": "BSH3X10",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   13.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   13.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   13.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x10",
+  "sku": "BSH3X10SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   13.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   13.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   13.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x12",
+  "sku": "BSH3X12",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   15.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   15.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   15.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x12",
+  "sku": "BSH3X12SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   15.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   15.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   15.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x16",
+  "sku": "BSH3X16",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   19.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   19.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   19.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x16",
+  "sku": "BSH3X16SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   19.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   19.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   19.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x20",
+  "sku": "BSH3X20",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   23.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   23.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   23.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x20",
+  "sku": "BSH3X20SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   23.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   23.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   23.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x25",
+  "sku": "BSH3X25",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   28.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   28.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   28.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x25",
+  "sku": "BSH3X25PSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   28.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   28.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   28.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x6",
+  "sku": "BSH3X6",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   9.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   9.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   9.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x6",
+  "sku": "BSH3X6SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   9.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   9.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   9.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x8",
+  "sku": "BSH3X8",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   11.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   11.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   11.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m3x8",
+  "sku": "BSH3X8SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   5.5,
+   5.5,
+   11.0
+  ],
+  "belmetric_mm": [
+   5.5,
+   5.5,
+   11.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.5,
+   5.5,
+   11.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x10",
+  "sku": "BSH4X10",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   14.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   14.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   14.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x10",
+  "sku": "BSH4X10SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   14.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   14.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   14.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x12",
+  "sku": "BSH4X12",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   16.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   16.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   16.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x12",
+  "sku": "BSH4X12SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   16.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   16.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   16.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x16",
+  "sku": "BSH4X16",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   20.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   20.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   20.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x16",
+  "sku": "BSH4X16SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   20.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   20.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   20.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x20",
+  "sku": "BSH4X20",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   24.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   24.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   24.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x20",
+  "sku": "BSH4X20SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   24.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   24.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   24.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x25",
+  "sku": "BSH4X25",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   29.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   29.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   29.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x25",
+  "sku": "BSH4X25FSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   29.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   29.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   29.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x25",
+  "sku": "BSH4X25PSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   29.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   29.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   29.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x30",
+  "sku": "BSH4X30",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   34.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   34.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   34.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x30",
+  "sku": "BSH4X30FSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   34.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   34.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   34.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x30",
+  "sku": "BSH4X30PSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   34.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   34.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   34.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x8",
+  "sku": "BSH4X8",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   12.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m4x8",
+  "sku": "BSH4X8SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   7.0,
+   7.0,
+   12.0
+  ],
+  "belmetric_mm": [
+   7.0,
+   7.0,
+   12.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.0,
+   7.0,
+   12.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x10",
+  "sku": "BSH5X10",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   15.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   15.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   15.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x10",
+  "sku": "BSH5X10SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   15.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   15.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   15.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x12",
+  "sku": "BSH5X12",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   17.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   17.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   17.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x12",
+  "sku": "BSH5X12SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   17.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   17.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   17.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x16",
+  "sku": "BSH5X16",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   21.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   21.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   21.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x16",
+  "sku": "BSH5X16SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   21.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   21.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   21.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x20",
+  "sku": "BSH5X20",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   25.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   25.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   25.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x20",
+  "sku": "BSH5X20SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   25.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   25.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   25.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x25",
+  "sku": "BSH5X25",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   30.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   30.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   30.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x25",
+  "sku": "BSH5X25SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   30.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   30.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   30.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x30",
+  "sku": "BSH5X30",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   35.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   35.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   35.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x30",
+  "sku": "BSH5X30FSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   35.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   35.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   35.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m5x30",
+  "sku": "BSH5X30PSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   8.5,
+   8.5,
+   35.0
+  ],
+  "belmetric_mm": [
+   8.5,
+   8.5,
+   35.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   8.5,
+   8.5,
+   35.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x12",
+  "sku": "BSH6X12",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   18.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   18.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   18.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x12",
+  "sku": "BSH6X12SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   18.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   18.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   18.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x16",
+  "sku": "BSH6X16",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   22.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   22.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   22.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x16",
+  "sku": "BSH6X16SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   22.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   22.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   22.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x20",
+  "sku": "BSH6X20",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   26.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   26.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   26.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x20",
+  "sku": "BSH6X20SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   26.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   26.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   26.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x25",
+  "sku": "BSH6X25",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   31.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   31.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   31.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x25",
+  "sku": "BSH6X25SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   31.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   31.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   31.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x30",
+  "sku": "BSH6X30",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   36.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   36.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   36.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x30",
+  "sku": "BSH6X30SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   36.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   36.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   36.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x40",
+  "sku": "BSH6X40",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   46.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   46.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   46.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x40",
+  "sku": "BSH6X40FSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   46.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   46.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   46.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m6x40",
+  "sku": "BSH6X40PSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   10.0,
+   10.0,
+   46.0
+  ],
+  "belmetric_mm": [
+   10.0,
+   10.0,
+   46.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.0,
+   10.0,
+   46.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x16",
+  "sku": "BSH8X16",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   24.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   24.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   24.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x16",
+  "sku": "BSH8X16SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   24.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   24.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   24.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x20",
+  "sku": "BSH8X20",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   28.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   28.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   28.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x20",
+  "sku": "BSH8X20SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   28.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   28.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   28.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x25",
+  "sku": "BSH8X25",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   33.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   33.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   33.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x25",
+  "sku": "BSH8X25SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   33.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   33.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   33.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x30",
+  "sku": "BSH8X30",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   38.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   38.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   38.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x30",
+  "sku": "BSH8X30SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   38.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   38.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   38.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x40",
+  "sku": "BSH8X40",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   48.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   48.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   48.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x40",
+  "sku": "BSH8X40SS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   48.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   48.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   48.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x50",
+  "sku": "BSH8X50F",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   58.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   58.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   58.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x50",
+  "sku": "BSH8X50P",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   58.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   58.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   58.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x50",
+  "sku": "BSH8X50FSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   58.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   58.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   58.0
+  ]
+ },
+ {
+  "part": "fasteners/socket-head-cap-screws/iso-4762-m8x50",
+  "sku": "BSH8X50PSS",
+  "standard": "ISO 4762",
+  "belmetric_label": "DIN 912 (ISO 4762)",
+  "generated_mm": [
+   13.0,
+   13.0,
+   58.0
+  ],
+  "belmetric_mm": [
+   13.0,
+   13.0,
+   58.0
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   13.0,
+   13.0,
+   58.0
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m3x10",
+  "sku": "SB3X10SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   5.7,
+   5.7,
+   11.65
+  ],
+  "belmetric_mm": [
+   5.7,
+   5.7,
+   11.65
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.7,
+   5.7,
+   11.65
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m3x12",
+  "sku": "SB3X12SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   5.7,
+   5.7,
+   13.65
+  ],
+  "belmetric_mm": [
+   5.7,
+   5.7,
+   13.65
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.7,
+   5.7,
+   13.65
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m3x16",
+  "sku": "SB3X16SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   5.7,
+   5.7,
+   17.65
+  ],
+  "belmetric_mm": [
+   5.7,
+   5.7,
+   17.65
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.7,
+   5.7,
+   17.65
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m3x20",
+  "sku": "SB3X20SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   5.7,
+   5.7,
+   21.65
+  ],
+  "belmetric_mm": [
+   5.7,
+   5.7,
+   21.65
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.7,
+   5.7,
+   21.65
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m3x25",
+  "sku": "SB3X25SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   5.7,
+   5.7,
+   26.65
+  ],
+  "belmetric_mm": [
+   5.7,
+   5.7,
+   26.65
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.7,
+   5.7,
+   26.65
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m3x6",
+  "sku": "SB3X6SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   5.7,
+   5.7,
+   7.65
+  ],
+  "belmetric_mm": [
+   5.7,
+   5.7,
+   7.65
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.7,
+   5.7,
+   7.65
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m3x8",
+  "sku": "SB3X8SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   5.7,
+   5.7,
+   9.65
+  ],
+  "belmetric_mm": [
+   5.7,
+   5.7,
+   9.65
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   5.7,
+   5.7,
+   9.65
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m4x10",
+  "sku": "SB4X10SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   7.6,
+   7.6,
+   12.2
+  ],
+  "belmetric_mm": [
+   7.6,
+   7.6,
+   12.2
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.6,
+   7.6,
+   12.2
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m4x12",
+  "sku": "SB4X12SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   7.6,
+   7.6,
+   14.2
+  ],
+  "belmetric_mm": [
+   7.6,
+   7.6,
+   14.2
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.6,
+   7.6,
+   14.2
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m4x16",
+  "sku": "SB4X16SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   7.6,
+   7.6,
+   18.2
+  ],
+  "belmetric_mm": [
+   7.6,
+   7.6,
+   18.2
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.6,
+   7.6,
+   18.2
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m4x20",
+  "sku": "SB4X20SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   7.6,
+   7.6,
+   22.2
+  ],
+  "belmetric_mm": [
+   7.6,
+   7.6,
+   22.2
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.6,
+   7.6,
+   22.2
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m4x25",
+  "sku": "SB4X25SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   7.6,
+   7.6,
+   27.2
+  ],
+  "belmetric_mm": [
+   7.6,
+   7.6,
+   27.2
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.6,
+   7.6,
+   27.2
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m4x30",
+  "sku": "SB4X30SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   7.6,
+   7.6,
+   32.2
+  ],
+  "belmetric_mm": [
+   7.6,
+   7.6,
+   32.2
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.6,
+   7.6,
+   32.2
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m4x8",
+  "sku": "SB4X8SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   7.6,
+   7.6,
+   10.2
+  ],
+  "belmetric_mm": [
+   7.6,
+   7.6,
+   10.2
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   7.6,
+   7.6,
+   10.2
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m5x10",
+  "sku": "SB5X10SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   9.5,
+   9.5,
+   12.75
+  ],
+  "belmetric_mm": [
+   9.5,
+   9.5,
+   12.75
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   9.5,
+   9.5,
+   12.75
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m5x12",
+  "sku": "SB5X12SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   9.5,
+   9.5,
+   14.75
+  ],
+  "belmetric_mm": [
+   9.5,
+   9.5,
+   14.75
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   9.5,
+   9.5,
+   14.75
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m5x16",
+  "sku": "SB5X16SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   9.5,
+   9.5,
+   18.75
+  ],
+  "belmetric_mm": [
+   9.5,
+   9.5,
+   18.75
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   9.5,
+   9.5,
+   18.75
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m5x20",
+  "sku": "SB5X20SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   9.5,
+   9.5,
+   22.75
+  ],
+  "belmetric_mm": [
+   9.5,
+   9.5,
+   22.75
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   9.5,
+   9.5,
+   22.75
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m5x25",
+  "sku": "SB5X25SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   9.5,
+   9.5,
+   27.75
+  ],
+  "belmetric_mm": [
+   9.5,
+   9.5,
+   27.75
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   9.5,
+   9.5,
+   27.75
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m5x30",
+  "sku": "SB5X30SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   9.5,
+   9.5,
+   32.75
+  ],
+  "belmetric_mm": [
+   9.5,
+   9.5,
+   32.75
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   9.5,
+   9.5,
+   32.75
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m6x12",
+  "sku": "SB6X12SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   10.5,
+   10.5,
+   15.3
+  ],
+  "belmetric_mm": [
+   10.5,
+   10.5,
+   15.3
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.5,
+   10.5,
+   15.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m6x16",
+  "sku": "SB6X16SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   10.5,
+   10.5,
+   19.3
+  ],
+  "belmetric_mm": [
+   10.5,
+   10.5,
+   19.3
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.5,
+   10.5,
+   19.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m6x20",
+  "sku": "SB6X20SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   10.5,
+   10.5,
+   23.3
+  ],
+  "belmetric_mm": [
+   10.5,
+   10.5,
+   23.3
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.5,
+   10.5,
+   23.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m6x25",
+  "sku": "SB6X25SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   10.5,
+   10.5,
+   28.3
+  ],
+  "belmetric_mm": [
+   10.5,
+   10.5,
+   28.3
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.5,
+   10.5,
+   28.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m6x30",
+  "sku": "SB6X30SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   10.5,
+   10.5,
+   33.3
+  ],
+  "belmetric_mm": [
+   10.5,
+   10.5,
+   33.3
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.5,
+   10.5,
+   33.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m6x40",
+  "sku": "SB6X40SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   10.5,
+   10.5,
+   43.3
+  ],
+  "belmetric_mm": [
+   10.5,
+   10.5,
+   43.3
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   10.5,
+   10.5,
+   43.3
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m8x16",
+  "sku": "SB8X16SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   14.0,
+   14.0,
+   20.4
+  ],
+  "belmetric_mm": [
+   14.0,
+   14.0,
+   20.4
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   14.0,
+   14.0,
+   20.4
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m8x20",
+  "sku": "SB8X20SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   14.0,
+   14.0,
+   24.4
+  ],
+  "belmetric_mm": [
+   14.0,
+   14.0,
+   24.4
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   14.0,
+   14.0,
+   24.4
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m8x25",
+  "sku": "SB8X25SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   14.0,
+   14.0,
+   29.4
+  ],
+  "belmetric_mm": [
+   14.0,
+   14.0,
+   29.4
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   14.0,
+   14.0,
+   29.4
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m8x30",
+  "sku": "SB8X30SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   14.0,
+   14.0,
+   34.4
+  ],
+  "belmetric_mm": [
+   14.0,
+   14.0,
+   34.4
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   14.0,
+   14.0,
+   34.4
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m8x40",
+  "sku": "SB8X40SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   14.0,
+   14.0,
+   44.4
+  ],
+  "belmetric_mm": [
+   14.0,
+   14.0,
+   44.4
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   14.0,
+   14.0,
+   44.4
+  ]
+ },
+ {
+  "part": "fasteners/button-head-screws/iso-7380-1-m8x50",
+  "sku": "SB8X50SS",
+  "standard": "ISO 7380-1",
+  "belmetric_label": "ISO 7380-1",
+  "generated_mm": [
+   14.0,
+   14.0,
+   54.4
+  ],
+  "belmetric_mm": [
+   14.0,
+   14.0,
+   54.4
+  ],
+  "diff_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max_abs_diff_mm": 0.0,
+  "expected_mm": [
+   14.0,
+   14.0,
+   54.4
+  ]
+ }
+]

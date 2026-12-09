@@ -1,0 +1,64 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "GMSL2 cable connector - Mini Z plug (male, quad)"
+vendor = "stereolabs"
+number = "GMSL2 cable connector - Mini Z plug (male, quad)"
+mpn = "GMSL2 cable connector - Mini Z plug (male, quad)"
+manufacturer = "Stereolabs"
+description = "Stereolabs GMSL2 cable connector - Mini Z plug (male, quad) (GMSL2 Cable)"
+category = "cable"
+product_url = "https://docs.stereolabs.com/docs/products/accessories/cables/gmsl2-cables"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/cadbbd68e86fd0f1c11fead6bda801e6c56cdb97.stp/GMSL%20Cable%20-%20x4%20Fakra%20Connector.stp"
+subcategory = "cables"
+
+[model]
+file = "GMSL Cable - x4 Fakra Connector.stp"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/cadbbd68e86fd0f1c11fead6bda801e6c56cdb97.stp/GMSL%20Cable%20-%20x4%20Fakra%20Connector.stp"
+sha256 = "4ec342b818d7d638d18ecdaccc5b6fafb418c147e63503970934646b1d870b73"
+size_bytes = 1854873
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 11
+solids = 4
+assembly = true
+body_names = ["4FAKRA", "FAKRA0_1_2_", "0SMBJ-FZ_1_1_", "BT-SHELL", "BT_ASM", "4FAKRA-JACK_ASM"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2018050"
+schema = "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }"
+thumbnail_sha256 = "4ec342b818d7d638d18ecdaccc5b6fafb418c147e63503970934646b1d870b73"
+loads_in_ocp = true
+triangles = 31190
+volume_mm3 = 1254.509
+bbox_mm = [[48.253, 100.004, 1.89], [57.753, 120.604, 15.54]]
+size_mm = [9.5, 20.6, 13.65]
+thumbnail = ".harvest/preview.png"
+extra_files = ["GMSL Cable - x4 Fakra Connector.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/4bae83d0b4ca0083d53711abb45a2fcdf55089c4.step/GMSL Cable - x4 Fakra Connector.step"]
+extra_sha256 = ["cfb615e09744834d6efe9ddce1c9f21479df11f3aceb6fd05792d3d7568db577"]
+extra_size_bytes = [4227927]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/5e6000357620db56f0ec57cb522b6377880c4790.pdf/GMSL2 Cables - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs GMSL2 cable connector - Mini Z plug (male, quad)"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/cadbbd68e86fd0f1c11fead6bda801e6c56cdb97.stp/GMSL%20Cable%20-%20x4%20Fakra%20Connector.stp"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/cadbbd68e86fd0f1c11fead6bda801e6c56cdb97.stp/GMSL%20Cable%20-%20x4%20Fakra%20Connector.stp"
+source_page = "https://docs.stereolabs.com/docs/products/accessories/cables/gmsl2-cables"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "cables"]
+
+[specs]
+product_range = "GMSL2 Cable"

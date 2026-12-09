@@ -1,0 +1,93 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J4310-2EC"
+vendor = "damiao"
+number = "DM-J4310-2EC"
+mpn = "DM-J4310-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J4310-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j4310-2ec-v1-1-servo-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J4310_2EC_V1.1_Motor.stp?v=1757500077"
+subcategory = "actuators"
+
+[model]
+file = "DAMIAO_DM_J4310_2EC_V1.1_Motor.stp"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J4310_2EC_V1.1_Motor.stp?v=1757500077"
+sha256 = "c6f13d274746924bfbc6103b52c5a2105ed39dcd8f46f27851db8390820bacb1"
+size_bytes = 10376482
+format = "step"
+units = "m"
+units_declared = true
+bodies = 10
+solids = 10
+assembly = false
+body_names = ["4310__3D_20240814_1"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "c6f13d274746924bfbc6103b52c5a2105ed39dcd8f46f27851db8390820bacb1"
+loads_in_ocp = true
+triangles = 180655
+volume_mm3 = 102674.285
+bbox_mm = [[-28.5, -0.5, -28.5], [28.5, 45.5, 28.5]]
+size_mm = [57.0, 46.0, 57.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J4310-2EC_V1.2_User_Manual_V1.2.pdf?v=1776532217"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J4310-2EC_V1.1-User_Manual-1.pdf?v=1767860239", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J4310-2EC_V1.1-User_Manual-1-1.pdf?v=1767901069", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J4310_V1.1_instalation_drawing.pdf?v=1747764642", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://docs.openarm.dev/hardware/specifications/motor", "https://wiki.aifitlab.com/damiao-docs/dm-j4310-2ec-v12-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-J4310-2EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J4310_2EC_V1.1_Motor.stp?v=1757500077"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J4310_2EC_V1.1_Motor.stp?v=1757500077"
+source_page = "https://aifitlab.com/products/damiao-dm-j4310-2ec-v1-1-servo-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V / 48V"
+rated_torque = "3.5 N.M"
+peak_torque = "12.5 N.M"
+rated_speed = "120 RPM"
+no_load_speed = "200 RPM / 200rpm"
+gear_ratio = "10:1"
+outer_diameter = "57mm"
+height = "46mm"
+mass = "325g"
+encoder = "16bit"
+interface = "CAN@1Mbps"
+
+[specs_raw]
+Model = "DM-J4310-2EC V4 (24V) / DM-J4310-2EC V4 (48V)"
+"Rated Voltage" = "24 V / 48V"
+"Rated Phase / Supply Current" = "4.9A/3.1A@24V / 4.8A/1.6A@48V"
+"Peak Phase / Supply Current" = "20A/16.44A@24V / 20A/12.8A@48V"
+"Rated Torque" = "3.5 N.M"
+"Peak Torque" = "12.5 N.M"
+"Rated speed" = "120 RPM"
+"Max. No-load Speed" = "200 RPM / 200rpm"
+"Reduction Ratio" = "10:1"
+"Pole Pairs" = "14"
+"Phase Inductance" = "320uH"
+"Phase Resistance" = "580mΩ"
+"Outer Diameter" = "57mm"
+Height = "46mm"
+"Motor Weight" = "325g"
+"Encoder Resolution" = "16bit"
+"Encoder Quantity" = "2"
+"Encoder Type" = "Single-Turn Magnetic Encoder"
+"Control Interface" = "CAN@1Mbps"
+"Configuration Interface" = "UART@921600bps"

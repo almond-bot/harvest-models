@@ -1,0 +1,90 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X6-8"
+vendor = "myactuator"
+number = "RMD-X6-8"
+mpn = "RMD-X6-8"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X6-8 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x6-8-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X6_8.step?v=1757518069"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_X6_8.step"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X6_8.step?v=1757518069"
+sha256 = "acc58264e35a36f8aab6f65b11db023df11c65fb6a29ea8300b56068cfc0b424"
+size_bytes = 2116541
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 0
+assembly = false
+body_names = ["RMD-X6-P8"]
+authoring_tool = "SolidWorks 2020"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "acc58264e35a36f8aab6f65b11db023df11c65fb6a29ea8300b56068cfc0b424"
+loads_in_ocp = true
+triangles = 15524
+bbox_mm = [[-31.5, -39.5, -39.5], [13.0, 39.5, 39.5]]
+size_mm = [44.5, 79.0, 79.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-X6-8-Information.pdf?v=1757058652"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X6-8"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X6_8.step?v=1757518069"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X6_8.step?v=1757518069"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x6-8-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "8"
+voltage = "48V"
+rated_speed = "310RPM"
+rated_torque = "4.5N.m"
+rated_current = "3.6A(rms)"
+peak_torque = "8N.m"
+peak_current = "7.2A(rms)"
+backlash = "10Arcmin"
+encoder = "14/14"
+interface = "CAN:1M/RS485:115200/500K/1M/2.5M"
+mass = "0.49Kg"
+
+[specs_raw]
+"Gear Ratio" = "8"
+"Input Voltage" = "48V"
+"Rated Speed" = "310RPM"
+"Rated Torque" = "4.5N.m"
+"Rated Output Power" = "135W"
+"Rated Phase Current" = "3.6A(rms)"
+"Peak Torque" = "8N.m"
+"Peak Phase Current" = "7.2A(rms)"
+Efficiency = "78%"
+"Pole Pair" = "14"
+"Anti-Force Torque" = "0.1N.m"
+Backlash = "10Arcmin"
+"Axial Payload" = "775N"
+"Radial Payload" = "1040N"
+Inertia = "6.8Kg.cm²"
+"Encoder Type" = "14/14"
+Communication = "CAN:1M/RS485:115200/500K/1M/2.5M"
+Weight = "0.49Kg"

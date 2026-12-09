@@ -1,0 +1,95 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-H-50-15"
+vendor = "myactuator"
+number = "RMD-H-50-15"
+mpn = "RMD-H-50-15"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-H-50-15 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-h-50-15-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_50_15.STEP?v=1764177167"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_H_50_15.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_50_15.STEP?v=1764177167"
+sha256 = "564785527811bc6942ae513b9f3255b28f9b6e3def440be8724e5b4fb323b967"
+size_bytes = 1533011
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 16
+solids = 11
+assembly = true
+body_names = ["H50 磁环_Default<按加工>", "GB_T819-1985十字槽沉头螺钉_国标GB_T819-1985_164329", "H5015 磁瓦_Default<按加工>", "6702_Default<按加工>", "转子组件", "GB_T 818-2016 十字槽盘头螺钉_国标GB_T818-2016_122337", "H50-灌封层2_Default<按加工>", "漆包线", "3D_50-H-ENCODER V2.1_2024-09-29", "MT-H5015-0006-V1_Default<按加工>", "铁芯5015_Default<按加工>", "5015转子", "M2X4_H1", "MT-H5015-0005_Default<按加工>", "MT-H5015-0003_Default<按加工>", "MT-H5015-0002_Default<按加工>", "MT-H5015-0004-V1_Default<按加工>", "H50-灌封层1_Default<按加工>", "MT-H5015-0001_Default<按加工>", "MT-H5015-0007_Default<按加工>", "MT-5015"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "564785527811bc6942ae513b9f3255b28f9b6e3def440be8724e5b4fb323b967"
+loads_in_ocp = true
+triangles = 24938
+volume_mm3 = 16059.318
+bbox_mm = [[-25.305, -22.741, 61.8], [20.695, 27.259, 111.8]]
+size_mm = [46.0, 50.0, 50.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_RMD-H-50-15-100-C_Motor_installation_drawing.pdf?v=1755693812"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-H-50-15"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_50_15.STEP?v=1764177167"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_50_15.STEP?v=1764177167"
+source_page = "https://aifitlab.com/products/myactuator-rmd-h-50-15-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24V"
+no_load_speed = "3200RPM"
+rated_speed = "2500RPM"
+rated_torque = "0.35N·m"
+peak_torque = "0.9N·m"
+peak_current = "12.4A"
+encoder = "ABS-17bit"
+interface = "CAN BUS"
+mass = "0.24kg"
+
+[specs_raw]
+"Input Voltage" = "24V"
+"No-load Speed" = "3200RPM"
+"No-load Input Current" = "0.4A"
+"Nominal Speed" = "2500RPM"
+"Nominal Torque" = "0.35N·m"
+"Nominal Output Power" = "91.6W"
+"Nominal Phase Current" = "4.9A"
+"Peak Torque" = "0.9N·m"
+"Peak Phase Current" = "12.4A"
+Efficiency = ">83%"
+"Motor Back EMF Constant" = "7.93Vdc/Krpm"
+"Module Torque Constant" = "0.07N·m/A"
+"Motor Winding Resistance" = "0.4Ω"
+"Motor Winding Inductance" = "0.19mH"
+"Number of Pole Pairs" = "13 pairs"
+"Cogging Torque" = "12mN·m"
+"Wiring Method" = "Y"
+"Max Axial Load" = "0.489kN"
+"Max Radial Load" = "0.1kN"
+"Moment of Inertia" = "0.57kg·cm²"
+"Encoder Type" = "ABS-17bit"
+"Repeat Positioning Accuracy" = "<0.01°"
+"Communication Protocol" = "CAN BUS"
+Weight = "0.24kg"
+"Insulation Class" = "F"

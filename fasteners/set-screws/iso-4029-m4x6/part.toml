@@ -1,0 +1,49 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "iso-4029-m4x6"
+description = "Set screw, cup point ISO 4029 M4×6"
+manufacturer = "ISO 4029 (generated)"
+mpn = "ISO 4029 M4x6"
+category = "fastener"
+subcategory = "set-screws"
+tags = ["45h", "belmetric", "din 916", "fastener", "generated", "iso 4029", "m4", "set-screws", "steel"]
+source = "generated from the ISO 4029 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the shank is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/m4x0-7-coarse-allen-set-screw-stud-45h-din-916-cup-point/"
+
+[model]
+file = "iso-4029-m4x6.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "iso4029", size = "M4", pitch = 0.7, length = 6.0, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-2.0, -2.0, -6.0], [2.0, 2.0, 0.0]]
+size_mm = [4.0, 4.0, 6.0]
+volume_mm3 = 62.602
+sha256 = "1b7aa21d893c960b13d293a1ef7713050ff069d99aa2f1a118d0f50d3b6c855c"
+size_bytes = 45493
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the ISO 4029 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "ISO 4029"
+size = "M4"
+pitch_mm = 0.7
+also_known_as = "DIN 916"
+length_mm = 6.0
+key_mm = 2.0
+threads = "cosmetic (nominal diameter)"
+materials = "45H Carbon Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "SS4X6BLK", url = "https://belmetric.com/m4x0-7-coarse-allen-set-screw-stud-45h-din-916-cup-point/", material = "45H Carbon Steel", finish = "Black Oxide", standard = "DIN 916 (ISO 4029)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pSS4X6BLK_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/SS4X6BLK.pdf" }]
+
+[catalog]
+replaces = ["belmetric/set-screws/din-916-45h-m4x6"]
+collector = "harvest-models/scripts/fasteners.py"

@@ -1,0 +1,110 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X4-10-L"
+vendor = "myactuator"
+number = "RMD-X4-10-L"
+mpn = "RMD-X4-10-L"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X4-10-L Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x4-10-l-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-STEP-1.STEP?v=1794536334"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator-RMD-X4-10-L-STEP-1.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-STEP-1.STEP?v=1794536334"
+sha256 = "2edc13b61a009aa1942c67f6c9baadeb8e62b5b3fa78b6384f43471e4d8a050a"
+size_bytes = 2065121
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 20
+solids = 10
+assembly = true
+body_names = ["M2X15_Default<按加工>", "MT-X4P12.5-0015-V1_Default_________1", "M2X4", "56zwco60leg36-3_0_0-02", "M3X10_Default<按加工>", "XMT.105.027", "8MT.034.123 定子支架 A1_-1step_Default<按加工>", "8MT.013.210-驱动后盖 A0", "RMD-X4-P12-10-E-L-02(外壳)", "M2X3_Default<按加工>", "56zwco60leg36-3_0_0-01"]
+authoring_tool = "SolidWorks 2020"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "2edc13b61a009aa1942c67f6c9baadeb8e62b5b3fa78b6384f43471e4d8a050a"
+loads_in_ocp = true
+triangles = 32326
+volume_mm3 = 23355.763
+bbox_mm = [[-23.689, -4.367, -27.632], [31.311, 51.133, 27.368]]
+size_mm = [55.0, 55.5, 55.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-Product-Specification-1.pdf.pdf?v=1794536170"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-Drawing-1.pdf.pdf?v=1794536170", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X4-10-L_Motor_Accessories-1.pdf?v=1792599344"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X4-10-L"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-STEP-1.STEP?v=1794536334"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-STEP-1.STEP?v=1794536334"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x4-10-l-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "12.5"
+voltage = "24 V"
+no_load_speed = "317 RPM"
+rated_speed = "238 RPM"
+rated_torque = "4 N.m"
+rated_current = "7.8 A(rms)"
+peak_torque = "10 N.m"
+backlash = "≤15 Arcmin"
+encoder = "Dual Encoder ABS 17BIT/18BIT"
+interface = "EtherCAT / CAN BUS"
+mass = "0.33 Kg"
+
+[specs_raw]
+Model = "X4-10-L"
+"Reduction Ratio" = "12.5"
+"Input Voltage" = "24 V"
+"Voltage Range" = "20-55 V"
+"No-load Speed" = "317 RPM"
+"No-load Input Current" = "1 A"
+"Rated Speed" = "238 RPM"
+"Rated Torque" = "4 N.m"
+"Rated Output Power" = "100 W"
+"Rated Phase Current" = "7.8 A(rms)"
+"Rated Phase Current (Peak)" = "-"
+"Peak Torque" = "10 N.m"
+"Stall Torque" = "-"
+"Stall Phase Current" = "-"
+Efficiency = "69.5 %"
+"Motor Back EMF Constant" = "6 Vdc/krpm"
+"Module Torque Constant" = "0.8 N.m/A(rms)"
+"Module Torque Constant (Peak)" = "-"
+"Motor Line Resistance" = "0.32 Ω"
+"Motor Line Inductance" = "0.14 mH"
+"Pole Pairs" = "11"
+"Wiring Mode" = "Y"
+"Backdrive Torque" = "0.8 N.m"
+Backlash = "≤15 Arcmin"
+"Output Shaft Bearing Model" = "-"
+"Axial Load C" = "-"
+"Radial Load Cr" = "-"
+"Moment of Inertia" = "0.25 Kg.cm²"
+"Encoder Type" = "Dual Encoder ABS 17BIT/18BIT"
+"Absolute Positioning Accuracy" = "-"
+"Repeat Positioning Accuracy" = "<0.01°"
+"Communication Interface" = "EtherCAT / CAN BUS"
+Weight = "0.33 Kg"
+"Insulation Class" = "F"
+Dimensions = "55x55.5 mm"
+"Hollow Shaft Diameter" = "-"
+Note = "1. The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations. 2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."

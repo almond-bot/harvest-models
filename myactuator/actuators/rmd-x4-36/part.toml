@@ -1,0 +1,104 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X4-36"
+vendor = "myactuator"
+number = "RMD-X4-36"
+mpn = "RMD-X4-36"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X4-36 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x4-36-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X4_36.STEP?v=1757455350"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_X4_36.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X4_36.STEP?v=1757455350"
+sha256 = "0cedb8dd95c86b5a3e4aeb88b42511f2318c96810da09b74f8f8c4cb2e16362c"
+size_bytes = 1811437
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 2
+solids = 2
+assembly = false
+body_names = ["X4-P36-36"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "0cedb8dd95c86b5a3e4aeb88b42511f2318c96810da09b74f8f8c4cb2e16362c"
+loads_in_ocp = true
+triangles = 29221
+volume_mm3 = 42873.639
+bbox_mm = [[-27.5, -27.5, -61.0], [27.5, 27.5, 0.0]]
+size_mm = [55.0, 55.0, 61.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-36_Motor_Combination_Diagram.PDF?v=1751281635", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X4-36_Accessories.pdf?v=1751281573"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X4-36"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X4_36.STEP?v=1757455350"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X4_36.STEP?v=1757455350"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x4-36-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "36"
+voltage = "24V"
+no_load_speed = "111RPM"
+rated_speed = "83RPM"
+rated_torque = "10.5N.m"
+rated_current = "6.1A(rms)"
+peak_torque = "34N.m"
+peak_current = "21.5A(rms)"
+backlash = "10Arcmin"
+output_bearing = "Crossed Roller Bearings"
+encoder = "Dual Encoder ABS-17BIT(Input)/18BIT (Output)"
+interface = "CAN BUS/EtherCAT"
+mass = "0.36Kg"
+
+[specs_raw]
+"Gear Ratio" = "36"
+"Input Voltage" = "24V"
+"No Load Speed" = "111RPM"
+"No-Load Input Current" = "0.9A"
+"Rated Speed" = "83RPM"
+"Rated Torque" = "10.5N.m"
+"Rated Output Power" = "100W"
+"Rated Phase Current" = "6.1A(rms)"
+"Peak Torque" = "34N.m"
+"Peak Phase Current" = "21.5A(rms)"
+Efficiency = "63.1%"
+"Motor Back-EMF Constant" = "6Vdc/Krpm"
+"Module Torque Constant" = "1.9N.m/A"
+"Motor Phase Resistance" = "0.35Ω"
+"Motor Phase Inductance" = "0.17mH"
+"Pole Pair" = "13"
+"3 Phase Connection" = "Y"
+"Back Drive Torque" = "1.14N.m"
+Backlash = "10Arcmin"
+"Output Bearing Type" = "Crossed Roller Bearings"
+"Axial Load Suffer" = "1.3KN"
+"Axial Load Stress" = "1.3KN"
+"Radial Load" = "1.5KN"
+Inertia = "0.3Kg.cm²"
+"Encoder Type & Interface" = "Dual Encoder ABS-17BIT(Input)/18BIT (Output)"
+"Control Accuracy" = "<0.01Degree"
+Communication = "CAN BUS/EtherCAT"
+Weight = "0.36Kg"
+"Insulation Grade" = "F"

@@ -1,0 +1,50 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "iso-7089-m3"
+description = "Plain washer ISO 7089 M3"
+manufacturer = "ISO 7089 (generated)"
+mpn = "ISO 7089 M3"
+category = "fastener"
+subcategory = "washers"
+tags = ["a2", "belmetric", "din 125", "din 125-a", "fastener", "generated", "iso 7089", "m3", "stainless", "washers"]
+source = "generated from the ISO 7089 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the bore is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/flat-washer-a2-stainless-din-125a/"
+
+[model]
+file = "iso-7089-m3.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "iso7089", size = "M3", pitch = 0.5, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-3.5, -3.5, 0.0], [3.5, 3.5, 0.5]]
+size_mm = [7.0, 7.0, 0.5]
+volume_mm3 = 15.221
+sha256 = "23b089bb1ea5d3a8b3c94fbceae2c0301f0727ef047171fe02cb41bcf73f0cfc"
+size_bytes = 9251
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the ISO 7089 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "ISO 7089"
+size = "M3"
+pitch_mm = 0.5
+also_known_as = "DIN 125-A, DIN 125"
+inner_diameter_mm = 3.2
+outer_diameter_mm = 7.0
+thickness_mm = 0.5
+threads = "cosmetic (nominal diameter)"
+materials = "A2 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "WF3SS", url = "https://belmetric.com/flat-washer-a2-stainless-din-125a/", material = "A2 Stainless Steel", finish = "Plain", standard = "DIN 125-A (ISO 7089)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pWF3SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/WF3SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/washers/din-125a-a2-m3"]
+collector = "harvest-models/scripts/fasteners.py"

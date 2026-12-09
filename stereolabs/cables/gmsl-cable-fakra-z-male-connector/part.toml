@@ -1,0 +1,64 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "GMSL2 cable connector - FAKRA Z plug (male)"
+vendor = "stereolabs"
+number = "GMSL2 cable connector - FAKRA Z plug (male)"
+mpn = "GMSL2 cable connector - FAKRA Z plug (male)"
+manufacturer = "Stereolabs"
+description = "Stereolabs GMSL2 cable connector - FAKRA Z plug (male) (GMSL2 Cable)"
+category = "cable"
+product_url = "https://docs.stereolabs.com/docs/products/accessories/cables/gmsl2-cables"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/6008cfbac73c0247fc31f9148da3094a808f63e7.step/GMSL%20Cable%20-%20Fakra%20Z%20Male%20connector.STEP"
+subcategory = "cables"
+
+[model]
+file = "GMSL Cable - Fakra Z Male connector.STEP"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/6008cfbac73c0247fc31f9148da3094a808f63e7.step/GMSL%20Cable%20-%20Fakra%20Z%20Male%20connector.STEP"
+sha256 = "4fa308f1de4d9afc65ae5da7907ecb343afe7cf5b29754a4f9b583cbab68a109"
+size_bytes = 765055
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 6
+solids = 6
+assembly = false
+body_names = ["fakra-plug"]
+authoring_tool = "SolidWorks 2022"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "4fa308f1de4d9afc65ae5da7907ecb343afe7cf5b29754a4f9b583cbab68a109"
+loads_in_ocp = true
+triangles = 6038
+volume_mm3 = 1163.04
+bbox_mm = [[-15.7, -4.65, -4.65], [10.26, 4.65, 6.32]]
+size_mm = [25.96, 9.3, 10.97]
+thumbnail = ".harvest/preview.png"
+extra_files = ["GMSL Cable - Fakra Z Male Connector-2.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/40aa988e088d6a8416d67833cde1f3f769b8c0fe.step/GMSL Cable - Fakra Z Male Connector.step"]
+extra_sha256 = ["3d08a89bac9aa845a5cc09e4be655accdd36a606c5012b4fac42abfc1cabd123"]
+extra_size_bytes = [782747]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/5e6000357620db56f0ec57cb522b6377880c4790.pdf/GMSL2 Cables - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs GMSL2 cable connector - FAKRA Z plug (male)"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/6008cfbac73c0247fc31f9148da3094a808f63e7.step/GMSL%20Cable%20-%20Fakra%20Z%20Male%20connector.STEP"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/6008cfbac73c0247fc31f9148da3094a808f63e7.step/GMSL%20Cable%20-%20Fakra%20Z%20Male%20connector.STEP"
+source_page = "https://docs.stereolabs.com/docs/products/accessories/cables/gmsl2-cables"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "cables"]
+
+[specs]
+product_range = "GMSL2 Cable"

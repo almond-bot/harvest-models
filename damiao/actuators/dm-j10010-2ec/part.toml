@@ -1,0 +1,96 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J10010-2EC"
+vendor = "damiao"
+number = "DM-J10010-2EC"
+mpn = "DM-J10010-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J10010-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j10010-2ec-servo-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010_2EC_Motor.zip?v=1757500149"
+subcategory = "actuators"
+
+[model]
+file = "DAMIAO_DM_J10010_2EC_Motor.stp"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010_2EC_Motor.zip?v=1757500149"
+sha256 = "5e5d515993c421e98faf26be52380e497a950e3ffab8a6bc31019736e8a329c5"
+size_bytes = 27387250
+archive_member = "DAMIAO_DM_J10010_2EC_Motor.stp"
+archive_sha256 = "9ca5339bf12194c2eaed3eb1bf40212548f769c8f7781fa4aaada2aa33bb424a"
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 3
+solids = 3
+assembly = true
+body_names = ["DY_10020_B0001", "DM_10020_3D00", "DM100-V2_1", "DM_10020_3D20240220002"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "5e5d515993c421e98faf26be52380e497a950e3ffab8a6bc31019736e8a329c5"
+loads_in_ocp = true
+triangles = 229904
+volume_mm3 = 509777.945
+bbox_mm = [[-59.94, 1.0, -56.0], [59.94, 63.0, 56.0]]
+size_mm = [119.88, 62.0, 112.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10010-2EC_User_Manual-1.pdf?v=1767901068"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J10010_instalation_drawing.pdf?v=1748581698", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-j10010-2ec-v10-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-J10010-2EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010_2EC_Motor.zip?v=1757500149"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010_2EC_Motor.zip?v=1757500149"
+source_page = "https://aifitlab.com/products/damiao-dm-j10010-2ec-servo-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "48 V"
+peak_current = "70A"
+rated_torque = "40 N.M"
+peak_torque = "150 N.M"
+rated_speed = "100rpm"
+no_load_speed = "150rpm"
+gear_ratio = "10:1"
+outer_diameter = "112mm"
+height = "62mm"
+mass = "1485g"
+encoder = "14Bit"
+interface = "CAN@1Mbps"
+
+[specs_raw]
+Model = "DM-J10010-2EC"
+"Nominal Voltage" = "48 V"
+"Nominal Current" = "20A"
+"Peak Current" = "70A"
+"Nominal Torque" = "40 N.M"
+"Peak Torque" = "150 N.M"
+"Nominal Speed" = "100rpm"
+"Max. No-load Speed" = "150rpm"
+"Reduction Ratio" = "10:1"
+"Pole Pairs" = "21"
+"Phase Inductance" = "100μH"
+"Phase Resistance" = "0.13Ω"
+"Outer Diameter" = "112mm"
+Height = "62mm"
+"Motor Weight" = "1485g"
+"Encoder Resolution" = "14Bit"
+"Encoder Quantity" = "2"
+"Encoder Type" = "Single-Turn Magnetic Encoder"
+"Control Interface" = "CAN@1Mbps"
+"Configuration Interface" = "UART@921600bps"

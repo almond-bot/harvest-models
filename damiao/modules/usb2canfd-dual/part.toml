@@ -1,0 +1,72 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO USB to dual-channel CAN FD module"
+vendor = "damiao"
+number = "USB2CANFD-Dual"
+mpn = "USB2CANFD-Dual"
+manufacturer = "DAMIAO"
+description = "DAMIAO USB to CAN/CANFD Module"
+category = "electronics"
+product_url = "https://aifitlab.com/products/damiao-usb-to-can-canfd-module"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_dual-channel_CAN_FD.step?v=1776158280"
+subcategory = "modules"
+
+[model]
+file = "USB_to_dual-channel_CAN_FD.step"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_dual-channel_CAN_FD.step?v=1776158280"
+sha256 = "d779c1b74b077aa2b2c0a50769287a57d5868d258d0c924af61adbac714211d8"
+size_bytes = 3572636
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 8
+solids = 5
+assembly = true
+body_names = ["UFC_2", "USB2CANFD_V2_1", "UFC_1", "SUB-1", "_M2-60001"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "d779c1b74b077aa2b2c0a50769287a57d5868d258d0c924af61adbac714211d8"
+loads_in_ocp = true
+triangles = 53178
+volume_mm3 = 7237.608
+bbox_mm = [[-24.0, -11.0, -9.5], [26.0, 11.0, 0.0]]
+size_mm = [50.0, 22.0, 9.5]
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO USB2CANFD-Dual"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_dual-channel_CAN_FD.step?v=1776158280"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_dual-channel_CAN_FD.step?v=1776158280"
+source_page = "https://aifitlab.com/products/damiao-usb-to-can-canfd-module"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "modules"]
+
+[specs_raw]
+"USB to CANFD module" = "1"
+"Power cable: Type-C data cable" = "1"
+"Debug serial cable: GH1.25 connecting cable – 3-pin (opposite-side, 300mm)" = "1"
+"Debug CAN cable: GH1.25 connecting cable – 2-pin (opposite-side, 300mm)" = "1"
+"USB to TTL" = "Supports"
+"SDK for secondary development" = "Supports"
+SocketCAN = "Supports"
+"CAN FD" = "Supports"
+"Baud rate from 1000 to 5 KBPS" = "Supports"
+"MIT motor debugging" = "Supports"
+"USB to UART function" = "Supports"
+"Compact size" = "39*18mm"
+"USB to 4-channel CAN FD" = "Supports"
+"ECAT to 4-channel CAN FD" = "Supports"
+"Gigabit Ethernet to 4-channel CAN FD" = "Supports"
+"UDP to SocketCAN" = "Supports"

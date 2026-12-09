@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED X One Core - Narrow lens"
+vendor = "stereolabs"
+number = "ZED X One Core - Narrow lens"
+mpn = "ZED X One Core - Narrow lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED X One Core - Narrow lens (Monocular Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zedxone-core/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/4e8b0530047afe8469df9402d2f9f5f0cb85aa1c.step/ZED%20X%20ONE%20Core%20Narrow.step"
+subcategory = "mono-cameras"
+
+[model]
+file = "ZED X ONE Core Narrow.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/4e8b0530047afe8469df9402d2f9f5f0cb85aa1c.step/ZED%20X%20ONE%20Core%20Narrow.step"
+sha256 = "d868dee6ea27f0e1471a78f8a444481e653f7ca7d684b510f40c43caa6c429e0"
+size_bytes = 7082866
+format = "step"
+units = "m"
+units_declared = true
+bodies = 99
+solids = 67
+assembly = true
+body_names = ["ZED X ONE Core", "Spacer barebone", "Screw - Cheese Head Phillips - M1.4 x 0.3 x 5 - Steel - Natural - Zin\nc Plate - Glued", "Narrow lens <1>", "FOV", "Image plane", "Narrow Lens optic", "Narrow Lens mecha", "Camera Component - Lens Holder", "PCB ZED ONE Barebone <1>", "1085", "20525-x30E-02C RECE ASS''Y STEP R7 ALL", "ASSEMBLY <1>", "PinsArrayLR", "Body", "Camera Component - PCB Sensor - ZED X One GS <1>", "10132798-032100LF", "ZEDX-ONE-AR0234 V1.0_TOP", "05PITCH-50H-30PIN_ASM <1>", "TERMINAL", "PAD1", "PAD2", "05-50H-30PIN"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.207"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }"
+thumbnail_sha256 = "d868dee6ea27f0e1471a78f8a444481e653f7ca7d684b510f40c43caa6c429e0"
+loads_in_ocp = true
+triangles = 69021
+volume_mm3 = 10080.803
+bbox_mm = [[-21.555, -16.662, -6.183], [12.009, 10.339, 43.437]]
+size_mm = [33.564, 27.0, 49.62]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/04cbc10d10424b4d878dbaadeaa73284634241d7.pdf/ZED X One Core - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED X One Core - Narrow lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/4e8b0530047afe8469df9402d2f9f5f0cb85aa1c.step/ZED%20X%20ONE%20Core%20Narrow.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/4e8b0530047afe8469df9402d2f9f5f0cb85aa1c.step/ZED%20X%20ONE%20Core%20Narrow.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zedxone-core/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "mono-cameras"]
+
+[specs]
+dimensions = "27mm x 27mm x 33.61mm"
+mass = "14g"
+product_range = "Monocular Camera"

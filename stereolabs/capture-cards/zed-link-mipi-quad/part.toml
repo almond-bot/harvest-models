@@ -1,0 +1,65 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED Link MIPI Quad"
+vendor = "stereolabs"
+number = "ZED Link MIPI Quad"
+mpn = "ZED Link MIPI Quad"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED Link MIPI Quad (Capture Card)"
+category = "electronics"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-link-capture-card/mipi/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/2a71b61547360df63b73713a525a87bea8789eff.stp/ZED%20Link%20MIPI.stp"
+subcategory = "capture-cards"
+
+[model]
+file = "ZED Link MIPI.stp"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/2a71b61547360df63b73713a525a87bea8789eff.stp/ZED%20Link%20MIPI.stp"
+sha256 = "4f75e1ad186f7ee847456f0f9e0761d4b7e584549489a4e3ac6865705ce70997"
+size_bytes = 15503244
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 1
+assembly = true
+body_names = ["ASSEMBLY", "BODY"]
+schema = "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }"
+thumbnail_sha256 = "4f75e1ad186f7ee847456f0f9e0761d4b7e584549489a4e3ac6865705ce70997"
+loads_in_ocp = true
+triangles = 68816
+volume_mm3 = 7812.311
+bbox_mm = [[-0.0, 0.0, -16.843], [75.0, 40.2, 6.8]]
+size_mm = [75.0, 40.2, 23.643]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED Link MIPI.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/c56b9dbcfaed1e2b48295968a15b06536e87e18d.step/ZED Link MIPI.step"]
+extra_sha256 = ["3e9288d16e032b71715155dec84c6dd27c5e1f963892800e06e4f73bcb7851bc"]
+extra_size_bytes = [15444657]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/87226816703cfdf72ff91d6b3e514cc5c7d5b7f7.pdf/ZED Link Mipi Quad - Datasheet - V1.1 - 2026-09-08.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED Link MIPI Quad"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/2a71b61547360df63b73713a525a87bea8789eff.stp/ZED%20Link%20MIPI.stp"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/2a71b61547360df63b73713a525a87bea8789eff.stp/ZED%20Link%20MIPI.stp"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-link-capture-card/mipi/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "capture-cards"]
+
+[specs]
+dimensions = "75.0mm x 40.2mm x 12.46mm2.95\" x 1.58\" x 0.49\""
+mass = "28 g"
+product_range = "Capture Card"

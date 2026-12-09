@@ -1,0 +1,97 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J10422P-2EC"
+vendor = "damiao"
+number = "DM-J10422P-2EC"
+mpn = "DM-J10422P-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J10422P-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j10422p-2ec-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10422P-2EC.STEP?v=1772199351"
+subcategory = "actuators"
+
+[model]
+file = "DM-J10422P-2EC.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10422P-2EC.STEP?v=1772199351"
+sha256 = "952510250af71691000145a26faf28a5d3c228abbaae84023323eff6c45bb259"
+size_bytes = 14848761
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 29
+solids = 29
+assembly = false
+body_names = ["DM-J10422P-2EC外形图-20251231"]
+authoring_tool = "SolidWorks 2022"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "952510250af71691000145a26faf28a5d3c228abbaae84023323eff6c45bb259"
+loads_in_ocp = true
+triangles = 142945
+volume_mm3 = 739155.767
+bbox_mm = [[-60.14, -55.586, 13.512], [49.86, 54.414, 102.412]]
+size_mm = [110.0, 110.0, 88.9]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10422P-2EC_Gear_Motor_User_Manual_V1.1.pdf?v=1776616695"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-J10422P-Product_structure_diagram.pdf?v=1772199346", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM-J10422P-2EC_motor_User_Manual_V1.0.pdf?v=1773887647", "https://wiki.aifitlab.com/damiao-docs/dm-j10422p-2ec-v11-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-J10422P-2EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10422P-2EC.STEP?v=1772199351"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10422P-2EC.STEP?v=1772199351"
+source_page = "https://aifitlab.com/products/damiao-dm-j10422p-2ec-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "48 V"
+rated_torque = "100.0N.M"
+peak_torque = "400.0N.M"
+rated_speed = "100 RPM"
+no_load_speed = "120 RPM"
+gear_ratio = "1:22"
+outer_diameter = "110mm"
+height = "89.9mm"
+mass = "2700g"
+encoder = "17Bit"
+interface = "CAN@5Mbps (Max)"
+
+[specs_raw]
+Model = "DM-J10422P-2EC"
+"Nominal Voltage" = "48 V"
+"Rated Phase/Source Current" = "44.5A / 27.5A"
+"Peak Phase/Source Current" = "165.0A / 48.9A"
+"Rated Torque" = "100.0N.M"
+"Peak Torque" = "400.0N.M"
+"Rated Speed" = "100 RPM"
+"Max. No-load Speed" = "120 RPM"
+"Slot Number" = "36"
+"Pole Pairs" = "16"
+"Reduction Ratio" = "1:22"
+"Phase Inductance" = "38uH (@25°C)"
+"Phase Resistance" = "81mΩ (@25°C)"
+"Bore Size" = "12mm"
+"Outer Diameter" = "110mm"
+Height = "89.9mm"
+"Motor Weight" = "2700g"
+"Encoder Resolution" = "17Bit"
+"Encoder Accuracy" = "±0.03 degrees"
+"Number of Encoders" = "2"
+"Control Interface" = "CAN@5Mbps (Max)"
+"Tuning Interface" = "UART@921600bps"
+"Control Modes" = "MIT Mode / Velocity Mode / Position Mode / Torque Control Mode"
+Protection = "Driver over-temperature protection: Protection temperature is 120°C. The motor will exit \"Enable Mode\" when over-temperature occurs. Motor over-temperature protection: Can be set according to usage requirements. It is recommended not to exceed 100°C (setting above 110°C may burn the coil). The motor will exit \"Enable Mode\" when over-temperature occurs. Motor over-voltage protection: Can be set according to usage requirements. It is recommended not to exceed 65V. The motor will exit \"Enable Mode\" when over-voltage occurs. Communication loss protection: The motor will automatically exit \"Enable Mode\" if no CAN command is received within the set period. Motor over-current protection: Can be set according to usage requirements. It is recommended not to exceed 0.98. The motor will exit \"Enable Mode\" when over-current occurs. Motor under-voltage protection: If the power supply voltage is lower than the set value, the motor will exit \"Enable Mode\" (power supply voltage shall not be lower than 20V)."

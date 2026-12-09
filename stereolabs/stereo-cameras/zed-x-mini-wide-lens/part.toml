@@ -1,0 +1,66 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED X Mini - Wide lens"
+vendor = "stereolabs"
+number = "ZED X Mini - Wide lens"
+mpn = "ZED X Mini - Wide lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED X Mini - Wide lens (Stereo Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zedx/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/05083ccd74e4dc296a9cf87ac94c51fbfca8c03a.step/ZED%20X%20Mini%20Wide.step"
+subcategory = "stereo-cameras"
+
+[model]
+file = "ZED X Mini Wide.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/05083ccd74e4dc296a9cf87ac94c51fbfca8c03a.step/ZED%20X%20Mini%20Wide.step"
+sha256 = "d6ede5fed657bfdf669e1b5bfe419e1585896be46c679b3ca1e6be331f5d544c"
+size_bytes = 6140293
+format = "step"
+units = "m"
+units_declared = true
+bodies = 17
+solids = 12
+assembly = true
+body_names = ["ZED X MINI (shell)", "Camera Component - Body - ZED XM - Front", "Hexalobular socket cheese head screw M2x5 ISO14580", "Camera Component - XRing Seal - ZED X 50", "Camera Component - Body - ZED XM- Rear", "Camera Component - Body - ZED XM - 2mm - Cover <1>", "[ZEDX Mini rev2] Plastron v2", "PCB & lenses <1>", "Camera Component - Lens Holder - GMSL - M12x0.5x11", "Wide lens <1>", "FOV", "Wide lens", "Image plane", "Wide lens <2>", "Camera Component - Connector - FAKRA Plug"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.212"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }"
+thumbnail_sha256 = "d6ede5fed657bfdf669e1b5bfe419e1585896be46c679b3ca1e6be331f5d544c"
+loads_in_ocp = true
+triangles = 80770
+volume_mm3 = 78644.646
+bbox_mm = [[-57.939, -21.398, -3.366], [51.795, 37.789, 31.731]]
+size_mm = [109.735, 59.187, 35.097]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED X Mini - Wide lens.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/c8753dd6b1aa516ce1c4f2b865a56cd478054515.step/ZED X Mini - Wide lens.step"]
+extra_sha256 = ["f9aba9520fc0c1bddbdce9525f523cea04771862fbf7394e4a2ff743ddd921ab"]
+extra_size_bytes = [6123425]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/b8b8af28341847ca56e98af2743d63901303777f.pdf/ZED X - ZED X Mini - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED X Mini - Wide lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/05083ccd74e4dc296a9cf87ac94c51fbfca8c03a.step/ZED%20X%20Mini%20Wide.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/05083ccd74e4dc296a9cf87ac94c51fbfca8c03a.step/ZED%20X%20Mini%20Wide.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zedx/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "stereo-cameras"]
+
+[specs]
+dimensions = "94mm x 30mm x 37 mm"
+mass = "150 g"
+product_range = "Stereo Camera"

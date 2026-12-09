@@ -1,0 +1,66 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED Link Quad"
+vendor = "stereolabs"
+number = "ZED Link Quad"
+mpn = "ZED Link Quad"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED Link Quad (Capture Card)"
+category = "electronics"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-link-capture-card/gmsl2/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/93ee866a789f36a54b6e954ccfe61a352ae5860e.step/%5BZEDLink%5D%20ZEDLink%20Quad%20Rev1.1%20v2.step"
+subcategory = "capture-cards"
+
+[model]
+file = "[ZEDLink] ZEDLink Quad Rev1.1 v2.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/93ee866a789f36a54b6e954ccfe61a352ae5860e.step/%5BZEDLink%5D%20ZEDLink%20Quad%20Rev1.1%20v2.step"
+sha256 = "3c2586ff8e120bb39a1f037b9cf596a42b208093ada5be643551e5b66d261216"
+size_bytes = 8515230
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 30
+solids = 28
+assembly = true
+body_names = ["SL ZED LINK QUAD V1.1_STP_20231227_1030", "zedlink quad v1.0202308281740", "QTH-060-01-L-D-A_QTH-060-04-H-D-A-K-TR", "CON_EDGE_FAKRA_004_TH_RA_M_120X243_GNDPADS_B_410AF04NFTB2T1CZ", "M20-8760842P_M20-8760842P", "B2B-PH-K-S"]
+authoring_tool = "Autodesk Translation Framework v13.20.0.188"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }"
+thumbnail_sha256 = "3c2586ff8e120bb39a1f037b9cf596a42b208093ada5be643551e5b66d261216"
+loads_in_ocp = true
+triangles = 82274
+volume_mm3 = 13645.494
+bbox_mm = [[-19.65, -19.3, -15.243], [85.5, 35.7, 15.07]]
+size_mm = [105.15, 55.0, 30.313]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED Link Quad.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/9d226141304ca637bfe41d15ce77b70bf88dd3c9.step/ZED Link Quad.step"]
+extra_sha256 = ["05ae43e47bbfc0a8b501aaaabb1397a7628b2c94da0bcc8b33d0337c28172448"]
+extra_size_bytes = [11553005]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/73c1cac9a6c22f54b4524f5c4514babf623bba50.pdf/ZED Link Capture Card Quad - Datasheet - V1.3 - 2026-09-08.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED Link Quad"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/93ee866a789f36a54b6e954ccfe61a352ae5860e.step/%5BZEDLink%5D%20ZEDLink%20Quad%20Rev1.1%20v2.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/93ee866a789f36a54b6e954ccfe61a352ae5860e.step/%5BZEDLink%5D%20ZEDLink%20Quad%20Rev1.1%20v2.step"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-link-capture-card/gmsl2/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "capture-cards"]
+
+[specs]
+dimensions = "105.2mm x 54.0mm x 30.3 mm4.14\" x 2.13\" x 1.19\""
+mass = "53 g"
+product_range = "Capture Card"

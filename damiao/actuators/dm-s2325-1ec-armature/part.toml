@@ -1,0 +1,95 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-S2325-1EC armature variant"
+vendor = "damiao"
+number = "DM-S2325-1EC (armature)"
+mpn = "DM-S2325-1EC (armature)"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-2325 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-2325-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm-s2325-1ec_armature.stp?v=1759666708"
+subcategory = "actuators"
+
+[model]
+file = "dm-s2325-1ec_armature.stp"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm-s2325-1ec_armature.stp?v=1759666708"
+sha256 = "1be9da6f519a5aacd7a842292df54ba2e71a7ef404ca7762f469126a6f1fcdcf"
+size_bytes = 475914
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 1
+assembly = false
+body_names = ["NONE"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "1be9da6f519a5aacd7a842292df54ba2e71a7ef404ca7762f469126a6f1fcdcf"
+loads_in_ocp = true
+triangles = 7970
+volume_mm3 = 15851.282
+bbox_mm = [[-14.0, 34.736, -8.27], [14.0, 74.836, 23.73]]
+size_mm = [28.0, 40.1, 32.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S2325-1EC_User_Manual-1.pdf?v=1767964203"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S2325-1EC-Motor_Installation_Dimension_Drawing.pdf?v=1759666695", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S2325-1EC-armature-Motor_Installation_Dimension_Drawing.PDF?v=1759666663", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-s2325-1ec-v10-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-S2325-1EC (armature)"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm-s2325-1ec_armature.stp?v=1759666708"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm-s2325-1ec_armature.stp?v=1759666708"
+source_page = "https://aifitlab.com/products/damiao-dm-2325-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V (Wide-voltage drive supporting 24V—48V power supply.)"
+peak_current = "13A/7.5A"
+rated_torque = "5N.M"
+peak_torque = "2 N.M"
+rated_speed = "380rpm"
+no_load_speed = "560rpm"
+gear_ratio = "1:25"
+outer_diameter = "28mm"
+height = "77.6mm"
+mass = "172.2g"
+encoder = "Incremental encoder"
+interface = "CAN@1Mbps(Max)、FD CAN@5Mbps(Max)"
+
+[specs_raw]
+Model = "DM-2325"
+"Nominal Voltage" = "24 V (Wide-voltage drive supporting 24V—48V power supply.)"
+"Nominal Current" = "5A/3.2A"
+"Peak Current" = "13A/7.5A"
+"Nominal Torque" = "5N.M"
+"Peak Torque" = "2 N.M"
+"Nominal Speed" = "380rpm"
+"Max. No-load Speed" = "560rpm"
+"Reduction Ratio" = "1:25"
+"Pole Pairs" = "7"
+"Phase Inductance" = "75μH"
+"Phase Resistance" = "0.2915Ω"
+"Maximum radial load" = "395N"
+"Outer Diameter" = "28mm"
+Height = "77.6mm"
+"Motor Weight" = "172.2g"
+"Encoder Type" = "Incremental encoder"
+"Control Interface" = "CAN@1Mbps(Max)、FD CAN@5Mbps(Max)"
+"Configuration Interface" = "UART@921600bps"
+"Control Modes" = "MIT mode Speed Mode Position Mode"
+Protection = "Drive over temperature protection, protection temperature: 120℃, over temperature motor will exit the \"enable mode\" Motor overtemperature protection, set according to the use requirements, it is recommended not to exceed 100℃, the motor overtemperature will exit the \"enable mode\" Overvoltage protection of the motor, which can be set according to the use requirements. It is recommended not to exceed 60V. Overvoltage will exit the \"enable mode\". Communication loss protection, no CAN command received within the set period will automatically exit the \"enable mode\" Motor overcurrent protection, set according to the use requirements, it is recommended not to exceed 13A, the overcurrent will exit the \"enable mode\" Motor under-voltage protection, if the power supply voltage is lower than the set value, exit the \"enable mode\", the power supply voltage is not less than 15V"

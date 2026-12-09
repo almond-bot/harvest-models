@@ -1,0 +1,108 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X6-50-L"
+vendor = "myactuator"
+number = "RMD-X6-50-L"
+mpn = "RMD-X6-50-L"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X6-50-L Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x6-50-l-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-P20-50-E-L.STEP?v=1792400252"
+subcategory = "actuators"
+
+[model]
+file = "RMD-X6-P20-50-E-L.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-P20-50-E-L.STEP?v=1792400252"
+sha256 = "c03a453ad46844b16d33a98f8856d58bcc5803f1cd66f81a514588eedd3c039e"
+size_bytes = 12818859
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 48
+solids = 40
+assembly = true
+body_names = ["X6-P20-60-L驱动板", "80ZWC64LEG-1_0_0-06.STEP", "65PH20-16L-0-0-08.STEP", "80ZWC64LEG-1_0_0-02.STEP", "65PH20-16L-6-0-00_ASM.STEP", "65PH20-16L-0-0-04.STEP", "GBT70_1_M3X20.STEP", "80ZWC64LEG20-1_0_0-00-M_ASM.STEP", "65PH20-16L-3-0-00_ASM.STEP", "65PH20-16L-3-0-01.STEP", "65PH20-16L-2-0-00MC_ASM.STEP", "M2X14.STEP", "80ZWC64LEG20-1_0_0-06.STEP", "65PH20-16L-3-1-00_ASM.STEP", "80ZWC64LEG20-1_1_0-00_ASM.STEP", "65PH20-16L-0-0-07.STEP", "80ZWC64LEG-1_0_0-07.STEP", "X6-_________Default________.STEP", "80ZWC64LEG-1_0_0-10.STEP", "RMD-X6-P20-50-E-L 外形图"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "c03a453ad46844b16d33a98f8856d58bcc5803f1cd66f81a514588eedd3c039e"
+loads_in_ocp = true
+triangles = 180480
+volume_mm3 = 46232.156
+bbox_mm = [[-39.995, -26.25, -39.998], [39.995, 37.25, 39.998]]
+size_mm = [79.99, 63.5, 79.996]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-P20-50-E-L-PRODUCT_SPECIFICATION-_V1.0.pdf?v=1792400251"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X6-50-L-Drawing.pdf?v=1792400250", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X6-50-L_Motor_Accessories-1.pdf?v=1792599344"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X6-50-L"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-P20-50-E-L.STEP?v=1792400252"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-P20-50-E-L.STEP?v=1792400252"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x6-50-l-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "19.612"
+voltage = "48 V"
+no_load_speed = "176 RPM"
+rated_speed = "153 RPM"
+rated_torque = "20 N.m"
+rated_current = "9.5 A(rms) / 13.4 A(peak)"
+peak_torque = "45 N.m"
+backlash = "15 Arcmin"
+encoder = "Dual Encoder ABS 17BIT/19BIT"
+interface = "EtherCAT / CAN BUS"
+mass = "0.78 Kg"
+
+[specs_raw]
+Model = "X6-50-L"
+"Reduction Ratio" = "19.612"
+"Input Voltage" = "48 V"
+"Voltage Range" = "20-55 V"
+"No-load Speed" = "176 RPM"
+"No-load Input Current" = "0.9 A"
+"Rated Speed" = "153 RPM"
+"Rated Torque" = "20 N.m"
+"Rated Output Power" = "320 W"
+"Rated Phase Current" = "9.5 A(rms) / 13.4 A(peak)"
+"Peak Torque" = "45 N.m"
+"Stall Torque" = "50 N.m"
+"Stall Phase Current" = "35.4 A(rms)"
+Efficiency = "74.5 %"
+"Motor Back EMF Constant" = "11.7 Vdc/Krpm"
+"Module Torque Constant" = "1.8 N.m/A(rms) / 1.3 N.m/A(peak)"
+"Motor Line Resistance" = "0.4 Ω"
+"Motor Line Inductance" = "0.504 mH"
+"Pole Pairs" = "10"
+"Wiring Mode" = "Y"
+"Backdrive Torque" = "0.2 N.m"
+Backlash = "15 Arcmin"
+"Output Shaft Bearing Model" = "XRBT 505"
+"Axial Load C" = "1.2 KN"
+"Radial Load Cr" = "1.6 KN"
+"Moment of Inertia" = "0.0019 Kg.m²"
+"Encoder Type" = "Dual Encoder ABS 17BIT/19BIT"
+"Absolute Positioning Accuracy" = "0.4 Degree"
+"Repeat Positioning Accuracy" = "0.4 Degree"
+"Communication Interface" = "EtherCAT / CAN BUS"
+Weight = "0.78 Kg"
+"Insulation Class" = "F"
+Dimensions = "80x63.5 mm"
+"Hollow Shaft Diameter" = "8.6 mm"
+Note = "1. The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations. 2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."

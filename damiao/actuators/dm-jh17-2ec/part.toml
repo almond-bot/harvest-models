@@ -1,0 +1,96 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-JH17-2EC"
+vendor = "damiao"
+number = "DM-JH17-2EC"
+mpn = "DM-JH17-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-JH17-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-jh17-2ec-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17-2EC-step.STEP?v=1790598543"
+subcategory = "actuators"
+
+[model]
+file = "DM-JH17-2EC-step.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17-2EC-step.STEP?v=1790598543"
+sha256 = "632f575949cef7c2934f8753c2dc203cb357bfec5ac47dd06d5199a12093d96a"
+size_bytes = 18513578
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 75
+solids = 45
+assembly = true
+body_names = ["销钉3×12-GB119.1", "内六角沉头螺钉M3×14", "JH17-004-005", "H14&17驱动板", "内六角非标小头螺钉M3×4-头径4.5", "HS-17-xxx-III-DM-17", "DM-JH17-2EC-20260302", "JH17-006", "内六角非标小头螺钉M3×20-头径4.5", "内六角薄头螺钉M3×12", "内六角超薄头螺钉M2×5", "深沟球轴承6703-17×23×4", "JH17-001-003"]
+authoring_tool = "SolidWorks 2022"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "632f575949cef7c2934f8753c2dc203cb357bfec5ac47dd06d5199a12093d96a"
+loads_in_ocp = true
+triangles = 246732
+volume_mm3 = 206782.764
+bbox_mm = [[-40.0, -40.0, -40.0], [40.0, 32.0, 40.0]]
+size_mm = [80.0, 72.0, 80.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17-51_101-2EC_Gear_Motor_User_Manual_V1.0.pdf?v=1790598540"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17--2Product-instalation-drawing.pdf?v=1790598514"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-JH17-2EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17-2EC-step.STEP?v=1790598543"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17-2EC-step.STEP?v=1790598543"
+source_page = "https://aifitlab.com/products/damiao-dm-jh17-2ec-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Motor"]
+
+[specs]
+voltage = "24V (supports 24-48V)"
+rated_torque = "16 N·m / 24 N·m"
+peak_torque = "24 N·m / 54 N·m"
+rated_speed = "40 rpm / 20 rpm"
+gear_ratio = "51:1 / 101:1"
+outer_diameter = "80 mm"
+height = "70 mm"
+mass = "Approx. 985g"
+encoder = "17 bit"
+interface = "CAN @ 5Mbps (Max)"
+
+[specs_raw]
+Model = "DM-JH17-51-2EC / DM-JH17-101-2EC"
+"Rated Voltage" = "24V (supports 24-48V)"
+"Rated Phase / Supply Current" = "4.62A / 4.04A @ 24V; 4.62A / 3.98A @ 48V / 6.31A / 3.23A @ 24V; 6.31A / 1.72A @ 48V"
+"Peak Phase / Supply Current" = "12.94A / 7.88A @ 24V; 12.94A / 7.68A @ 48V / 16.85A / 6.56A @ 24V; 16.85A / 3.72A @ 48V"
+"Rated Torque" = "16 N·m / 24 N·m"
+"Peak Torque" = "24 N·m / 54 N·m"
+"Rated Speed" = "40 rpm / 20 rpm"
+"Max Allowable Speed" = "60 rpm / 30 rpm"
+"Gear Ratio" = "51:1 / 101:1"
+"Number of Pole Pairs" = "10"
+"Phase Inductance" = "107 µH (@25°C)"
+"Phase Resistance" = "0.161 Ω (@25°C)"
+"Outer Diameter" = "80 mm"
+Height = "70 mm"
+"Through Hole Size" = "15 mm"
+"Motor Weight" = "Approx. 985g"
+"Encoder Resolution" = "17 bit"
+"Number of Encoders" = "2"
+"Encoder Accuracy" = "±0.03 degrees"
+"Control Interface" = "CAN @ 5Mbps (Max)"
+"Tuning Interface" = "UART @ 921600 bps"
+"MIT Mode" = "Position & Velocity Mode"
+"Control Modes" = "Force-Position Hybrid Control, Cyclic Synchronous Position Mode, Cyclic Synchronous Velocity Mode, Cyclic Synchronous Torque Mode"
+Protection = "Driver over-temperature protection: 100°C, motor will exit enable mode. Motor over-temperature protection: configurable, recommended ≤90°C, motor will exit enable mode. Over-voltage protection: configurable, recommended ≤54V, motor will exit enable mode. Communication loss protection: if no CAN command is received within the set period, motor will exit enable mode. Over-current protection: configurable, recommended ≤0.98, motor will exit enable mode. Under-voltage protection: motor will exit enable mode if supply voltage falls below set value; supply voltage should not be lower than 20V."

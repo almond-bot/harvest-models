@@ -1,0 +1,88 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X8-S2"
+vendor = "myactuator"
+number = "RMD-X8-S2"
+mpn = "RMD-X8-S2"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X8-S2 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x8-s2-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_S2_Motor.step?v=1757846734"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_X8_S2_Motor.step"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_S2_Motor.step?v=1757846734"
+sha256 = "83c22ead021bdfc837d3729faef551d7b8cdfe4d7414cae59878f3b917ac8fab"
+size_bytes = 2426411
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 0
+assembly = false
+body_names = ["RMD-X8S2"]
+authoring_tool = "SolidWorks 2020"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "83c22ead021bdfc837d3729faef551d7b8cdfe4d7414cae59878f3b917ac8fab"
+loads_in_ocp = true
+triangles = 17685
+bbox_mm = [[-49.0, -49.0, -13.1], [49.0, 49.0, 44.9]]
+size_mm = [98.0, 98.0, 58.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMDX6-H-Information.pdf?v=1757103687"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-S2-Information.pdf?v=1757106850", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X8-S2"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_S2_Motor.step?v=1757846734"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_S2_Motor.step?v=1757846734"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x8-s2-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+interface = "CAN BUS :500Kbps/ 1Mbps RS485 BUS :115200/500K/1M/1.5K/2.5K"
+voltage = "48V"
+no_load_speed = "46RPM"
+rated_torque = "25N.m"
+mass = "900g"
+backlash = "15Arc min"
+
+[specs_raw]
+"ltem No." = "1033918040"
+"Control mode" = "Servo mode(Torque /Velocity/Position) Motion mode (feedforward torque'velocity/position)"
+"Communication Method & Baudrate" = "CAN BUS :500Kbps/ 1Mbps RS485 BUS :115200/500K/1M/1.5K/2.5K"
+"Input Voltage" = "48V"
+"No Load Speed" = "46RPM"
+"Nominal output Speed" = "40RPM"
+"Nominal current" = "3.2A"
+"Output Norminal power" = "110W"
+"Nominal torque" = "25N.m"
+Efficiency = "70%"
+"Overload coefficient" = "2"
+"Wire Resistance" = "0.27Ω"
+"Wire inductance" = "0.1mH"
+"Motor Speed constant" = "33rpm/v"
+"Motor Torque constant" = "0.3N.M/A"
+"Axial direction payload" = "985N"
+"Radial direction payload" = "1250N"
+"Rotor inertia" = "2670gcm²"
+"Motor weight" = "900g"
+"Reducer ratio" = "36:1"
+Backlash = "15Arc min"

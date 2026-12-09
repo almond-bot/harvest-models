@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED X One Core - Fisheye lens"
+vendor = "stereolabs"
+number = "ZED X One Core - Fisheye lens"
+mpn = "ZED X One Core - Fisheye lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED X One Core - Fisheye lens (Monocular Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zedxone-core/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/cbbdc508404e6afe82cbbfcc528ee2eaae35146a.step/ZED%20X%20ONE%20Core%20Fisheye.step"
+subcategory = "mono-cameras"
+
+[model]
+file = "ZED X ONE Core Fisheye.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/cbbdc508404e6afe82cbbfcc528ee2eaae35146a.step/ZED%20X%20ONE%20Core%20Fisheye.step"
+sha256 = "3bfc66695e66f5458580be760ae3d5b04d5ed308e5a45fede60bf79a0e44954d"
+size_bytes = 7234206
+format = "step"
+units = "m"
+units_declared = true
+bodies = 99
+solids = 67
+assembly = true
+body_names = ["ZED X ONE Core", "Spacer barebone", "Camera Component - Lens Holder Fisheye", "Screw - Cheese Head Phillips - M1.4 x 0.3 x 5 - Steel - Natural - Zin\nc Plate - Glued", "Fisheye lens <1>", "Simple FOV", "Image plane", "Infrared filter", "Fisheye lens", "PCB ZED ONE Barebone <1>", "1085", "20525-x30E-02C RECE ASS''Y STEP R7 ALL", "ASSEMBLY <1>", "PinsArrayLR", "Body", "Camera Component - PCB Sensor - ZED X One GS <1>", "10132798-032100LF", "ZEDX-ONE-AR0234 V1.0_TOP", "05PITCH-50H-30PIN_ASM <1>", "TERMINAL", "PAD1", "PAD2", "05-50H-30PIN"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.207"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }"
+thumbnail_sha256 = "3bfc66695e66f5458580be760ae3d5b04d5ed308e5a45fede60bf79a0e44954d"
+loads_in_ocp = true
+triangles = 71582
+volume_mm3 = 37257.847
+bbox_mm = [[-29.559, -34.53, -6.183], [20.013, 28.257, 40.318]]
+size_mm = [49.572, 62.787, 46.501]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/04cbc10d10424b4d878dbaadeaa73284634241d7.pdf/ZED X One Core - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED X One Core - Fisheye lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/cbbdc508404e6afe82cbbfcc528ee2eaae35146a.step/ZED%20X%20ONE%20Core%20Fisheye.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/cbbdc508404e6afe82cbbfcc528ee2eaae35146a.step/ZED%20X%20ONE%20Core%20Fisheye.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zedxone-core/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "mono-cameras"]
+
+[specs]
+dimensions = "27mm x 27mm x 29.72mm"
+mass = "17g"
+product_range = "Monocular Camera"

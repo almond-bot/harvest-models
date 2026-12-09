@@ -1,0 +1,58 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED"
+vendor = "stereolabs"
+number = "ZED"
+mpn = "ZED"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED (Stereo Camera)"
+category = "camera"
+product_url = "https://www.stereolabs.com/en-us/3dmodels"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/368b2f3e5359b7f5d534b630640c79e4140f38f5.step/ZED.step"
+subcategory = "stereo-cameras"
+
+[model]
+file = "ZED.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/368b2f3e5359b7f5d534b630640c79e4140f38f5.step/ZED.step"
+sha256 = "5b4e430b9b870ecf323e6340a086182ba812147c733767aab538873eb3490d6e"
+size_bytes = 187420
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 1
+assembly = false
+body_names = ["ZED"]
+authoring_tool = "FreeCAD"
+schema = "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }"
+thumbnail_sha256 = "5b4e430b9b870ecf323e6340a086182ba812147c733767aab538873eb3490d6e"
+loads_in_ocp = true
+triangles = 1918
+volume_mm3 = 152555.871
+bbox_mm = [[-87.349, -10.0, 27.505], [87.349, 31.6, 57.237]]
+size_mm = [174.698, 41.6, 29.732]
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/368b2f3e5359b7f5d534b630640c79e4140f38f5.step/ZED.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/368b2f3e5359b7f5d534b630640c79e4140f38f5.step/ZED.step"
+source_page = "https://www.stereolabs.com/en-us/3dmodels"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "stereo-cameras"]
+
+[specs]
+dimensions = "175mm x 30mm x 33mm"
+mass = "160 g"
+product_range = "Stereo Camera"

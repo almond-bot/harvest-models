@@ -1,0 +1,66 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED X One S - Wide lens"
+vendor = "stereolabs"
+number = "ZED X One S - Wide lens"
+mpn = "ZED X One S - Wide lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED X One S - Wide lens (Monocular Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zedxone/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/1cf7772916852c89a45415103ce6ce27a7c1a3eb.step/ZED%20X%20ONE%20S%20-%20Wide%20lens.step"
+subcategory = "mono-cameras"
+
+[model]
+file = "ZED X ONE S - Wide lens.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/1cf7772916852c89a45415103ce6ce27a7c1a3eb.step/ZED%20X%20ONE%20S%20-%20Wide%20lens.step"
+sha256 = "cd6c15d5061aaab08410b615b423880b8120c153ffd2eb7a8e14c39e03da676f"
+size_bytes = 1127012
+format = "step"
+units = "m"
+units_declared = true
+bodies = 13
+solids = 9
+assembly = true
+body_names = ["ZED X ONE S Wide", "Camera Component - Body - ZED X One S/HDR - Rear", "Hexalobular socket head cap screw ISO14579 M2x0.4x10", "Hexalobular socket cap head screw ISO14579 M2x5", "Camera Component - Connector - FAKRA Plug", "Camera Component - Seal - ZED X One", "Camera Component - Body - ZED X One S/HDR - Front", "Wide lens <1>", "FOV", "Wide lens", "Image plane"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.215"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }"
+thumbnail_sha256 = "cd6c15d5061aaab08410b615b423880b8120c153ffd2eb7a8e14c39e03da676f"
+loads_in_ocp = true
+triangles = 39999
+volume_mm3 = 24252.005
+bbox_mm = [[-29.353, -108.653, -35.243], [30.381, -42.721, -0.146]]
+size_mm = [59.735, 65.932, 35.097]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED X One S - Wide lens-2.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/6d9a2211098c91c98b66a282849b57431c565447.step/ZED X One S - Wide lens.step"]
+extra_sha256 = ["d5c6e5f28aa11f4b6285a0866855a369a72a76c3c806ec828528498b89041e01"]
+extra_size_bytes = [713781]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/4b762564ced67ad835988b0618170331bf1e2ab1.pdf/ZED X One S - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED X One S - Wide lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/1cf7772916852c89a45415103ce6ce27a7c1a3eb.step/ZED%20X%20ONE%20S%20-%20Wide%20lens.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/1cf7772916852c89a45415103ce6ce27a7c1a3eb.step/ZED%20X%20ONE%20S%20-%20Wide%20lens.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zedxone/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "mono-cameras"]
+
+[specs]
+dimensions = "25mm x 25mm x 38.7mm"
+mass = "37g"
+product_range = "Monocular Camera"

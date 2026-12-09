@@ -1,0 +1,51 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "iso-7380-1-m4x25"
+description = "Button head cap screw ISO 7380-1 M4×25"
+manufacturer = "ISO 7380-1 (generated)"
+mpn = "ISO 7380-1 M4x25"
+category = "fastener"
+subcategory = "button-head-screws"
+tags = ["a2", "belmetric", "button-head-screws", "fastener", "generated", "iso 7380", "iso 7380-1", "m4", "stainless"]
+source = "generated from the ISO 7380-1 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the shank is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/m4x0-7-button-head-cap-screw-a2-stainless-iso-7380-1/"
+
+[model]
+file = "iso-7380-1-m4x25.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "iso7380-1", size = "M4", pitch = 0.7, length = 25.0, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-3.8, -3.8, -25.0], [3.8, 3.8, 2.2]]
+size_mm = [7.6, 7.6, 27.2]
+volume_mm3 = 374.5349
+sha256 = "675462ce698bf3b2a416a8497fc37ddd4f62bbd7cf46d0c86b3c67fe6e302700"
+size_bytes = 46852
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the ISO 7380-1 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "ISO 7380-1"
+size = "M4"
+pitch_mm = 0.7
+also_known_as = "ISO 7380"
+length_mm = 25.0
+head_diameter_mm = 7.6
+head_height_mm = 2.2
+key_mm = 2.5
+threads = "cosmetic (nominal diameter)"
+materials = "A2-50 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "SB4X25SS", url = "https://belmetric.com/m4x0-7-button-head-cap-screw-a2-stainless-iso-7380-1/", material = "A2-50 Stainless Steel", finish = "Plain", standard = "ISO 7380-1", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pSB4X25SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/SB4X25SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/button-head-screws/iso-7380-1-a2-m4x25"]
+collector = "harvest-models/scripts/fasteners.py"

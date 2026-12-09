@@ -1,0 +1,66 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED X One GS - Narrow lens"
+vendor = "stereolabs"
+number = "ZED X One GS - Narrow lens"
+mpn = "ZED X One GS - Narrow lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED X One GS - Narrow lens (Monocular Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zedxone/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/89af32f51af3bc728dabe9fabce4865c8d68c28a.step/ZED%20X%20ONE%20GS%20Narrow%20-%202026-06-09.step"
+subcategory = "mono-cameras"
+
+[model]
+file = "ZED X ONE GS Narrow - 2026-06-09.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/89af32f51af3bc728dabe9fabce4865c8d68c28a.step/ZED%20X%20ONE%20GS%20Narrow%20-%202026-06-09.step"
+sha256 = "d4a9e0b2b6681d4605ebc81bfe4e5ff697940b1d2c83b0957fdb627837e21660"
+size_bytes = 2068977
+format = "step"
+units = "m"
+units_declared = true
+bodies = 10
+solids = 7
+assembly = true
+body_names = ["ZED X ONE GS 1.2 [BDC]", "ZED X One - Rear", "Hexalobular socket cheese head screw M2x5 ISO14580", "Hexalobular socket head cap screw ISO 14579 M2x12", "Hexalobular socket head cap screw ISO 14579 M2x18", "ZED X One - Front", "Narrow lens new <1>", "Narrow lens 4.6mm", "Image plane", "FOV", "Camera Component - Connector - FAKRA Plug"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.216"
+schema = "AUTOMOTIVE_DESIGN {1 0 10303 214 3 1 1}"
+thumbnail_sha256 = "d4a9e0b2b6681d4605ebc81bfe4e5ff697940b1d2c83b0957fdb627837e21660"
+loads_in_ocp = true
+triangles = 45825
+volume_mm3 = 15213.023
+bbox_mm = [[-12.543, -14.751, -26.341], [18.457, 16.249, 40.101]]
+size_mm = [31.0, 31.0, 66.442]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED X One GS - Narrow lens.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/f25edf5dbef3310a5a684fc974929e11b30837a0.step/ZED X One GS - Narrow lens.step"]
+extra_sha256 = ["62e5e7ca43d64b7417a899e5cc135b89cdd77369e4078eb95284b1fd4d607af2"]
+extra_size_bytes = [737232]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/5b7aa0e8edbfac4f5250532242f627b2aeac9842.pdf/ZED X One GS - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED X One GS - Narrow lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/89af32f51af3bc728dabe9fabce4865c8d68c28a.step/ZED%20X%20ONE%20GS%20Narrow%20-%202026-06-09.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/89af32f51af3bc728dabe9fabce4865c8d68c28a.step/ZED%20X%20ONE%20GS%20Narrow%20-%202026-06-09.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zedxone/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "mono-cameras"]
+
+[specs]
+dimensions = "31mm x 31mm x 49.3mm"
+mass = "55 g"
+product_range = "Monocular Camera"

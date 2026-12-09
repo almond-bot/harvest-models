@@ -1,0 +1,107 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X8-150"
+vendor = "myactuator"
+number = "RMD-X8-150"
+mpn = "RMD-X8-150"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X8-150 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x8-150-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X8-P20-150-E-03.STEP?v=1792400519"
+subcategory = "actuators"
+
+[model]
+file = "RMD-X8-P20-150-E-03.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X8-P20-150-E-03.STEP?v=1792400519"
+sha256 = "661b7a760280015c7bbc3abbe250a08ea56d8c15c8de88673897d9b22aaedb1f"
+size_bytes = 11009699
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 46
+solids = 42
+assembly = true
+body_names = ["3D_MC-X-800-H-20-E-48-05 V3.4_2026-09-18", "8MT.013.176-__________ A0_Default________.STEP", "M2X4.STEP", "8MT.034.069-________ A2.STEP", "_________Default________.STEP", "RMD-X8-P20-150-E-外形图", "________-0.STEP", "_________Default________-1.STEP", "M3X10.STEP", "______.STEP", "________.STEP", "8MT.013.216-____ A0_Default________.STEP"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "661b7a760280015c7bbc3abbe250a08ea56d8c15c8de88673897d9b22aaedb1f"
+loads_in_ocp = true
+triangles = 129498
+volume_mm3 = 117045.369
+bbox_mm = [[-48.132, -47.497, -46.123], [47.868, 48.503, 24.877]]
+size_mm = [96.0, 96.0, 71.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X8-150-L-Drawing.pdf?v=1792400517", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X8-P20-150-E-03-_N-V1.0.pdf?v=1792400518", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X8-150_Motor_Accessories-1.pdf?v=1792599345"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X8-150"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X8-P20-150-E-03.STEP?v=1792400519"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X8-P20-150-E-03.STEP?v=1792400519"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x8-150-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "19.612"
+voltage = "48 V"
+no_load_speed = "158 RPM"
+rated_speed = "127 RPM"
+rated_torque = "43 N.m"
+rated_current = "17.6 A(rms) / 24.89 A(peak)"
+peak_torque = "120 N.m"
+backlash = "15 Arcmin"
+encoder = "Dual Encoder ABS-17BIT/ABS-19BIT"
+interface = "EtherCAT / CAN BUS"
+mass = "1.33 Kg"
+
+[specs_raw]
+Model = "X8-150"
+"Reduction Ratio" = "19.612"
+"Input Voltage" = "48 V"
+"Voltage Range" = "20-55 V"
+"No-load Speed" = "158 RPM"
+"No-load Input Current" = "1.6 A"
+"Rated Speed" = "127 RPM"
+"Rated Torque" = "43 N.m"
+"Rated Output Power" = "574 W"
+"Rated Phase Current" = "17.6 A(rms) / 24.89 A(peak)"
+"Peak Torque" = "120 N.m"
+"Stall Torque" = "150 N.m"
+"Stall Phase Current" = "67.18 A(rms)"
+Efficiency = "75 %"
+"Motor Back EMF Constant" = "13.74 Vdc/Krpm"
+"Module Torque Constant" = "2.97 N.m/A(rms) / 2.1 N.m/A(peak)"
+"Motor Line Resistance" = "0.18 Ω"
+"Motor Line Inductance" = "0.33 mH"
+"Pole Pairs" = "10"
+"Wiring Mode" = "Y"
+"Backdrive Torque" = "0.34 N.m"
+Backlash = "15 Arcmin"
+"Output Shaft Bearing Model" = "CRBT 655"
+"Axial Load C" = "1.4 KN"
+"Radial Load Cr" = "1.9 KN"
+"Moment of Inertia" = "0.001029 Kg.m²"
+"Encoder Type" = "Dual Encoder ABS-17BIT/ABS-19BIT"
+"Absolute Positioning Accuracy" = "0.1 Degree"
+"Repeat Positioning Accuracy" = "0.2 Degree"
+"Communication Interface" = "EtherCAT / CAN BUS"
+Weight = "1.33 Kg"
+"Insulation Class" = "F"
+Dimensions = "96x71 mm"
+"Hollow Shaft Diameter" = "12.6 mm"
+Note = "1. The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations. 2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."

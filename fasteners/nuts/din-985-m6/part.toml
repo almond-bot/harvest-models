@@ -1,0 +1,49 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "din-985-m6"
+description = "Nylon insert lock nut DIN 985 M6"
+manufacturer = "DIN 985 (generated)"
+mpn = "DIN 985 M6"
+category = "fastener"
+subcategory = "nuts"
+tags = ["a2", "belmetric", "din 985", "fastener", "generated", "iso 10511", "m6", "nuts", "stainless"]
+source = "generated from the DIN 985 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the bore is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/nylon-locking-nut-a2-stainless-din-985/"
+
+[model]
+file = "din-985-m6.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "din985", size = "M6", pitch = 1.0, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-5.7735, -5.0, 0.0], [5.7735, 5.0, 6.0]]
+size_mm = [11.547, 10.0, 6.0]
+volume_mm3 = 307.4993
+sha256 = "1c94a973e49a6a79b0a252c70cbd8a33b9eeffda995148af11f79e7a145c03b4"
+size_bytes = 43324
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the DIN 985 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "DIN 985"
+size = "M6"
+pitch_mm = 1.0
+also_known_as = "ISO 10511"
+height_mm = 6.0
+across_flats_mm = 10.0
+threads = "cosmetic (nominal diameter)"
+materials = "A2-70 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "NN6SS", url = "https://belmetric.com/nylon-locking-nut-a2-stainless-din-985/", material = "A2-70 Stainless Steel", finish = "Plain", standard = "DIN 985 (ISO 10511)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pNN6SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/NN6SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/nuts/din-985-a2-m6"]
+collector = "harvest-models/scripts/fasteners.py"

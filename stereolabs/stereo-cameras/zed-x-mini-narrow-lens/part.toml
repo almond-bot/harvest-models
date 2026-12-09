@@ -1,0 +1,66 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED X Mini - Narrow lens"
+vendor = "stereolabs"
+number = "ZED X Mini - Narrow lens"
+mpn = "ZED X Mini - Narrow lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED X Mini - Narrow lens (Stereo Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zedx/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/d47ce5d36030b090701e5f4dfc2fbe5d3556c401.step/ZED%20X%20Mini%20Narrow.step"
+subcategory = "stereo-cameras"
+
+[model]
+file = "ZED X Mini Narrow.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/d47ce5d36030b090701e5f4dfc2fbe5d3556c401.step/ZED%20X%20Mini%20Narrow.step"
+sha256 = "bd36476ec54e6e1ee349734cc64c72561cdaf0cc37a70a4f7187c8cc3063dd47"
+size_bytes = 5659348
+format = "step"
+units = "m"
+units_declared = true
+bodies = 29
+solids = 17
+assembly = true
+body_names = ["RAW ZED XM 4.6mm", "Hexalobular socket cheese head screw ISO 14579 M2x6", "Screw - Cheese Head Phillips - M1.4 x 0.3 x 5 - Steel - Natural - Zin\nc Plate - Glued", "Camera component - Wisesheet - 20x20x1mm", "Camera Component - XRing Seal - ZED X 50", "Hexalobular socket pan head screw ISO 14583 M2x5", "Camera Component - ZED X - Label - ID", "Camera Component - Lens Holder - GMSL - NP", "Camera Component - Body - ZED XM- Rear", "Hexalobular socket cheese head screw ISO 14580 M2x8", "Narrow lens new <2>", "FOV", "Image plane", "Narrow lens 4.6mm", "Cover narrow lenses - ZED X MINI", "Narrow lens new <1>", "GMSL - Fakra Connector Neutral Type Z <1>", "Camera Component - Connector - FAKRA Plug", "ZED-XG120-ASM_SMB-JACK-TO-FAKRA-PLUG-ADAPTER v1", "Camera Component - Body - ZED XM - Front"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.216"
+schema = "AUTOMOTIVE_DESIGN {1 0 10303 214 3 1 1}"
+thumbnail_sha256 = "bd36476ec54e6e1ee349734cc64c72561cdaf0cc37a70a4f7187c8cc3063dd47"
+loads_in_ocp = true
+triangles = 103632
+volume_mm3 = 51179.862
+bbox_mm = [[-129.447, -23.73, -58.152], [-36.018, 8.088, 1.325]]
+size_mm = [93.43, 31.818, 59.478]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED X Mini - Narrow lens.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/e67d8e1ff7bd7833ff362df24fc948a034df8f38.step/ZED X Mini - Narrow lens.step"]
+extra_sha256 = ["f5b8361f3b3208346c168f3b1cddbca1ed25a89fee1b86e510d93fdd53845fc0"]
+extra_size_bytes = [6224712]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/b8b8af28341847ca56e98af2743d63901303777f.pdf/ZED X - ZED X Mini - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED X Mini - Narrow lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/d47ce5d36030b090701e5f4dfc2fbe5d3556c401.step/ZED%20X%20Mini%20Narrow.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/d47ce5d36030b090701e5f4dfc2fbe5d3556c401.step/ZED%20X%20Mini%20Narrow.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zedx/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "stereo-cameras"]
+
+[specs]
+dimensions = "94mm x 30mm x 37 mm"
+mass = "150 g"
+product_range = "Stereo Camera"

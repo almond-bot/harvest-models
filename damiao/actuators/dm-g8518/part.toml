@@ -1,0 +1,93 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-G8518"
+vendor = "damiao"
+number = "DM-G8518"
+mpn = "DM-G8518"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-G8518 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-g8518-motor"
+source = "https://gitee.com/kit-miao/DM-G8518/raw/master/3D%E6%A8%A1%E5%9E%8B/G8518-3d.STEP"
+subcategory = "actuators"
+
+[model]
+file = "G8518-3d.STEP"
+url = "https://gitee.com/kit-miao/DM-G8518/raw/master/3D%E6%A8%A1%E5%9E%8B/G8518-3d.STEP"
+sha256 = "4ed6f930f86e45f0c9033ed5ceaf371d7af1e3a85840037927e6e87ad78da1b1"
+size_bytes = 7796845
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 27
+solids = 27
+assembly = false
+body_names = ["D8520-3d"]
+authoring_tool = "SolidWorks 2024"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "4ed6f930f86e45f0c9033ed5ceaf371d7af1e3a85840037927e6e87ad78da1b1"
+loads_in_ocp = true
+triangles = 81930
+volume_mm3 = 245412.758
+bbox_mm = [[-48.0, -23.7, -48.0], [48.0, 28.8, 48.0]]
+size_mm = [96.0, 52.5, 96.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-G8518-Drawing.pdf?v=1787586559", "https://gitee.com/kit-miao/DM-G8518"]
+
+[license]
+license = "DAMIAO proprietary (public materials); downloaded from DAMIAO's Gitee on use, not redistributed"
+attribution = "DAMIAO DM-G8518"
+model_url = "https://gitee.com/kit-miao/DM-G8518/raw/master/3D%E6%A8%A1%E5%9E%8B/G8518-3d.STEP"
+terms_url = "https://gitee.com/kit-miao/damiao"
+terms_quote = "No LICENSE file in DAMIAO's public Gitee repositories (repository licence: none). README: 'This repository is DAMIAO's public material entry point' (本仓库是达妙对外资料总入口)."
+redistribution = "unclear"
+distribution = "link-only"
+assessment = "The files are deliberately public ('public materials') but carry no licence, so copyright is reserved. This catalog does not contain the file: it links to DAMIAO's own Gitee repository, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://gitee.com/kit-miao/DM-G8518/raw/master/3D%E6%A8%A1%E5%9E%8B/G8518-3d.STEP"
+source_page = "https://gitee.com/kit-miao/DM-G8518"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Motor"]
+
+[specs]
+voltage = "24 V (Supports 24–48 V)"
+rated_torque = "1.9 N·m"
+peak_torque = "8.78 N·m"
+rated_speed = "1000 rpm @ 24 V 2000 rpm @ 48 V"
+outer_diameter = "96 mm"
+height = "52.5 mm"
+mass = "831 g"
+encoder = "17 Bit"
+interface = "CAN @ 5 Mbps (Maximum)"
+
+[specs_raw]
+"Motor Model" = "DM-G8518"
+"Rated Voltage" = "24 V (Supports 24–48 V)"
+"Rated Phase / Supply Current" = "9.55 A / 10.51 A @ 24 V 9.55 A / 10.05 A @ 48 V"
+"Peak Phase / Supply Current" = "36.1 A / 33.05 A @ 24 V 36.1 A / 18.05 A @ 48 V"
+"Rated Torque" = "1.9 N·m"
+"Peak Torque" = "8.78 N·m"
+"Rated Speed" = "1000 rpm @ 24 V 2000 rpm @ 48 V"
+"Peak Speed" = "1290 rpm @ 24 V 2590 rpm @ 48 V"
+"Slot Count" = "36"
+"Pole-Pair Count" = "16"
+"Phase Inductance" = "105 μH @ 25 °C"
+"Phase Resistance" = "0.225 Ω @ 25 °C"
+"Outer Diameter" = "96 mm"
+Height = "52.5 mm"
+"Central Bore Diameter" = "33 mm"
+"Motor Weight" = "831 g"
+"Encoder Resolution" = "17 Bit"
+"Encoder Accuracy" = "±0.03°"
+"Encoder Quantity" = "1"
+"Encoder Type" = "Single Encoder (Single-Turn)"
+"Control Interface" = "CAN @ 5 Mbps (Maximum)"
+"Parameter-Tuning Interface" = "UART @ 921600 bps"
+"Control Modes" = "MIT Mode; Position Mode; Velocity Mode; Force-position hybrid control mode"
+Protection = "Drive over-temperature protection: Protection temperature: 120°C. If overtemperature occurs, the motor will exit \"enable mode\". Motor over-temperature protection: Set according to usage requirements; recommended not to exceed 100°C. If overtemperature occurs, the motor will exit \"enable mode\". Motor over-voltage protection: Set according to usage requirements; recommended not to exceed 54V. If overvoltage occurs, it will exit \"enable mode\". Communication loss protection: If no CAN command is received within the set period, it will automatically exit \"enable mode\". Motor over-current protection: Set according to usage requirements; recommended not to exceed 0.98. If overcurrent occurs, it will exit \"enable mode\". Motor under-voltage protection: If the supply voltage falls below the set value, it will exit \"enable mode\". The supply voltage should not be lower than 20V."

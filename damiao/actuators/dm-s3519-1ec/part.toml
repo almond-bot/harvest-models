@@ -1,0 +1,94 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-S3519-1EC"
+vendor = "damiao"
+number = "DM-S3519-1EC"
+mpn = "DM-S3519-1EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-S3519-1EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-s3519-1ec-servo-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_S3519_1EC_Motor.stp?v=1757503552"
+subcategory = "actuators"
+
+[model]
+file = "DAMIAO_DM_S3519_1EC_Motor.stp"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_S3519_1EC_Motor.stp?v=1757503552"
+sha256 = "37848c0819256ad8a9be3410aca4490bb92396410f52cec3e87db1867906015c"
+size_bytes = 3050083
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 29
+solids = 29
+assembly = true
+body_names = ["3510_3D_100_1", "2100_2__STP_1__20__1_1", "2100_2__STP_1__21__1_1", "2100_2__STP_1__6__1_1", "2100_2__STP_1__11__1_1", "2100_2__STP_1__12__1_1", "2100_2__STP_1__27__1_1", "2100_2__STP_1__1__1_1", "2100_2__STP_1__22__1_1", "2100_2__STP_1__18__1_1", "2100_2__STP_1__26__1_1", "2100_2__STP_1__14__1_1", "2100_2__STP_1__15__1_1", "2100_2__STP_1__23__1_1", "2100_2__STP_1__24__1_1", "2100_2__STP_1__16__1_1", "2100_2__STP_1__17__1_1", "2100_2__STP_1__10__1_1", "2100_2__STP_1__13__1_1", "2100_2__STP_1__5__1_1", "2100_2__STP_1__7__1_1", "2100_2__STP_1__8__1_1", "2100_2__STP_1__25__1_1", "2100_2__STP_1__9__1_1", "2100_2__STP_1__3__1_1", "2100_2__STP_1__4__1_1", "2100_2__STP_1__19__1_1", "2100_2__STP_1__2__1_1", "2100_2__1_1", "MOTOR3510-V1_0_1__2", "DM_3510_-3D_1_20001_1", "DM_3510_3D-241021"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "37848c0819256ad8a9be3410aca4490bb92396410f52cec3e87db1867906015c"
+loads_in_ocp = true
+triangles = 68640
+volume_mm3 = 80983.466
+bbox_mm = [[-21.0, 0.0, -28.011], [21.007, 91.5, 21.0]]
+size_mm = [42.007, 91.5, 49.011]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S3519-1EC_User_Manual-1-1.pdf?v=1767964194"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S3519-1EC_instalation_drawing.pdf?v=1748836819", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-s3519-1ec-v11-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-S3519-1EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_S3519_1EC_Motor.stp?v=1757503552"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_S3519_1EC_Motor.stp?v=1757503552"
+source_page = "https://aifitlab.com/products/damiao-dm-s3519-1ec-servo-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V (wide-voltage version, supporting power supply of 15V—52V)"
+peak_current = "20.5A"
+rated_torque = "3.5 N.M"
+peak_torque = "7.8 N.M"
+rated_speed = "395rpm"
+no_load_speed = "435rpm"
+gear_ratio = "3591/187(1:19.2)"
+outer_diameter = "42mm"
+height = "91.5mm"
+mass = "396g"
+encoder = "14Bit"
+interface = "CAN"
+
+[specs_raw]
+Model = "DM-S3519-1EC"
+"Nominal Voltage" = "24 V (wide-voltage version, supporting power supply of 15V—52V)"
+"Nominal Current" = "9.2A"
+"Peak Current" = "20.5A"
+"Nominal Torque" = "3.5 N.M"
+"Peak Torque" = "7.8 N.M"
+"Nominal Speed" = "395rpm"
+"Max. No-load Speed" = "435rpm"
+"Reduction Ratio" = "3591/187(1:19.2)"
+"Pole Pairs" = "7"
+"Phase Inductance" = "55μH"
+"Phase Resistance" = "0.2Ω"
+"Outer Diameter" = "42mm"
+Height = "91.5mm"
+"Motor Weight" = "396g"
+"Encoder Resolution" = "14Bit"
+"Encoder Quantity" = "2"
+"Encoder Type" = "Incremental Encoder"
+"Control Interface" = "CAN"
+"Configuration Interface" = "UART@921600bps"

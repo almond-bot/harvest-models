@@ -1,0 +1,96 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J3507-2EC"
+vendor = "damiao"
+number = "DM-J3507-2EC"
+mpn = "DM-J3507-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J3507-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j3507-2ec-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm_3507_3d.STEP?v=1759679560"
+subcategory = "actuators"
+
+[model]
+file = "dm_3507_3d.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm_3507_3d.STEP?v=1759679560"
+sha256 = "583b499c3a9331614956861780ea5259597d39582d91ad0310fe0e447049d1db"
+size_bytes = 4440459
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 15
+solids = 6
+assembly = true
+body_names = ["3505_3D0001_Défaut", "DM3505_V3_0-240508A_Défaut", "_M2_5-60001_Défaut", "3505_0002_Défaut", "dm_3505_3d-241021", "3505_00_Défaut", "M2-5_Défaut"]
+authoring_tool = "SolidWorks 2020"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "583b499c3a9331614956861780ea5259597d39582d91ad0310fe0e447049d1db"
+loads_in_ocp = true
+triangles = 100886
+volume_mm3 = 6342.894
+bbox_mm = [[-23.0, 0.0, -23.0], [23.0, 37.9, 23.0]]
+size_mm = [46.0, 37.9, 46.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J3507-2EC_Gear_Motor_User_Manual_V1.1.pdf?v=1776534871"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_3508-7-Motor_Installation_Dimension_Drawing.PDF?v=1759679546", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J3507-2EC-V1.0_User_Manual.pdf?v=1767975063", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-j3507-2ec-v11-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-J3507-2EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm_3507_3d.STEP?v=1759679560"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm_3507_3d.STEP?v=1759679560"
+source_page = "https://aifitlab.com/products/damiao-dm-j3507-2ec-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V"
+peak_current = "8.3A(4A)"
+rated_torque = "0.8N.M"
+peak_torque = "3N.M"
+rated_speed = "150rpm"
+no_load_speed = "460rpm"
+gear_ratio = "7:1"
+outer_diameter = "46mm"
+height = "37.9mm"
+mass = "150g"
+encoder = "14-bit"
+interface = "CAN@1Mbps"
+
+[specs_raw]
+Model = "DM-J3507-2EC"
+"Nominal Voltage" = "24 V"
+"Nominal Current" = "3.0A(1.2A)"
+"Peak Current" = "8.3A(4A)"
+"Nominal Torque" = "0.8N.M"
+"Peak Torque" = "3N.M"
+"Nominal Speed" = "150rpm"
+"Max. No-load Speed" = "460rpm"
+"Reduction Ratio" = "7:1"
+"Pole Pairs" = "14"
+"Phase Inductance" = "235μH"
+"Phase Resistance" = "0.8Ω"
+"Outer Diameter" = "46mm"
+Height = "37.9mm"
+"Motor Weight" = "150g"
+"Encoder Resolution" = "14-bit"
+"Number of Encoders" = "2"
+"Encoder Type" = "Magnetic"
+"Control Interface" = "CAN@1Mbps"
+"Configuration Interface" = "UART@921600bps"
+"Control Modes" = "MIT mode Speed Mode Position Mode"
+Protection = "Drive over temperature protection, protection temperature: 120℃, over temperature motor will exit the \"enable mode\" Motor overtemperature protection, set according to the use requirements, it is recommended not to exceed 100℃, the motor overtemperature will exit the \"enable mode\" Overvoltage protection of the motor, which can be set according to the use requirements. It is recommended not to exceed 30V. Overvoltage will exit the \"enable mode\". Communication loss protection, no CAN command received within the set period will automatically exit the \"enable mode\" Motor overcurrent protection, set according to the use requirements, it is recommended not to exceed 9.8A, the overcurrent will exit the \"enable mode\" Motor under-voltage protection, if the power supply voltage is lower than the set value, exit the \"enable mode\", the power supply voltage is not less than 15V"

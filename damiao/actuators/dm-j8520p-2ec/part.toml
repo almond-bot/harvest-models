@@ -1,0 +1,100 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J8520P-2EC"
+vendor = "damiao"
+number = "DM-J8520P-2EC"
+mpn = "DM-J8520P-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J8520P-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j8520p-2ec-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8520P-2EC-step.zip?v=1795747225"
+subcategory = "actuators"
+
+[model]
+file = "DM-J8520P-2EC.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8520P-2EC-step.zip?v=1795747225"
+sha256 = "ea569daeee7b54a93a756e3e93cedead8c355f9e51e1e746f2e7fff98ea382b5"
+size_bytes = 32397740
+archive_member = "DM-J8520P-2EC.STEP"
+archive_sha256 = "38d52794c5b1eb1b090f95ef1832f225760fffeaf082b24f70197430d05b0d5d"
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 22
+solids = 22
+assembly = false
+body_names = ["DM-J8520P-2EC模型_20261010"]
+authoring_tool = "SolidWorks 2022"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "ea569daeee7b54a93a756e3e93cedead8c355f9e51e1e746f2e7fff98ea382b5"
+loads_in_ocp = true
+triangles = 330722
+volume_mm3 = 386565.557
+bbox_mm = [[-56.227, -29.999, 121.293], [33.773, 60.001, 191.293]]
+size_mm = [90.0, 90.0, 70.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8520P-2EC-2D-Drawing.pdf?v=1795747180"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-J8520P-2EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8520P-2EC-step.zip?v=1795747225"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8520P-2EC-step.zip?v=1795747225"
+source_page = "https://aifitlab.com/products/damiao-dm-j8520p-2ec-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Motor"]
+
+[specs]
+voltage = "48V"
+rated_current = "13.86A"
+peak_current = "41.60A"
+rated_torque = "50NM"
+peak_torque = "176NM"
+rated_speed = "120rpm"
+gear_ratio = "20:1"
+outer_diameter = "90mm"
+height = "70mm"
+mass = "Approx. 1392g"
+encoder = "17-bit"
+interface = "CAN@5Mbps(MAX)"
+
+[specs_raw]
+Model = "DM-J8520P-2EC"
+"Rated Voltage" = "48V"
+"Rated Power Supply Current" = "15.01A"
+"Rated Phase Current" = "13.86A"
+"Peak Power Supply Current" = "23.28A"
+"Peak Phase Current" = "41.60A"
+"Rated Torque" = "50NM"
+"Peak Torque" = "176NM"
+"Rated Speed" = "120rpm"
+"No-load Maximum Speed" = "124RPM"
+"Reduction Ratio" = "20:1"
+"Pole Pairs" = "16"
+"Phase Inductance" = "75uh"
+"Phase Resistance" = "0.1Ω"
+"Slot Number" = "32"
+"Outer Diameter" = "90mm"
+Height = "70mm"
+"Motor Weight" = "Approx. 1392g"
+"Encoder Resolution" = "17-bit"
+"Number of Encoders" = "2"
+"Encoder Type" = "Inductive Encoder"
+"Control Interface" = "CAN@5Mbps(MAX)"
+"Parameter Tuning Interface" = "UART@921600bps"
+"Control Mode" = "MIT Mode"
+Protection = "Drive over-temperature protection, protection temperature: 120℃, over-temperature motor will exit \"Enable Mode\"."

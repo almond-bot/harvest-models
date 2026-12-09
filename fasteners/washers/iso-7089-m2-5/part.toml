@@ -1,0 +1,50 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "iso-7089-m2-5"
+description = "Plain washer ISO 7089 M2.5"
+manufacturer = "ISO 7089 (generated)"
+mpn = "ISO 7089 M2.5"
+category = "fastener"
+subcategory = "washers"
+tags = ["a2", "belmetric", "din 125", "din 125-a", "fastener", "generated", "iso 7089", "m2.5", "stainless", "washers"]
+source = "generated from the ISO 7089 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the bore is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/flat-washer-a2-stainless-din-125a/"
+
+[model]
+file = "iso-7089-m2-5.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "iso7089", size = "M2.5", pitch = 0.45, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-3.0, -3.0, 0.0], [3.0, 3.0, 0.5]]
+size_mm = [6.0, 6.0, 0.5]
+volume_mm3 = 11.2744
+sha256 = "e2537862a7dc2c2ec3696b785072b6b5363ecfffd74136b07726fe44ad2676c0"
+size_bytes = 9260
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the ISO 7089 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "ISO 7089"
+size = "M2.5"
+pitch_mm = 0.45
+also_known_as = "DIN 125-A, DIN 125"
+inner_diameter_mm = 2.7
+outer_diameter_mm = 6.0
+thickness_mm = 0.5
+threads = "cosmetic (nominal diameter)"
+materials = "A2 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "WF2.5SS", url = "https://belmetric.com/flat-washer-a2-stainless-din-125a/", material = "A2 Stainless Steel", finish = "Plain", standard = "DIN 125-A (ISO 7089)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pWF2_5SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/WF2.5SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/washers/din-125a-a2-m2-5"]
+collector = "harvest-models/scripts/fasteners.py"

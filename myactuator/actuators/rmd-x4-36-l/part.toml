@@ -1,0 +1,108 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X4-36-L"
+vendor = "myactuator"
+number = "RMD-X4-36-L"
+mpn = "RMD-X4-36-L"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X4-36-L Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x4-36-l-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-P36-36-E-L.STEP?v=1792399981"
+subcategory = "actuators"
+
+[model]
+file = "RMD-X4-P36-36-E-L.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-P36-36-E-L.STEP?v=1792399981"
+sha256 = "79eb0f13ca547391d9336a062afc8bb55473dbaa10d710a18f20e2053799ed68"
+size_bytes = 12041938
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 43
+solids = 37
+assembly = true
+body_names = ["44PH36-13L-5-0-00_ASM.STEP.STEP.STEP", "X4-L ______.STEP.STEP", "GBT70_1_M3X12-O.STEP.STEP.STEP", "44PH36-13L-3-0-00MC_ASM.STEP.STEP.STEP", "OEM-X4-P36-27 ______.STEP.STEP.STEP", "RMD-X4-P36-36-E-L 外形图  261016", "X4____-________.STEP.STEP.STEP", "56ZWCO60LEG36-3_0_0-01.STEP.STEP.STEP", "X4-L ______-0.STEP.STEP", "44PH36-13L-5-0-03.STEP.STEP.STEP", "122ZWCO64LE-2_0_0-11.STEP.STEP.STEP", "8MT.013.210-________ A0.STEP.STEP.STEP", "56ZWCO60LEG36-3_0_0-02.STEP.STEP.STEP", "M2X14.STEP.STEP.STEP", "XMT.105.011_Default________.STEP.STEP.STEP"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "79eb0f13ca547391d9336a062afc8bb55473dbaa10d710a18f20e2053799ed68"
+loads_in_ocp = true
+triangles = 220185
+volume_mm3 = 20536.64
+bbox_mm = [[-27.5, -27.5, -28.5], [27.5, 27.5, 32.5]]
+size_mm = [55.0, 55.0, 61.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-P36-36-E-L-PRODUCT_SPECIFICATION-_V1.0.pdf?v=1792399979"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-36-L-Drawing.pdf?v=1792399977", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X4-36-L_Motor_Accessories-1.pdf?v=1792599344"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X4-36-L"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-P36-36-E-L.STEP?v=1792399981"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-P36-36-E-L.STEP?v=1792399981"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x4-36-l-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "36"
+voltage = "24 V"
+no_load_speed = "111 RPM"
+rated_speed = "83 RPM"
+rated_torque = "10.5 N.m"
+rated_current = "6.1 A(rms) / 8.6 A(peak)"
+peak_torque = "30 N.m"
+backlash = "15 Arcmin"
+encoder = "Dual Encoder ABS 17BIT/18BIT"
+interface = "EtherCAT / CAN BUS"
+mass = "0.36 Kg"
+
+[specs_raw]
+Model = "X4-36-L"
+"Reduction Ratio" = "36"
+"Input Voltage" = "24 V"
+"Voltage Range" = "20-55 V"
+"No-load Speed" = "111 RPM"
+"No-load Input Current" = "0.9 A"
+"Rated Speed" = "83 RPM"
+"Rated Torque" = "10.5 N.m"
+"Rated Output Power" = "100 W"
+"Rated Phase Current" = "6.1 A(rms) / 8.6 A(peak)"
+"Peak Torque" = "30 N.m"
+"Stall Torque" = "36 N.m"
+"Stall Phase Current" = "21.2 A(rms)"
+Efficiency = "64.7 %"
+"Motor Back EMF Constant" = "4.3 Vdc/krpm"
+"Module Torque Constant" = "1.8 N.m/A(rms) / 1.3 N.m/A(peak)"
+"Motor Line Resistance" = "0.4 Ω"
+"Motor Line Inductance" = "0.18 mH"
+"Pole Pairs" = "11"
+"Wiring Mode" = "Y"
+"Backdrive Torque" = "0.2 N.m"
+Backlash = "15 Arcmin"
+"Output Shaft Bearing Model" = "XRBT 30S"
+"Axial Load C" = "1.0 KN"
+"Radial Load Cr" = "1.3 KN"
+"Moment of Inertia" = "0.000082 Kg.m²"
+"Encoder Type" = "Dual Encoder ABS 17BIT/18BIT"
+"Absolute Positioning Accuracy" = "0.4 Degree"
+"Repeat Positioning Accuracy" = "0.3 Degree"
+"Communication Interface" = "EtherCAT / CAN BUS"
+Weight = "0.36 Kg"
+"Insulation Class" = "F"
+Dimensions = "55x61 mm"
+"Hollow Shaft Diameter" = "-"
+Note = "1. The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations. 2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."

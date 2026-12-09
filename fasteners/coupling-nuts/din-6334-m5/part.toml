@@ -1,0 +1,48 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "din-6334-m5"
+description = "Coupling nut (3d long) DIN 6334 M5×15"
+manufacturer = "DIN 6334 (generated)"
+mpn = "DIN 6334 M5"
+category = "fastener"
+subcategory = "coupling-nuts"
+tags = ["a2", "belmetric", "coupling-nuts", "din 6334", "fastener", "generated", "m5", "stainless"]
+source = "generated from the DIN 6334 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the bore is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/hex-coupler-nut-a2-stainless-din-6334/"
+
+[model]
+file = "din-6334-m5.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "din6334", size = "M5", pitch = 0.8, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-4.6188, -4.0, 0.0], [4.6188, 4.0, 15.0]]
+size_mm = [9.238, 8.0, 15.0]
+volume_mm3 = 533.9861
+sha256 = "6ade767193eccce6795ed6589e891587ca43c389cbd5ac6340b38dbcfede211d"
+size_bytes = 46647
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the DIN 6334 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "DIN 6334"
+size = "M5"
+pitch_mm = 0.8
+length_mm = 15.0
+across_flats_mm = 8.0
+threads = "cosmetic (nominal diameter)"
+materials = "A2-50 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "NLONG5X15SS", url = "https://belmetric.com/hex-coupler-nut-a2-stainless-din-6334/", material = "A2-50 Stainless Steel", finish = "Plain", standard = "DIN 6334", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pNLONG5X15SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/NLONG5X15SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/coupling-nuts/din-6334-a2-m5"]
+collector = "harvest-models/scripts/fasteners.py"

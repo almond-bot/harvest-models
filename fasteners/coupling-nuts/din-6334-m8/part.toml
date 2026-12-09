@@ -1,0 +1,48 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "din-6334-m8"
+description = "Coupling nut (3d long) DIN 6334 M8×24"
+manufacturer = "DIN 6334 (generated)"
+mpn = "DIN 6334 M8"
+category = "fastener"
+subcategory = "coupling-nuts"
+tags = ["a2", "belmetric", "coupling-nuts", "din 6334", "fastener", "generated", "m8", "stainless"]
+source = "generated from the DIN 6334 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the bore is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/hex-coupler-nut-a2-stainless-din-6334/"
+
+[model]
+file = "din-6334-m8.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "din6334", size = "M8", pitch = 1.25, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-7.5056, -6.5, 0.0], [7.5056, 6.5, 24.0]]
+size_mm = [15.011, 13.0, 24.0]
+volume_mm3 = 2293.895
+sha256 = "4c374d84621e5fc98109365e2108b3f7aa1192c570274814939a6086ecbe3e7c"
+size_bytes = 46707
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the DIN 6334 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "DIN 6334"
+size = "M8"
+pitch_mm = 1.25
+length_mm = 24.0
+across_flats_mm = 13.0
+threads = "cosmetic (nominal diameter)"
+materials = "A2-50 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "NLONG8X24SS", url = "https://belmetric.com/hex-coupler-nut-a2-stainless-din-6334/", material = "A2-50 Stainless Steel", finish = "Plain", standard = "DIN 6334", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pNLONG8X24SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/NLONG8X24SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/coupling-nuts/din-6334-a2-m8"]
+collector = "harvest-models/scripts/fasteners.py"

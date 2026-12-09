@@ -1,0 +1,94 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-J6216P-2EC"
+vendor = "damiao"
+number = "DM-J6216P-2EC"
+mpn = "DM-J6216P-2EC"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-J6216P-2EC Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-j6216p-2ec-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J6216P-2EC.STEP?v=1792403181"
+subcategory = "actuators"
+
+[model]
+file = "DM-J6216P-2EC.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J6216P-2EC.STEP?v=1792403181"
+sha256 = "66f3225461404401092a2c62c57aeb20cf74b88953084ba2e37c5e04355b3ae6"
+size_bytes = 17075641
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 20
+solids = 20
+assembly = false
+body_names = ["DM-J6216P-2EC模型_20260911"]
+authoring_tool = "SolidWorks 2024"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "66f3225461404401092a2c62c57aeb20cf74b88953084ba2e37c5e04355b3ae6"
+loads_in_ocp = true
+triangles = 216821
+volume_mm3 = 197849.965
+bbox_mm = [[-33.469, -0.65, -33.5], [33.491, 61.947, 33.439]]
+size_mm = [66.96, 62.597, 66.939]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J6216P-2EC-Drawing.pdf?v=1792403177"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-J6216P-2EC"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J6216P-2EC.STEP?v=1792403181"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J6216P-2EC.STEP?v=1792403181"
+source_page = "https://aifitlab.com/products/damiao-dm-j6216p-2ec-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Motor"]
+
+[specs]
+voltage = "24 V (Supports 24V-48V)"
+rated_torque = "10 N·m"
+peak_torque = "45 N·m"
+rated_speed = "200 rpm"
+gear_ratio = "1:16"
+outer_diameter = "67 mm"
+height = "62.5 mm"
+mass = "Approx. 740 g"
+encoder = "15 Bit"
+interface = "CAN @ 5 Mbps (Max)"
+
+[specs_raw]
+Model = "DM-J6216P-2EC"
+"Rated Voltage" = "24 V (Supports 24V-48V)"
+"Rated Phase / Supply Current" = "20.8 A / 4.4 A @ 24 V 22 A / 5.5 A @ 48 V"
+"Peak Phase / Supply Current" = "36 A / 26 A @ 24 V 70 A / 40 A @ 48 V"
+"Rated Torque" = "10 N·m"
+"Peak Torque" = "45 N·m"
+"Rated Speed" = "200 rpm"
+"No-load Maximum Speed" = "260 rpm"
+"Slot Count" = "24"
+"Reduction Ratio" = "1:16"
+"Pole-Pair Count" = "10"
+"Phase Inductance" = "184 μH"
+"Phase Resistance" = "0.16 Ω"
+"Outer Diameter" = "67 mm"
+Height = "62.5 mm"
+"Motor Weight" = "Approx. 740 g"
+"Encoder Resolution" = "15 Bit"
+"Encoder Accuracy" = "±0.09 Degree"
+"Encoder Quantity" = "2"
+"Control Interface" = "CAN @ 5 Mbps (Max)"
+"Parameter-Tuning Interface" = "UART @ 921600 bps"
+"Control Modes" = "MIT Mode; Position-Velocity Mode; Velocity Mode; Force-Position Hybrid Control Mode"
+Protection = "Drive over-temperature protection: Protection temperature: 120°C. The motor will exit \"enable mode\" if over-temperature occurs. Motor over-temperature protection: Set according to usage requirements; it is recommended not to exceed 100°C (setting over 110°C may burn the coils). The motor will exit \"enable mode\" if over-temperature occurs. Motor over-voltage protection: Set according to usage requirements; factory default is 60V, maximum setting cannot exceed 65V. It will exit \"enable mode\" if over-voltage occurs. Communication loss protection: If no CAN command is received within the set period, it will automatically exit \"enable mode\". The motor will exit enable mode if continuous stalling occurs. Motor over-current protection: Set according to usage requirements; it is recommended not to exceed 0.98. It will exit \"enable mode\" if over-current occurs. Motor under-voltage protection: If the supply voltage is lower than the set value, it will exit \"enable mode\". The supply voltage should not be lower than 20V."

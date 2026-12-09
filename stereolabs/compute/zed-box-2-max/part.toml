@@ -1,0 +1,65 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED Box 2 Max"
+vendor = "stereolabs"
+number = "ZED Box 2 Max"
+mpn = "ZED Box 2 Max"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED Box 2 Max (Embedded PC)"
+category = "compute"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box-2-max/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/e9dd22426e4edd763592e19d8e8ddbe33a27fba4.step/ZED%20Box%202%20Max.step"
+subcategory = "compute"
+
+[model]
+file = "ZED Box 2 Max.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/e9dd22426e4edd763592e19d8e8ddbe33a27fba4.step/ZED%20Box%202%20Max.step"
+sha256 = "2bf7ce6856801888891a84ff381ab9628fd1d0363b0d2aef5662ddd64929f636"
+size_bytes = 30872541
+format = "step"
+units = "m"
+units_declared = true
+bodies = 1
+solids = 1
+assembly = false
+body_names = ["ZED BOX THOR [public]"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.222"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }"
+thumbnail_sha256 = "2bf7ce6856801888891a84ff381ab9628fd1d0363b0d2aef5662ddd64929f636"
+loads_in_ocp = true
+triangles = 244301
+volume_mm3 = 3375170.678
+bbox_mm = [[-130.75, -98.938, -0.2], [130.75, 106.526, 84.6]]
+size_mm = [261.5, 205.464, 84.8]
+thumbnail = ".harvest/preview.png"
+extra_files = ["ZED Box 2 Max-2.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/d0f6a71c898e4933c8b44191828a55e499edd014.step/ZED Box 2 Max.step"]
+extra_sha256 = ["4505f7167e115186d847c0d415137a0ce932b6b076ac06061815f99b51bc5e18"]
+extra_size_bytes = [28390250]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/05eddfa5bc5da0f22f1e45394e5a366ebae19f7f.pdf/ZED Box 2 Max - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED Box 2 Max"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/e9dd22426e4edd763592e19d8e8ddbe33a27fba4.step/ZED%20Box%202%20Max.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/e9dd22426e4edd763592e19d8e8ddbe33a27fba4.step/ZED%20Box%202%20Max.step"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box-2-max/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "compute"]
+
+[specs]
+dimensions = "261mm x 206mm x 85mm"
+product_range = "Embedded PC"

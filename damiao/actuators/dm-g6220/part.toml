@@ -1,0 +1,92 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-G6220"
+vendor = "damiao"
+number = "DM-G6220"
+mpn = "DM-G6220"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-G6220 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-g6220-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_G6220_Motor.stp?v=1757503553"
+subcategory = "actuators"
+
+[model]
+file = "DAMIAO_DM_G6220_Motor.stp"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_G6220_Motor.stp?v=1757503553"
+sha256 = "a1a5a5ffe6c7f767a090c7c01f0560e51f23ab647a428460506bbd1a06f3b4ba"
+size_bytes = 3671407
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 1
+assembly = false
+body_names = ["DM_6220_3D_20241126_1"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "a1a5a5ffe6c7f767a090c7c01f0560e51f23ab647a428460506bbd1a06f3b4ba"
+loads_in_ocp = true
+triangles = 51756
+volume_mm3 = 119465.645
+bbox_mm = [[-33.997, -41.5, -34.0], [33.999, 0.0, 34.0]]
+size_mm = [67.996, 41.5, 68.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-G6220_User_Manual-1.pdf?v=1767964189"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-g6220-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-G6220"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_G6220_Motor.stp?v=1757503553"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_G6220_Motor.stp?v=1757503553"
+source_page = "https://aifitlab.com/products/damiao-dm-g6220-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V"
+peak_current = "5.3A"
+rated_torque = "1.3 N.M"
+peak_torque = "2.7 N.M"
+rated_speed = "110rpm"
+no_load_speed = "300rpm"
+gear_ratio = "1:1"
+outer_diameter = "68mm"
+height = "41.5mm"
+mass = "494g"
+encoder = "Magnetic Encoder"
+interface = "CAN"
+
+[specs_raw]
+Model = "DM-G6220"
+"Nominal Voltage" = "24 V"
+"Nominal Current" = "2.3A"
+"Peak Current" = "5.3A"
+"Nominal Torque" = "1.3 N.M"
+"Peak Torque" = "2.7 N.M"
+"Nominal Speed" = "110rpm"
+"Max. No-load Speed" = "300rpm"
+"Reduction Ratio" = "1:1"
+"Pole Pairs" = "14"
+"Phase Inductance" = "2900μH"
+"Phase Resistance" = "3.5Ω"
+"Outer Diameter" = "68mm"
+Height = "41.5mm"
+"Motor Weight" = "494g"
+"Encoder Type" = "Magnetic Encoder"
+"Control Interface" = "CAN"
+"Configuration Interface" = "UART@921600bps"

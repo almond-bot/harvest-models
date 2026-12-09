@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED Box 2"
+vendor = "stereolabs"
+number = "ZED Box 2"
+mpn = "ZED Box 2"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED Box 2 (Embedded PC)"
+category = "compute"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box-2/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/f431d06cd8c98c147569a9caa845b506e8906260.step/ZED%20Box%202.step"
+subcategory = "compute"
+
+[model]
+file = "ZED Box 2.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/f431d06cd8c98c147569a9caa845b506e8906260.step/ZED%20Box%202.step"
+sha256 = "1e6673e68303d642a67775d92114f7061472658bb9d1f43267a9bf518168c375"
+size_bytes = 17735729
+format = "step"
+units = "m"
+units_declared = true
+bodies = 16
+solids = 7
+assembly = true
+body_names = ["ZED BOX 2 - PUBLIC", "Hexalobular socket pan head screw M4x8 ISO14583", "Box Component - ZED Box 2 - Fan Support", "Box Component - Fan Nut", "Hexalobular socket pan head screw (ISO14583) M3x10", "Box component - Fan <1>", "Fan-cage", "Fan Wheel"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.221"
+schema = "AUTOMOTIVE_DESIGN {1 0 10303 214 3 1 1}"
+thumbnail_sha256 = "1e6673e68303d642a67775d92114f7061472658bb9d1f43267a9bf518168c375"
+loads_in_ocp = true
+triangles = 196990
+volume_mm3 = 1270134.426
+bbox_mm = [[-117.2, -86.5, -0.0], [117.2, 92.678, 72.5]]
+size_mm = [234.4, 179.178, 72.5]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/79d52aab701f5c748992869831bd82753d2b558c.pdf/ZED Box 2 - Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED Box 2"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/f431d06cd8c98c147569a9caa845b506e8906260.step/ZED%20Box%202.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/f431d06cd8c98c147569a9caa845b506e8906260.step/ZED%20Box%202.step"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box-2/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "compute"]
+
+[specs]
+dimensions = "234mm x 176mm x 54mm"
+mass = "~2278 g **"
+product_range = "Embedded PC"

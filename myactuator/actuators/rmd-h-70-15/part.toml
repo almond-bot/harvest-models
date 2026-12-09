@@ -1,0 +1,95 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-H-70-15"
+vendor = "myactuator"
+number = "RMD-H-70-15"
+mpn = "RMD-H-70-15"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-H-70-15 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-h-70-15-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_70_15.STEP?v=1764177184"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_H_70_15.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_70_15.STEP?v=1764177184"
+sha256 = "e13345f07b191bdd935e028753d09d17f0e6ca57a7231832eeda9b64b58193bf"
+size_bytes = 7630063
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 6
+solids = 6
+assembly = true
+body_names = ["3D_转接板_2024-07-26_Default<按加工>", "内六角沉头螺丝 M2_M2x6  12.9级黑", "H7015 磁环_Default<按加工>", "接插头_Default<按加工>", "灯带_Default<按加工>", "MT-H7015-0001_Default<按加工>", "3D_RH14转接板_2024-07-31.03_Default<按加工>", "MT-H7015-0002_Default<按加工>", "铁芯7015_Default<按加工>", "3D_70-H-ENCODER V2.1_2024-09-29", "MT-H7015-0005_Default<按加工>", "MT-H7015-0004-V1_Default<按加工>", "MT-H7015-0003_Default<按加工>", "71804AC_Default<按加工>", "MT-H7015-0007_Default<按加工>", "MT-H7015", "MT-H7015-0006-V1_Default<按加工>", "H7015 磁瓦_Default<按加工>"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "e13345f07b191bdd935e028753d09d17f0e6ca57a7231832eeda9b64b58193bf"
+loads_in_ocp = true
+triangles = 54930
+volume_mm3 = 34733.229
+bbox_mm = [[-35.0, -6.5, -35.0], [35.0, 43.0, 35.0]]
+size_mm = [70.0, 49.5, 70.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_RMD-H-70-15-200-C_Motor_installation_drawing.pdf?v=1755844270"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-H-70-15"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_70_15.STEP?v=1764177184"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_70_15.STEP?v=1764177184"
+source_page = "https://aifitlab.com/products/myactuator-rmd-h-70-15-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "48V"
+no_load_speed = "2800RPM"
+rated_speed = "2400RPM"
+rated_torque = "0.8N·m"
+peak_torque = "2N·m"
+peak_current = "13.2A"
+encoder = "ABS-17bit"
+interface = "CAN BUS"
+mass = "0.47kg"
+
+[specs_raw]
+"Input Voltage" = "48V"
+"No-load Speed" = "2800RPM"
+"No-load Input Current" = "0.18A"
+"Nominal Speed" = "2400RPM"
+"Nominal Torque" = "0.8N·m"
+"Nominal Output Power" = "200W"
+"Nominal Phase Current" = "4.4A"
+"Peak Torque" = "2N·m"
+"Peak Phase Current" = "13.2A"
+Efficiency = ">84%"
+"Motor Back EMF Constant" = "17Vdc/Krpm"
+"Module Torque Constant" = "0.18N·m/A"
+"Motor Winding Resistance" = "0.5Ω"
+"Motor Winding Inductance" = "0.55mH"
+"Number of Pole Pairs" = "13 pairs"
+"Cogging Torque" = "31mN·m"
+"Wiring Method" = "Y"
+"Max Axial Load" = "1.87kN"
+"Max Radial Load" = "0.44kN"
+"Moment of Inertia" = "1.8kg·cm²"
+"Encoder Type" = "ABS-17bit"
+"Repeat Positioning Accuracy" = "<0.01°"
+"Communication Protocol" = "CAN BUS"
+Weight = "0.47kg"
+"Insulation Class" = "F"

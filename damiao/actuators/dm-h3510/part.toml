@@ -1,0 +1,92 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-H3510"
+vendor = "damiao"
+number = "DM-H3510"
+mpn = "DM-H3510"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-H3510 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-h3510-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DMH3510_Motor.stp?v=1757503553"
+subcategory = "actuators"
+
+[model]
+file = "DAMIAO_DMH3510_Motor.stp"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DMH3510_Motor.stp?v=1757503553"
+sha256 = "23bee5e567e2e4980e0096e9fa068350c75c5da02ec7bbc203d903f6b1f936fe"
+size_bytes = 3971652
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 2
+solids = 2
+assembly = false
+body_names = ["DM3510-20250206_1"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "23bee5e567e2e4980e0096e9fa068350c75c5da02ec7bbc203d903f6b1f936fe"
+loads_in_ocp = true
+triangles = 54338
+volume_mm3 = 34684.661
+bbox_mm = [[-21.0, -30.5, -21.0], [21.0, 1.0, 21.0]]
+size_mm = [42.0, 31.5, 42.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-H3510_User_Manual-1.pdf?v=1767987404"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292", "https://wiki.aifitlab.com/damiao-docs/dm-h3510-v10-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-H3510"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DMH3510_Motor.stp?v=1757503553"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DMH3510_Motor.stp?v=1757503553"
+source_page = "https://aifitlab.com/products/damiao-dm-h3510-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V"
+peak_current = "3.2A"
+rated_torque = "0.18 N.M"
+peak_torque = "0.45 N.M"
+rated_speed = "500rpm"
+no_load_speed = "1800rpm"
+gear_ratio = "1：1"
+outer_diameter = "42mm"
+height = "31.5mm"
+mass = "116g"
+encoder = "Magnetic Encoder"
+interface = "CAN@1Mbps、CANFD@5Mbps"
+
+[specs_raw]
+Model = "DMH3510"
+"Nominal Voltage" = "24 V"
+"Nominal Current" = "1.1A"
+"Peak Current" = "3.2A"
+"Nominal Torque" = "0.18 N.M"
+"Peak Torque" = "0.45 N.M"
+"Nominal Speed" = "500rpm"
+"Max. No-load Speed" = "1800rpm"
+"Reduction Ratio" = "1：1"
+"Pole Pairs" = "7"
+"Phase Inductance" = "1.67μH"
+"Phase Resistance" = "2.25Ω"
+"Outer Diameter" = "42mm"
+Height = "31.5mm"
+"Motor Weight" = "116g"
+"Encoder Type" = "Magnetic Encoder"
+"Control Interface" = "CAN@1Mbps、CANFD@5Mbps"
+"Configuration Interface" = "UART@921600bps"

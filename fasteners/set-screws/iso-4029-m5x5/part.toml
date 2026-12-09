@@ -1,0 +1,49 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "iso-4029-m5x5"
+description = "Set screw, cup point ISO 4029 M5×5"
+manufacturer = "ISO 4029 (generated)"
+mpn = "ISO 4029 M5x5"
+category = "fastener"
+subcategory = "set-screws"
+tags = ["45h", "belmetric", "din 916", "fastener", "generated", "iso 4029", "m5", "set-screws", "steel"]
+source = "generated from the ISO 4029 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the shank is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/m5x0-8-coarse-allen-set-screw-stud-45h-din-916-cup-point/"
+
+[model]
+file = "iso-4029-m5x5.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "iso4029", size = "M5", pitch = 0.8, length = 5.0, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-2.5, -2.5, -5.0], [2.5, 2.5, 0.0]]
+size_mm = [5.0, 5.0, 5.0]
+volume_mm3 = 72.8379
+sha256 = "91b210e23f43d5a3ae976bbef13fe417fd3c0bce5b76330c215b3e136d575fba"
+size_bytes = 45628
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the ISO 4029 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "ISO 4029"
+size = "M5"
+pitch_mm = 0.8
+also_known_as = "DIN 916"
+length_mm = 5.0
+key_mm = 2.5
+threads = "cosmetic (nominal diameter)"
+materials = "45H Carbon Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "SS5X5BLK", url = "https://belmetric.com/m5x0-8-coarse-allen-set-screw-stud-45h-din-916-cup-point/", material = "45H Carbon Steel", finish = "Black Oxide", standard = "DIN 916 (ISO 4029)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pSS5X5BLK_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/SS5X5BLK.pdf" }]
+
+[catalog]
+replaces = ["belmetric/set-screws/din-916-45h-m5x5"]
+collector = "harvest-models/scripts/fasteners.py"

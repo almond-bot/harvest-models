@@ -1,0 +1,92 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-H6215"
+vendor = "damiao"
+number = "DM-H6215"
+mpn = "DM-H6215"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-H6215 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-h6215-servo-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_H6215_Motor.stp?v=1757503549"
+subcategory = "actuators"
+
+[model]
+file = "DAMIAO_DM_H6215_Motor.stp"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_H6215_Motor.stp?v=1757503549"
+sha256 = "a299d68f3efaf03a3b4c9a2d3e3ff373c1c78db477a86509a64b4ca2b5cb9253"
+size_bytes = 69915
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 1
+assembly = false
+body_names = ["6215_3D202402210001"]
+authoring_tool = "CREO PARAMETRIC BY PTC INC, 2020053"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "a299d68f3efaf03a3b4c9a2d3e3ff373c1c78db477a86509a64b4ca2b5cb9253"
+loads_in_ocp = true
+triangles = 2672
+volume_mm3 = 121684.195
+bbox_mm = [[-34.0, -2.5, -34.0], [34.0, 42.0, 34.0]]
+size_mm = [68.0, 44.5, 68.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-H6215_User_Manual-1.pdf?v=1767964189"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-H6215_instalation_drawing.pdf?v=1748836799", "https://wiki.aifitlab.com/damiao-docs/dm-h6215-v10-motor-instruction-manual", "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-H6215"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_H6215_Motor.stp?v=1757503549"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_H6215_Motor.stp?v=1757503549"
+source_page = "https://aifitlab.com/products/damiao-dm-h6215-servo-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24 V"
+peak_current = "4.3A"
+rated_torque = "1 N.M"
+peak_torque = "2 N.M"
+rated_speed = "120rpm"
+no_load_speed = "320rpm"
+gear_ratio = "1:1"
+outer_diameter = "68mm"
+height = "44.5mm"
+mass = "360g"
+encoder = "Hall"
+interface = "CAN"
+
+[specs_raw]
+Model = "DM-H6215"
+"Nominal Voltage" = "24 V"
+"Nominal Current" = "2.5A"
+"Peak Current" = "4.3A"
+"Nominal Torque" = "1 N.M"
+"Peak Torque" = "2 N.M"
+"Nominal Speed" = "120rpm"
+"Max. No-load Speed" = "320rpm"
+"Reduction Ratio" = "1:1"
+"Pole Pairs" = "14"
+"Phase Inductance" = "2000μH"
+"Phase Resistance" = "2.5Ω"
+"Outer Diameter" = "68mm"
+Height = "44.5mm"
+"Motor Weight" = "360g"
+"Encoder Type" = "Hall"
+"Control Interface" = "CAN"
+"Configuration Interface" = "CAN"

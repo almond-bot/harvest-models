@@ -1,0 +1,61 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "Mini Carrier Board (without Jetson module)"
+vendor = "stereolabs"
+number = "Mini Carrier Board (without Jetson module)"
+mpn = "Mini Carrier Board (without Jetson module)"
+manufacturer = "Stereolabs"
+description = "Stereolabs Mini Carrier Board (without Jetson module) (Embedded PC)"
+category = "compute"
+product_url = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box-mini/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/937593a411216adad4a8420ce7c20a6deb4aa703.step/ZEDBOARDmini_orin_sansmodule.step"
+subcategory = "compute"
+
+[model]
+file = "ZEDBOARDmini_orin_sansmodule.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/937593a411216adad4a8420ce7c20a6deb4aa703.step/ZEDBOARDmini_orin_sansmodule.step"
+sha256 = "39c16e1334265dce56aa20818cdf2fa09ae1f5b0ea3d11ee23dbfbff190d5c89"
+size_bytes = 31677012
+format = "step"
+units = "m"
+units_declared = true
+bodies = 165
+solids = 163
+assembly = true
+body_names = ["Assembly 1", "6274159024", "SI-51009-F", "S8411-45R", "PTS645VN13SMTR92LFS_PART1", "6120xx21721_PIN", "59s2aq-40mxx-z_1_i00_shrink_1", "Open CASCADE STEP translator 7.5 5.1.1", "6120xx21721_PIN_1", "10103594", "Open CASCADE STEP translator 7.5 5.236.1.1", "SxB-XH-A_2", "6274159824", "Download_STP_9774025151R_rev1_1", "6120xx21721_PIN_LONGUE", "CUI_DEVICES_TBP02R1W-381-03BE", "6120xx21721_PIN_4", "6120xx21721_PIN_LONGUE_2", "PTS645VN13SMTR92LFS_PART1_1", "Download_STEP_9774065151 (rev1)_1", "6120xx21721_PIN_3", "pin^SxB-XH-A ass_bent", "c-2309413-1-1-3d", "6120xx21721_PIN_LONGUE_4", "6120xx21721_PIN_LONGUE_1", "59s2aq-40mxx-z_1_i00_shrink", "CUC-HDMI-J1ST-AH_HAF-SMD", "Download_STP_9774025151R_rev1", "61201021621", "6120xx21721_PIN_2", "P3767-pcba-envelop_20230310 v1", "CUI_DEVICES_TBP01R1W-508-02GR", "6120xx21721_PIN_LONGUE_3", "Download_STEP_9774065151 (rev1)", "pin^SxB-XH-A ass_bent_1", "CUI_DEVICES_TBP02R1W-381-03BE_1"]
+authoring_tool = "ONSHAPE BY PTC INC, 1.194"
+schema = "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }"
+thumbnail_sha256 = "39c16e1334265dce56aa20818cdf2fa09ae1f5b0ea3d11ee23dbfbff190d5c89"
+loads_in_ocp = true
+triangles = 203312
+volume_mm3 = 33904.911
+bbox_mm = [[12.998, 14.67, -9.086], [165.773, 92.2, 14.572]]
+size_mm = [152.775, 77.53, 23.657]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/d2b893d27af0dfaaf80fca71b6f213aee1d21eb4.pdf/Mini Carrier Board Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs Mini Carrier Board (without Jetson module)"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/937593a411216adad4a8420ce7c20a6deb4aa703.step/ZEDBOARDmini_orin_sansmodule.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/937593a411216adad4a8420ce7c20a6deb4aa703.step/ZEDBOARDmini_orin_sansmodule.step"
+source_page = "https://docs.stereolabs.com/docs/products/embedded/zed-box-series/zed-box-mini/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "compute"]
+
+[specs]
+dimensions = "110mm x 155mm x 42mm"
+mass = "~540 g **"
+product_range = "Embedded PC"

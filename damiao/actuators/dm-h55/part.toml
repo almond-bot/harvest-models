@@ -1,0 +1,91 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-H55"
+vendor = "damiao"
+number = "DM-H55"
+mpn = "DM-H55"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-H55 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/damiao-dm-h55-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-H55-Motor-step.STEP?v=1783435443"
+subcategory = "actuators"
+
+[model]
+file = "DAMIAO-DM-H55-Motor-step.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-H55-Motor-step.STEP?v=1783435443"
+sha256 = "b736c800a2891070f2ea69b330108306497cfa8b8e5e0389ee55497de4bb4ba9"
+size_bytes = 1932292
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 1
+solids = 0
+assembly = false
+body_names = ["DM-5.5-LG 5.5寸轮毂总装"]
+authoring_tool = "SolidWorks 2022"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "b736c800a2891070f2ea69b330108306497cfa8b8e5e0389ee55497de4bb4ba9"
+loads_in_ocp = true
+triangles = 18230
+bbox_mm = [[-11.42, -70.494, -70.394], [116.806, 70.494, 70.394]]
+size_mm = [128.226, 140.987, 140.788]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM-H55_Motor_Dimension_Drawing.pdf?v=1783435429"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-H55"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-H55-Motor-step.STEP?v=1783435443"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-H55-Motor-step.STEP?v=1783435443"
+source_page = "https://aifitlab.com/products/damiao-dm-h55-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "actuators", "Servo Motor"]
+
+[specs]
+voltage = "24V (supports 24-48V)"
+rated_torque = "3.5 N·m"
+peak_torque = "9.0 N·m"
+rated_speed = "350 rpm"
+no_load_speed = "587 rpm @ 24V; 883 rpm @ 36V; 1185 rpm @ 48V"
+outer_diameter = "141 mm"
+height = "66.9 mm"
+mass = "Approx. 2100g"
+encoder = "17 bit"
+interface = "CAN @ 5Mbps (Max)"
+
+[specs_raw]
+"Rated Voltage" = "24V (supports 24-48V)"
+"Rated Phase / Supply Current" = "13.05A / 7.89A @ 24V; 13.05A / 5.36A @ 36V; 13.05A / 4.08A @ 48V"
+"Peak Phase / Supply Current" = "33.55A / 22.62A @ 24V; 33.55A / 15.83A @ 36V; 33.55A / 12.38A @ 48V"
+"Rated Torque" = "3.5 N·m"
+"Peak Torque" = "9.0 N·m"
+"Rated Speed" = "350 rpm"
+"Max No-Load Speed" = "587 rpm @ 24V; 883 rpm @ 36V; 1185 rpm @ 48V"
+Modulus = "18"
+"Number of Pole Pairs" = "10"
+"Phase Inductance" = "336 µH (@25°C)"
+"Phase Resistance" = "0.281 Ω (@25°C)"
+"Outer Diameter" = "141 mm"
+Height = "66.9 mm"
+"Motor Weight" = "Approx. 2100g"
+"Encoder Resolution" = "17 bit"
+"Encoder Accuracy" = "±0.03 degrees"
+"Number of Encoders" = "1"
+"Control Interface" = "CAN @ 5Mbps (Max)"
+"Tuning Interface" = "UART @ 921600 bps"
+"Control Modes" = "MIT Mode, Position & Velocity Mode, Velocity Mode, Force-Position Hybrid Control"
+Protection = "Driver over-temperature protection: 120°C, motor will exit enable mode. Motor over-temperature protection: configurable, recommended ≤100°C, motor will exit enable mode. Over-voltage protection: configurable, recommended ≤65V, motor will exit enable mode. Communication loss protection: if no CAN command is received within the set period, motor will exit enable mode. Over-current protection: configurable, recommended ≤0.98, motor will exit enable mode. Under-voltage protection: motor will exit enable mode if supply voltage falls below set value; supply voltage should not be lower than 20V."

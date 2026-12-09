@@ -1,0 +1,89 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "DAMIAO DM-IMU-L1 (BMI088)"
+vendor = "damiao"
+number = "DM-IMU-L1"
+mpn = "DM-IMU-L1"
+manufacturer = "DAMIAO"
+description = "DAMIAO DM-IMU-L1 (BMI088)"
+category = "sensor"
+product_url = "https://aifitlab.com/products/damiao-dm-imu-l1-bmi088"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-IMU-L1_BMI088_-stp.zip?v=1772891187"
+subcategory = "sensors"
+
+[model]
+file = "DM-IMU-L1-V1.0-3d.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-IMU-L1_BMI088_-stp.zip?v=1772891187"
+sha256 = "ec9eb1f1d27340bb13001646953891f4393e499e11d86247f37c6096d462b4c7"
+size_bytes = 39334514
+archive_member = "DM-IMU-L1-V1.0-3d.STEP"
+archive_sha256 = "4533ad219f5a05b1360d8bbcc7723d75c0216c20d1c84638dd83193b1cbb2846"
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 2
+solids = 2
+assembly = true
+body_names = ["3.2导光柱4mm", "DM-IMU-L1-V1.0-3d", "DM_imu-V1.0", "外壳Rev 3.0 2.26"]
+authoring_tool = "SolidWorks 2022"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "ec9eb1f1d27340bb13001646953891f4393e499e11d86247f37c6096d462b4c7"
+loads_in_ocp = true
+triangles = 100510
+volume_mm3 = 2621.274
+bbox_mm = [[-18.0, -7.0, -13.0], [18.0, 2.0, 13.0]]
+size_mm = [36.0, 9.0, 26.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-IMU-L1_BMI088_-nstallation_Dimension_Drawing.pdf.pdf?v=1772890767"]
+
+[license]
+license = "DAMIAO proprietary; downloaded from the published link on use, not redistributed"
+attribution = "DAMIAO DM-IMU-L1"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-IMU-L1_BMI088_-stp.zip?v=1772891187"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are DAMIAO's, published as free downloads on the aifitlab store (files on Shopify's CDN) with no CAD licence; the store terms forbid reproducing site content. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-IMU-L1_BMI088_-stp.zip?v=1772891187"
+source_page = "https://aifitlab.com/products/damiao-dm-imu-l1-bmi088"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["damiao", "sensors"]
+
+[specs]
+voltage = "5-28V"
+interface = "USB 、 RS485 、 CAN"
+mass = "11.5g"
+
+[specs_raw]
+Model = "DM-IMU-L1 (BMI088)"
+"Input voltage" = "5-28V"
+Power = "@24V when temperature rises 2.5W when stabilized 0.47W"
+"Communication interface" = "USB 、 RS485 、 CAN"
+"Output frequency" = "100-1000Hz"
+Size = "36x26x9mm"
+Weight = "11.5g"
+"Gyroscope specifications(range)" = "± 2000 °/s"
+"Gyroscope specifications(Degrees of Freedom)" = "3"
+"Gyroscope specifications(Nonlinearity)" = "± 0.05 %FS"
+"Gyroscope specifications(Zero-point offset)" = "± 1 °/s"
+"Gyroscope specifications(Bandwidth)" = "116Hz"
+"Accelerometer indicators(range)" = "± 6G"
+"Accelerometer indicators(Degrees of Freedom)" = "3"
+"Accelerometer indicators(Nonlinearity)" = "±0.5 %FS"
+"Accelerometer indicators(Zero-point offset)" = "20mg"
+"Accelerometer indicators(Bandwidth)" = "230Hz"
+"Posture Angle Index(Roll-range)" = "± 180 °"
+"Posture Angle Index(Yaw-range)" = "± 180 °"
+"Posture Angle Index(Pitch_range)" = "±90 °"
+"Posture Angle Index(Roll_1 hour zero driftafter calibration)" = "0.02 °"
+"Posture Angle Index(Yaw_1 hour zero driftafter calibration)" = "12.686 °"
+"Posture Angle Index(Pitch_1 hour zero driftafter calibration)" = "0.064°"

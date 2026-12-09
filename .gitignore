@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.harvest/preview.glb
+# Vendor files fetched by scripts/collect.py: never committed (the catalog is link-only)
+downloads/

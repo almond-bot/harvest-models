@@ -1,0 +1,64 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "USB 3.0 Type-C Right Angle Dual Screw Locking Cable"
+vendor = "stereolabs"
+number = "USB 3.0 Type-C Right Angle Dual Screw Locking Cable"
+mpn = "USB 3.0 Type-C Right Angle Dual Screw Locking Cable"
+manufacturer = "Stereolabs"
+description = "Stereolabs USB 3.0 Type-C Right Angle Dual Screw Locking Cable (USB Cable)"
+category = "cable"
+product_url = "https://docs.stereolabs.com/docs/products/accessories/cables/usb3-cables"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/355244c1cae029f632e6838462b0645c94711872.step/USB%20Cable%20-%20Right%20Angled.STEP"
+subcategory = "cables"
+
+[model]
+file = "USB Cable - Right Angled.STEP"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/355244c1cae029f632e6838462b0645c94711872.step/USB%20Cable%20-%20Right%20Angled.STEP"
+sha256 = "abf55421de9b8216ec6716b5e7a7510487c6a88b169f146f1eba97872a99d93d"
+size_bytes = 270613
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 3
+solids = 3
+assembly = false
+body_names = ["Cwt"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "abf55421de9b8216ec6716b5e7a7510487c6a88b169f146f1eba97872a99d93d"
+loads_in_ocp = true
+triangles = 7090
+volume_mm3 = 5369.014
+bbox_mm = [[-11.8, -4.5, -6.3], [11.8, 49.0, 22.5]]
+size_mm = [23.6, 53.5, 28.8]
+thumbnail = ".harvest/preview.png"
+extra_files = ["USB-C Cable - Right Angled.step"]
+extra_urls = ["https://cdn.sanity.io/files/s18ewfw4/staging/ac3f4f2bcf121f892f855c0aadcc0bcfac75bad7.step/USB-C Cable - Right Angled.step"]
+extra_sha256 = ["f0de24a568ad68259d0249cf4e31613007c7bf660a1941f5d8927bfc8ef78eaf"]
+extra_size_bytes = [208485]
+extra_notes = ["variant published on stereolabs.com/3dmodels (differs from the docs file)"]
+
+[datasheet]
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/99e94b8317d3d6b878ac814f5596e21278dab75d.pdf/USB Cables Datasheet.pdf"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs USB 3.0 Type-C Right Angle Dual Screw Locking Cable"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/355244c1cae029f632e6838462b0645c94711872.step/USB%20Cable%20-%20Right%20Angled.STEP"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/355244c1cae029f632e6838462b0645c94711872.step/USB%20Cable%20-%20Right%20Angled.STEP"
+source_page = "https://docs.stereolabs.com/docs/products/accessories/cables/usb3-cables"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "cables"]
+
+[specs]
+product_range = "USB Cable"

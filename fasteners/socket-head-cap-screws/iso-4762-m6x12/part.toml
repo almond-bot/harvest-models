@@ -1,0 +1,51 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "iso-4762-m6x12"
+description = "Socket head cap screw ISO 4762 M6×12"
+manufacturer = "ISO 4762 (generated)"
+mpn = "ISO 4762 M6x12"
+category = "fastener"
+subcategory = "socket-head-cap-screws"
+tags = ["12.9", "a2", "belmetric", "din 912", "fastener", "generated", "iso 4762", "m6", "socket-head-cap-screws", "stainless", "steel"]
+source = "generated from the ISO 4762 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the shank is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/m6x1-0-socket-head-cap-screw-din-912-class-12-9/"
+
+[model]
+file = "iso-4762-m6x12.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "iso4762", size = "M6", pitch = 1.0, length = 12.0, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-5.0, -5.0, -12.0], [5.0, 5.0, 6.0]]
+size_mm = [10.0, 10.0, 18.0]
+volume_mm3 = 725.6173
+sha256 = "0088cce512ddd1bd8036b1da3b84b1eccc8627e92036e27510eb95d8d6965319"
+size_bytes = 46756
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the ISO 4762 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "ISO 4762"
+size = "M6"
+pitch_mm = 1.0
+also_known_as = "DIN 912"
+length_mm = 12.0
+head_diameter_mm = 10.0
+head_height_mm = 6.0
+key_mm = 5.0
+threads = "cosmetic (nominal diameter)"
+materials = "A2-70 Stainless Steel, Class 12.9 Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "BSH6X12", url = "https://belmetric.com/m6x1-0-socket-head-cap-screw-din-912-class-12-9/", material = "Class 12.9 Steel", finish = "Black Oxide", standard = "DIN 912 (ISO 4762)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pBSH6X12_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/BSH6X12.pdf" }, { vendor = "belmetric", sku = "BSH6X12SS", url = "https://belmetric.com/m6x1-0-a2-stainless-din-912-allen-socket-head-cap-screw/", material = "A2-70 Stainless Steel", finish = "Plain", standard = "DIN 912 (ISO 4762)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pBSH6X12SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/BSH6X12SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/socket-head-cap-screws/din-912-12-9-m6x12", "belmetric/socket-head-cap-screws/din-912-a2-m6x12"]
+collector = "harvest-models/scripts/fasteners.py"

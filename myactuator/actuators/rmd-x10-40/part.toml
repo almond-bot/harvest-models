@@ -1,0 +1,90 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X10-40"
+vendor = "myactuator"
+number = "RMD-X10-40"
+mpn = "RMD-X10-40"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X10-40 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x10-40-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X10_40_Motor.step?v=1757846326"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator_RMD_X10_40_Motor.step"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X10_40_Motor.step?v=1757846326"
+sha256 = "b6150ffd1bc9c296c18013238e7250f54034de5b6b26537060f6a76157ff30f6"
+size_bytes = 2713841
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 5
+solids = 5
+assembly = false
+body_names = ["RMD-X10-P7"]
+authoring_tool = "SolidWorks 2020"
+schema = "AUTOMOTIVE_DESIGN"
+thumbnail_sha256 = "b6150ffd1bc9c296c18013238e7250f54034de5b6b26537060f6a76157ff30f6"
+loads_in_ocp = true
+triangles = 27848
+volume_mm3 = 151180.421
+bbox_mm = [[-61.0, -61.0, -8.8], [61.0, 61.0, 44.2]]
+size_mm = [122.0, 122.0, 53.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X10-Information.pdf?v=1757108996"
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X10-40"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X10_40_Motor.step?v=1757846326"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X10_40_Motor.step?v=1757846326"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x10-40-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+gear_ratio = "7"
+voltage = "48V"
+rated_speed = "165RPM"
+rated_torque = "15N.m"
+rated_current = "6.5A"
+peak_torque = "40N.m"
+peak_current = "15A"
+interface = "CAN:1M/RS485:115200/500K/1M/2.5M"
+mass = "1.15Kg"
+
+[specs_raw]
+"Gear Ratio" = "7"
+"Input Voltage" = "48V"
+"Rated Speed" = "165RPM"
+"Rated Torque" = "15N.m"
+"Rated Power" = "265W"
+"Rated Current" = "6.5A"
+"Peak Torque" = "40N.m"
+"Peak Phase Current" = "15A"
+Efficiency = "82%"
+"Input Encoder" = "14bit"
+"Output Encoder" = "14bit"
+"Anti-Force Torque" = "0.62N.m"
+Communication = "CAN:1M/RS485:115200/500K/1M/2.5M"
+"Axial Payload" = "1625N"
+"Radial Payload" = "2250N"
+Inertia = "39.7Kg.cm²"
+"Pole Pair" = "21"
+Blacklash = "10arc min"
+Weight = "1.15Kg"

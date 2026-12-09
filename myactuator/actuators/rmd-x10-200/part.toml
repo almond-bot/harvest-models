@@ -1,0 +1,99 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "MyActuator RMD-X10-200"
+vendor = "myactuator"
+number = "RMD-X10-200"
+mpn = "RMD-X10-200"
+manufacturer = "MyActuator"
+description = "MyActuator RMD-X10-200 Motor"
+category = "actuator"
+product_url = "https://aifitlab.com/products/myactuator-rmd-x10-200-motor"
+source = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X10-P20-200-E_V4.1.STEP?v=1786079026"
+subcategory = "actuators"
+
+[model]
+file = "MyActuator-RMD-X10-P20-200-E_V4.1.STEP"
+url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X10-P20-200-E_V4.1.STEP?v=1786079026"
+sha256 = "061ca130585368a4ad88f96825ab8a8addb77afb31f399cb1858a0e7b701a1b0"
+size_bytes = 4192898
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 26
+solids = 10
+assembly = true
+body_names = ["XMT.112.017-二编轴 A1", "8MT.013.164-机盖-A5", "螺丝M2.5×8", "内六角沉头螺丝M3X14", "M4x14", "减速器组件", "XMT.110.012-固定法兰盖板 B", "8MT.215.033-压线板-C_Default<按加工>", "RMD-X10-P20-200-E", "8MT.034.039-定子支架 B", "XMT.109.027-输出法兰 A0", "8MT.013.163-驱动器后盖 A3"]
+authoring_tool = "SolidWorks 2020"
+schema = "CONFIG_CONTROL_DESIGN"
+thumbnail_sha256 = "061ca130585368a4ad88f96825ab8a8addb77afb31f399cb1858a0e7b701a1b0"
+loads_in_ocp = true
+triangles = 73204
+volume_mm3 = 218922.051
+bbox_mm = [[-63.236, -22.687, 62.0], [60.744, 40.813, 186.0]]
+size_mm = [123.98, 63.5, 124.0]
+thumbnail = ".harvest/preview.png"
+
+[datasheet]
+docs = ["https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X10-200_Motor_Accessories-1.pdf?v=1792599345", "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X10-P20-200-E_V4.1.pdf?v=1786079015"]
+
+[license]
+license = "MyActuator proprietary; downloaded from the published link on use, not redistributed"
+attribution = "MyActuator RMD-X10-200"
+model_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X10-P20-200-E_V4.1.STEP?v=1786079026"
+terms_url = "https://aifitlab.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the Service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "The models are MyActuator's, published as free downloads on the aifitlab store (files on Shopify's CDN); no licence is known. This catalog does not contain the file: it links to the published download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X10-P20-200-E_V4.1.STEP?v=1786079026"
+source_page = "https://aifitlab.com/products/myactuator-rmd-x10-200-motor"
+distributor = "aifitlab"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["myactuator", "actuators", "Servo Motor"]
+
+[specs]
+interface = "EtherCAT / CANBUS"
+gear_ratio = "20"
+voltage = "48 V"
+rated_speed = "74 RPM"
+rated_torque = "60 N·m"
+rated_current = "12.7 A(rms)"
+peak_torque = "200 N·m"
+peak_current = "80 A(rms)"
+backlash = "≤15 Arcmin"
+output_bearing = "Crossed Roller Bearing"
+encoder = "Dual Encoder ABS‑17BIT / 19BIT"
+mass = "1.64 Kg"
+
+[specs_raw]
+Model = "RMD-X10-P20-200-E"
+"Brake Type" = "Non‑brake"
+Communication = "EtherCAT / CANBUS"
+"Reduction Ratio" = "20"
+"Input Voltage" = "48 V"
+"No‑Load Speed" = "80 RPM"
+"No‑Load Current" = "1 A"
+"Rated Speed" = "74 RPM"
+"Rated Torque" = "60 N·m"
+"Rated Power" = "465 W"
+"Rated Current" = "12.7 A(rms)"
+"Peak Torque" = "200 N·m"
+"Peak Current" = "80 A(rms)"
+Efficiency = "74 %"
+"Motor Back‑EMF Constant" = "24.94 Vdc/krpm"
+"Module Torque Constant" = "4.6 N·m/A"
+"Motor Phase Resistance" = "0.27 Ω"
+"Motor Phase Inductance" = "0.3 mH"
+"Pole Pairs" = "20"
+Backlash = "≤15 Arcmin"
+"Output Bearing Type" = "Crossed Roller Bearing"
+"Encoder Type" = "Dual Encoder ABS‑17BIT / 19BIT"
+"Control Accuracy" = "<0.01 Degree"
+"Communication Interface" = "EtherCAT / CANBUS"
+Weight = "1.64 Kg"
+"Insulation Class" = "F"

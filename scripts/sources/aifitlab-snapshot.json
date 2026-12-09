@@ -1,0 +1,3544 @@
+{
+ "fetched": "2026-12-09",
+ "products": [
+  {
+   "handle": "damiao-dm-j8520p-2ec-motor",
+   "title": "DAMIAO DM-J8520P-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8520P-2EC-step.zip?v=1795747225",
+     "DAMIAO-DM-J8520P-2EC.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8520P-2EC-2D-Drawing.pdf?v=1795747180",
+     "DAMIAO-DM-J8520P-2EC-Drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J8520P-2EC",
+    "Rated Voltage": "48V",
+    "Rated Power Supply Current": "15.01A",
+    "Rated Phase Current": "13.86A",
+    "Peak Power Supply Current": "23.28A",
+    "Peak Phase Current": "41.60A",
+    "Rated Torque": "50NM",
+    "Peak Torque": "176NM",
+    "Rated Speed": "120rpm",
+    "No-load Maximum Speed": "124RPM",
+    "Reduction Ratio": "20:1",
+    "Pole Pairs": "16",
+    "Phase Inductance": "75uh",
+    "Phase Resistance": "0.1Ω",
+    "Slot Number": "32",
+    "Outer Diameter": "90mm",
+    "Height": "70mm",
+    "Motor Weight": "Approx. 1392g",
+    "Encoder Resolution": "17-bit",
+    "Number of Encoders": "2",
+    "Encoder Type": "Inductive Encoder",
+    "Control Interface": "CAN@5Mbps(MAX)",
+    "Parameter Tuning Interface": "UART@921600bps",
+    "Control Mode": "MIT Mode",
+    "Protection": "Drive over-temperature protection, protection temperature: 120℃, over-temperature motor will exit \"Enable Mode\"."
+   }
+  },
+  {
+   "handle": "damiao-dm-j6216p-2ec-motor",
+   "title": "DAMIAO DM-J6216P-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J6216P-2EC.STEP?v=1792403181",
+     "DAMIAO-DM-J6216P-2EC.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J6216P-2EC-Drawing.pdf?v=1792403177",
+     "DAMIAO-DM-J6216P-2EC-Drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J6216P-2EC",
+    "Rated Voltage": "24 V (Supports 24V-48V)",
+    "Rated Phase / Supply Current": "20.8 A / 4.4 A @ 24 V 22 A / 5.5 A @ 48 V",
+    "Peak Phase / Supply Current": "36 A / 26 A @ 24 V 70 A / 40 A @ 48 V",
+    "Rated Torque": "10 N·m",
+    "Peak Torque": "45 N·m",
+    "Rated Speed": "200 rpm",
+    "No-load Maximum Speed": "260 rpm",
+    "Slot Count": "24",
+    "Reduction Ratio": "1:16",
+    "Pole-Pair Count": "10",
+    "Phase Inductance": "184 μH",
+    "Phase Resistance": "0.16 Ω",
+    "Outer Diameter": "67 mm",
+    "Height": "62.5 mm",
+    "Motor Weight": "Approx. 740 g",
+    "Encoder Resolution": "15 Bit",
+    "Encoder Accuracy": "±0.09 Degree",
+    "Encoder Quantity": "2",
+    "Control Interface": "CAN @ 5 Mbps (Max)",
+    "Parameter-Tuning Interface": "UART @ 921600 bps",
+    "Control Modes": "MIT Mode; Position-Velocity Mode; Velocity Mode; Force-Position Hybrid Control Mode",
+    "Protection": "Drive over-temperature protection: Protection temperature: 120°C. The motor will exit \"enable mode\" if over-temperature occurs. Motor over-temperature protection: Set according to usage requirements; it is recommended not to exceed 100°C (setting over 110°C may burn the coils). The motor will exit \"enable mode\" if over-temperature occurs. Motor over-voltage protection: Set according to usage requirements; factory default is 60V, maximum setting cannot exceed 65V. It will exit \"enable mode\" if over-voltage occurs. Communication loss protection: If no CAN command is received within the set period, it will automatically exit \"enable mode\". The motor will exit enable mode if continuous stalling occurs. Motor over-current protection: Set according to usage requirements; it is recommended not to exceed 0.98. It will exit \"enable mode\" if over-current occurs. Motor under-voltage protection: If the supply voltage is lower than the set value, it will exit \"enable mode\". The supply voltage should not be lower than 20V."
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x8-150-motor",
+   "title": "MyActuator RMD-X8-150 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X8-P20-150-E-03.STEP?v=1792400519",
+     "MyActuator-RMD-X8-150.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X8-150-L-Drawing.pdf?v=1792400517",
+     "MyActuator-RMD-X8-150-Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X8-P20-150-E-03-_N-V1.0.pdf?v=1792400518",
+     "MyActuator-RMD-X8-150-Product-Specification.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X8-150_Motor_Accessories-1.pdf?v=1792599345",
+     "MyActuator_RMD-X8-150_Motor_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "X8-150",
+    "Reduction Ratio": "19.612",
+    "Input Voltage": "48 V",
+    "Voltage Range": "20-55 V",
+    "No-load Speed": "158 RPM",
+    "No-load Input Current": "1.6 A",
+    "Rated Speed": "127 RPM",
+    "Rated Torque": "43 N.m",
+    "Rated Output Power": "574 W",
+    "Rated Phase Current": "17.6 A(rms) / 24.89 A(peak)",
+    "Peak Torque": "120 N.m",
+    "Stall Torque": "150 N.m",
+    "Stall Phase Current": "67.18 A(rms)",
+    "Efficiency": "75 %",
+    "Motor Back EMF Constant": "13.74 Vdc/Krpm",
+    "Module Torque Constant": "2.97 N.m/A(rms) / 2.1 N.m/A(peak)",
+    "Motor Line Resistance": "0.18 Ω",
+    "Motor Line Inductance": "0.33 mH",
+    "Pole Pairs": "10",
+    "Wiring Mode": "Y",
+    "Backdrive Torque": "0.34 N.m",
+    "Backlash": "15 Arcmin",
+    "Output Shaft Bearing Model": "CRBT 655",
+    "Axial Load C": "1.4 KN",
+    "Radial Load Cr": "1.9 KN",
+    "Moment of Inertia": "0.001029 Kg.m²",
+    "Encoder Type": "Dual Encoder ABS-17BIT/ABS-19BIT",
+    "Absolute Positioning Accuracy": "0.1 Degree",
+    "Repeat Positioning Accuracy": "0.2 Degree",
+    "Communication Interface": "EtherCAT / CAN BUS",
+    "Weight": "1.33 Kg",
+    "Insulation Class": "F",
+    "Dimensions": "96x71 mm",
+    "Hollow Shaft Diameter": "12.6 mm",
+    "Note": "1. The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations. 2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x6-50-l-motor",
+   "title": "MyActuator RMD-X6-50-L Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-P20-50-E-L.STEP?v=1792400252",
+     "MyActuator-RMD-X6-50-L.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X6-50-L-Drawing.pdf?v=1792400250",
+     "MyActuator-RMD-X6-50-L-Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-P20-50-E-L-PRODUCT_SPECIFICATION-_V1.0.pdf?v=1792400251",
+     "MyActuator-RMD-X6-50-L-Product-Specification.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X6-50-L_Motor_Accessories-1.pdf?v=1792599344",
+     "MyActuator_RMD-X6-50-L_Motor_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "X6-50-L",
+    "Reduction Ratio": "19.612",
+    "Input Voltage": "48 V",
+    "Voltage Range": "20-55 V",
+    "No-load Speed": "176 RPM",
+    "No-load Input Current": "0.9 A",
+    "Rated Speed": "153 RPM",
+    "Rated Torque": "20 N.m",
+    "Rated Output Power": "320 W",
+    "Rated Phase Current": "9.5 A(rms) / 13.4 A(peak)",
+    "Peak Torque": "45 N.m",
+    "Stall Torque": "50 N.m",
+    "Stall Phase Current": "35.4 A(rms)",
+    "Efficiency": "74.5 %",
+    "Motor Back EMF Constant": "11.7 Vdc/Krpm",
+    "Module Torque Constant": "1.8 N.m/A(rms) / 1.3 N.m/A(peak)",
+    "Motor Line Resistance": "0.4 Ω",
+    "Motor Line Inductance": "0.504 mH",
+    "Pole Pairs": "10",
+    "Wiring Mode": "Y",
+    "Backdrive Torque": "0.2 N.m",
+    "Backlash": "15 Arcmin",
+    "Output Shaft Bearing Model": "XRBT 505",
+    "Axial Load C": "1.2 KN",
+    "Radial Load Cr": "1.6 KN",
+    "Moment of Inertia": "0.0019 Kg.m²",
+    "Encoder Type": "Dual Encoder ABS 17BIT/19BIT",
+    "Absolute Positioning Accuracy": "0.4 Degree",
+    "Repeat Positioning Accuracy": "0.4 Degree",
+    "Communication Interface": "EtherCAT / CAN BUS",
+    "Weight": "0.78 Kg",
+    "Insulation Class": "F",
+    "Dimensions": "80x63.5 mm",
+    "Hollow Shaft Diameter": "8.6 mm",
+    "Note": "1. The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations. 2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x4-36-l-motor",
+   "title": "MyActuator RMD-X4-36-L Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-P36-36-E-L.STEP?v=1792399981",
+     "MyActuator-RMD-X4-36-L.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-36-L-Drawing.pdf?v=1792399977",
+     "MyActuator-RMD-X4-36-L-Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-P36-36-E-L-PRODUCT_SPECIFICATION-_V1.0.pdf?v=1792399979",
+     "MyActuator-RMD-X4-36-L-Product-Specification.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X4-36-L_Motor_Accessories-1.pdf?v=1792599344",
+     "MyActuator_RMD-X4-36-L_Motor_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "X4-36-L",
+    "Reduction Ratio": "36",
+    "Input Voltage": "24 V",
+    "Voltage Range": "20-55 V",
+    "No-load Speed": "111 RPM",
+    "No-load Input Current": "0.9 A",
+    "Rated Speed": "83 RPM",
+    "Rated Torque": "10.5 N.m",
+    "Rated Output Power": "100 W",
+    "Rated Phase Current": "6.1 A(rms) / 8.6 A(peak)",
+    "Peak Torque": "30 N.m",
+    "Stall Torque": "36 N.m",
+    "Stall Phase Current": "21.2 A(rms)",
+    "Efficiency": "64.7 %",
+    "Motor Back EMF Constant": "4.3 Vdc/krpm",
+    "Module Torque Constant": "1.8 N.m/A(rms) / 1.3 N.m/A(peak)",
+    "Motor Line Resistance": "0.4 Ω",
+    "Motor Line Inductance": "0.18 mH",
+    "Pole Pairs": "11",
+    "Wiring Mode": "Y",
+    "Backdrive Torque": "0.2 N.m",
+    "Backlash": "15 Arcmin",
+    "Output Shaft Bearing Model": "XRBT 30S",
+    "Axial Load C": "1.0 KN",
+    "Radial Load Cr": "1.3 KN",
+    "Moment of Inertia": "0.000082 Kg.m²",
+    "Encoder Type": "Dual Encoder ABS 17BIT/18BIT",
+    "Absolute Positioning Accuracy": "0.4 Degree",
+    "Repeat Positioning Accuracy": "0.3 Degree",
+    "Communication Interface": "EtherCAT / CAN BUS",
+    "Weight": "0.36 Kg",
+    "Insulation Class": "F",
+    "Dimensions": "55x61 mm",
+    "Hollow Shaft Diameter": "-",
+    "Note": "1. The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations. 2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x4-10-l-motor",
+   "title": "MyActuator RMD-X4-10-L Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-STEP-1.STEP?v=1794536334",
+     "MyActuator-RMD-X4-10-L.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-Drawing-1.pdf.pdf?v=1794536170",
+     "MyActuator-RMD-X4-10-L-Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-Product-Specification-1.pdf.pdf?v=1794536170",
+     "MyActuator-RMD-X4-10-L-Product-Specification.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X4-10-L_Motor_Accessories-1.pdf?v=1792599344",
+     "MyActuator_RMD-X4-10-L_Motor_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "X4-10-L",
+    "Reduction Ratio": "12.5",
+    "Input Voltage": "24 V",
+    "Voltage Range": "20-55 V",
+    "No-load Speed": "317 RPM",
+    "No-load Input Current": "1 A",
+    "Rated Speed": "238 RPM",
+    "Rated Torque": "4 N.m",
+    "Rated Output Power": "100 W",
+    "Rated Phase Current": "7.8 A(rms)",
+    "Rated Phase Current (Peak)": "-",
+    "Peak Torque": "10 N.m",
+    "Stall Torque": "-",
+    "Stall Phase Current": "-",
+    "Efficiency": "69.5 %",
+    "Motor Back EMF Constant": "6 Vdc/krpm",
+    "Module Torque Constant": "0.8 N.m/A(rms)",
+    "Module Torque Constant (Peak)": "-",
+    "Motor Line Resistance": "0.32 Ω",
+    "Motor Line Inductance": "0.14 mH",
+    "Pole Pairs": "11",
+    "Wiring Mode": "Y",
+    "Backdrive Torque": "0.8 N.m",
+    "Backlash": "≤15 Arcmin",
+    "Output Shaft Bearing Model": "-",
+    "Axial Load C": "-",
+    "Radial Load Cr": "-",
+    "Moment of Inertia": "0.25 Kg.cm²",
+    "Encoder Type": "Dual Encoder ABS 17BIT/18BIT",
+    "Absolute Positioning Accuracy": "-",
+    "Repeat Positioning Accuracy": "<0.01°",
+    "Communication Interface": "EtherCAT / CAN BUS",
+    "Weight": "0.33 Kg",
+    "Insulation Class": "F",
+    "Dimensions": "55x55.5 mm",
+    "Hollow Shaft Diameter": "-",
+    "Note": "1. The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations. 2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x10-40-motor",
+   "title": "MyActuator RMD-X10-40 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X10-Information.pdf?v=1757108996",
+     "RMD-X10-Information.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X10_40_Motor.step?v=1757846326",
+     "MyActuator_RMD_X10_40_Motor.stp"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "7",
+    "Input Voltage": "48V",
+    "Rated Speed": "165RPM",
+    "Rated Torque": "15N.m",
+    "Rated Power": "265W",
+    "Rated Current": "6.5A",
+    "Peak Torque": "40N.m",
+    "Peak Phase Current": "15A",
+    "Efficiency": "82%",
+    "Input Encoder": "14bit",
+    "Output Encoder": "14bit",
+    "Anti-Force Torque": "0.62N.m",
+    "Communication": "CAN:1M/RS485:115200/500K/1M/2.5M",
+    "Axial Payload": "1625N",
+    "Radial Payload": "2250N",
+    "Inertia": "39.7Kg.cm²",
+    "Pole Pair": "21",
+    "Blacklash": "10arc min",
+    "Weight": "1.15Kg"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x8-s2-motor",
+   "title": "MyActuator RMD-X8-S2 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMDX6-H-Information.pdf?v=1757103687",
+     ""
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-S2-Information.pdf?v=1757106850",
+     "X8-S2-Information.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_S2_Motor.step?v=1757846734",
+     "MyActuator_RMD_X8_S2_Motor.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "ltem No.": "1033918040",
+    "Control mode": "Servo mode(Torque /Velocity/Position) Motion mode (feedforward torque'velocity/position)",
+    "Communication Method & Baudrate": "CAN BUS :500Kbps/ 1Mbps RS485 BUS :115200/500K/1M/1.5K/2.5K",
+    "Input Voltage": "48V",
+    "No Load Speed": "46RPM",
+    "Nominal output Speed": "40RPM",
+    "Nominal current": "3.2A",
+    "Output Norminal power": "110W",
+    "Nominal torque": "25N.m",
+    "Efficiency": "70%",
+    "Overload coefficient": "2",
+    "Wire Resistance": "0.27Ω",
+    "Wire inductance": "0.1mH",
+    "Motor Speed constant": "33rpm/v",
+    "Motor Torque constant": "0.3N.M/A",
+    "Axial direction payload": "985N",
+    "Radial direction payload": "1250N",
+    "Rotor inertia": "2670gcm²",
+    "Motor weight": "900g",
+    "Reducer ratio": "36:1",
+    "Backlash": "15Arc min"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x8-25-motor",
+   "title": "MyActuator RMD-X8-25 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-X8-25-Information.pdf?v=1757086405",
+     "MyActuator-X8-25-Information.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_25_Motor.step?v=1765020170",
+     "MyActuator_RMD_X8_25_Motor.stp"
+    ]
+   ],
+   "specs_raw": {
+    "Gear ratio": "9",
+    "Input Voltage": "48V",
+    "Rated Speed": "110RPM",
+    "Rated Torque": "10N·m",
+    "Rated Power": "125W",
+    "Rated Current": "3.2A",
+    "Peak Torque": "25N·m",
+    "Peak Current": "8A",
+    "Efficiency": "80%",
+    "Pole Pair": "21",
+    "Anti-Force Torque": "0.61N·m",
+    "Backlash": "10Arcmin",
+    "Axial Payload": "985N",
+    "Radial Payload": "1250N",
+    "Inertia": "30.6Kg·cm²",
+    "Encoder Type": "18bit",
+    "Communication": "CAN:1M/RS485:115200/500K/1M/2.5M",
+    "Weight": "0.71kg"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x6-7-motor",
+   "title": "MyActuator RMD-X6-7 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-7-Information.pdf?v=1757081588",
+     "MyActuator-X6-7-Information.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X6_7_Motor.step?v=1757845747",
+     "MyActuator_RMD_X6_7_Motor.stp"
+    ]
+   ],
+   "specs_raw": {
+    "Gear ratio": "6",
+    "Input Voltage": "48V",
+    "Rated Speed": "400RPM",
+    "Rated Torque": "3.5N·m",
+    "Rated Power": "150W",
+    "Rated Current": "4A",
+    "Peak Torque": "7N·m",
+    "Peak Current": "9A",
+    "Efficiency": "70%",
+    "Pole Pair": "14",
+    "Anti-Force Torque": "0.08N·m",
+    "Backlash": "10Arcmin",
+    "Axial Payload": "775N",
+    "Radial Payload": "1250N",
+    "Inertia": "4.8Kg·cm²",
+    "Encoder Type": "18bit",
+    "Communication": "CAN:1M/RS485:115200/500K/1M/2.5M",
+    "Weight": "0.35kg"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x6-8-motor",
+   "title": "MyActuator RMD-X6-8 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X6_8.step?v=1757518069",
+     "MyActuator_RMD_X6_8.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-X6-8-Information.pdf?v=1757058652",
+     "MyActuator-X6-8-Information.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "8",
+    "Input Voltage": "48V",
+    "Rated Speed": "310RPM",
+    "Rated Torque": "4.5N.m",
+    "Rated Output Power": "135W",
+    "Rated Phase Current": "3.6A(rms)",
+    "Peak Torque": "8N.m",
+    "Peak Phase Current": "7.2A(rms)",
+    "Efficiency": "78%",
+    "Pole Pair": "14",
+    "Anti-Force Torque": "0.1N.m",
+    "Backlash": "10Arcmin",
+    "Axial Payload": "775N",
+    "Radial Payload": "1040N",
+    "Inertia": "6.8Kg.cm²",
+    "Encoder Type": "14/14",
+    "Communication": "CAN:1M/RS485:115200/500K/1M/2.5M",
+    "Weight": "0.49Kg"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x6-40-motor",
+   "title": "MyActuator RMD-X6-40 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X6_40.step?v=1757517513",
+     "MyActuator_RMD_X6_40.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-X6-40-Information.pdf?v=1757060095",
+     "MyActuator-X6-40-Information.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor Motion Protocol V4.3.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear ratio": "36",
+    "Input Voltage": "48V",
+    "Rated Speed": "90RPM",
+    "Rated Torque": "18N·m",
+    "Rated Power": "170W",
+    "Rated Current": "5.2A",
+    "Peak Torque": "40N·m",
+    "Peak Current": "10.5A",
+    "Efficiency": "70%",
+    "Pole Pair": "14",
+    "Anti-Force Torque": "0.91N·m",
+    "Backlash": "15Arcmin",
+    "Axial Payload": "775N",
+    "Radial Payload": "1250N",
+    "Inertia": "28.8Kg·cm³",
+    "Encoder Type": "18bit",
+    "Communication": "CAN:1M/RS485:115200/500K/1M/2.5M",
+    "Weight": "0.59kg"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x8-32-motor",
+   "title": "MyActuator RMD-X8-32 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_32.STEP?v=1757517003",
+     "MyActuator_RMD_X8_32.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-X8-32-Information.pdf?v=1756986006",
+     "MyActuator-X8-32-Information.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "9",
+    "Input Voltage": "24V",
+    "No Load Speed": "277RPM",
+    "No-Load Input Current": "0.9A",
+    "Rated Speed": "244RPM",
+    "Rated Torque": "8N.m",
+    "Rated Output Power": "204W",
+    "Rated Phase Current": "6.2A(rms)",
+    "Peak Torque": "32N.m",
+    "Peak Phase Current": "30A(rms)",
+    "Efficiency": "82%",
+    "Motor Back-EMF Constant": "10.9Vdc/Krpm",
+    "Module Torque Constant": "1.3N.m/A",
+    "Motor Phase Resistance": "0.13Ω",
+    "Motor Phase Inductance": "0.081mH",
+    "Pole Pair": "21",
+    "3 Phase Connection": "Δ",
+    "Back Drive Torque": "0.8N.m",
+    "Backlash": "8Arcmin",
+    "Output Bearing Type": "Deep Groove Ball Bearings",
+    "Axial Load Suffer": "0.6KN",
+    "Axial Load Stress": "0.6KN",
+    "Radial Load": "2KN",
+    "Inertia": "1.43Kg.cm²",
+    "Encoder Type & Interface": "Single Encoder ABS-18BIT",
+    "Control Accuracy": "<0.01Degree",
+    "Communication": "RS485",
+    "Weight": "0.55Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-eps-cem-25-motor",
+   "title": "MyActuator EPS-CEM-25 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_EPS-CEM-25-E-N_Motor_installation_drawing.pdf?v=1755674031",
+     "MYACTUATOR EPS-CEM-25-E-N Motor installation drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "1:30",
+    "Nominal Voltage": "48V",
+    "No-load Speed": "130RPM",
+    "Nominal Speed": "100RPM",
+    "Nominal Torque": "15N·m",
+    "Nominal Output Power": "157W",
+    "Nominal Phase Current": "2.6A",
+    "Peak Torque": "25N·m",
+    "Peak Phase Current": "7.2A",
+    "Motor Back EMF Constant": "8.37Vdc/Krpm",
+    "Module Torque Constant": "3.6N·m/A",
+    "Motor Winding Resistance": "0.7Ω",
+    "Motor Winding Inductance": "0.47mH",
+    "Number of Pole Pairs": "10 pairs",
+    "Wiring Method": "Y",
+    "Backlash": "<5arcmin",
+    "Max Axial Load": "1kN",
+    "Max Radial Load": "2kN",
+    "Moment of Inertia": "0.7kg·cm²",
+    "Encoder Type": "ABS+17bit (Input) / 17bit (Output)",
+    "Repeat Positioning Accuracy": "<0.01°",
+    "Communication Protocol": "CAN BUS & EtherCAT",
+    "Weight": "0.94kg",
+    "Insulation Class": "F"
+   }
+  },
+  {
+   "handle": "myactuator-eps-cem-15-motor",
+   "title": "MyActuator EPS-CEM-15 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_EPS-CEM-15-E-N_Motor_installation_drawing.pdf?v=1755672701",
+     "MYACTUATOR EPS-CEM-15-E-N Motor installation drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_EPS_CEM_15.step?v=1757256723",
+     "MyActuator_EPS_CEM_15.stp"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "1:30",
+    "Nominal Voltage": "48V",
+    "No-load Speed": "170RPM",
+    "Nominal Speed": "140RPM",
+    "Nominal Torque": "9N·m",
+    "Nominal Output Power": "132W",
+    "Nominal Phase Current": "2.3A",
+    "Peak Torque": "15N·m",
+    "Peak Phase Current": "6.5A",
+    "Motor Back EMF Constant": "5.58Vdc/Krpm",
+    "Module Torque Constant": "2.4N·m/A",
+    "Motor Winding Resistance": "0.62Ω",
+    "Motor Winding Inductance": "0.43mH",
+    "Number of Pole Pairs": "10 pairs",
+    "Wiring Method": "Y",
+    "Backlash": "<5arcmin",
+    "Max Axial Load": "1kN",
+    "Max Radial Load": "2kN",
+    "Moment of Inertia": "0.7kg·cm²",
+    "Encoder Type": "ABS+17bit (Input) / 17bit (Output)",
+    "Repeat Positioning Accuracy": "<0.01°",
+    "Communication Protocol": "CAN BUS & EtherCAT",
+    "Weight": "0.81kg",
+    "Insulation Class": "F"
+   }
+  },
+  {
+   "handle": "myactuator-eps-cem-45-motor",
+   "title": "MyActuator EPS-CEM-45 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_EPS-CEM-45-E-N_Motor_installation_drawing.pdf?v=1755692840",
+     "MYACTUATOR EPS-CEM-45-E-N Motor installation drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "1:30",
+    "Nominal Voltage": "48V",
+    "No-load Speed": "100RPM",
+    "Nominal Speed": "80RPM",
+    "Nominal Torque": "25N·m",
+    "Nominal Output Power": "210W",
+    "Nominal Phase Current": "5.7A",
+    "Peak Torque": "45N·m",
+    "Peak Phase Current": "16.8A",
+    "Motor Back EMF Constant": "9.77Vdc/Krpm",
+    "Module Torque Constant": "4.2N·m/A",
+    "Motor Winding Resistance": "0.25Ω",
+    "Motor Winding Inductance": "0.38mH",
+    "Number of Pole Pairs": "10 pairs",
+    "Wiring Method": "Y",
+    "Backlash": "<5arcmin",
+    "Max Axial Load": "1kN",
+    "Max Radial Load": "2kN",
+    "Moment of Inertia": "0.7kg·cm²",
+    "Encoder Type": "ABS+17bit (Input) / 17bit (Output)",
+    "Repeat Positioning Accuracy": "<0.01°",
+    "Communication Protocol": "CAN BUS & EtherCAT",
+    "Weight": "1.09kg",
+    "Insulation Class": "F"
+   }
+  },
+  {
+   "handle": "damiao-dm-g6220-motor",
+   "title": "DAMIAO DM-G6220 Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_G6220_Motor.stp?v=1757503553",
+     "DAMIAO_DM_G6220_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-G6220_User_Manual-1.pdf?v=1767964189",
+     "DM-G6220_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-g6220-motor-instruction-manual",
+     "DAMIAO DM-G6220 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-G6220",
+    "Nominal Voltage": "24 V",
+    "Nominal Current": "2.3A",
+    "Peak Current": "5.3A",
+    "Nominal Torque": "1.3 N.M",
+    "Peak Torque": "2.7 N.M",
+    "Nominal Speed": "110rpm",
+    "Max. No-load Speed": "300rpm",
+    "Reduction Ratio": "1:1",
+    "Pole Pairs": "14",
+    "Phase Inductance": "2900μH",
+    "Phase Resistance": "3.5Ω",
+    "Outer Diameter": "68mm",
+    "Height": "41.5mm",
+    "Motor Weight": "494g",
+    "Encoder Type": "Magnetic Encoder",
+    "Control Interface": "CAN",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-h3510-motor",
+   "title": "DAMIAO DM-H3510 Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DMH3510_Motor.stp?v=1757503553",
+     "DAMIAO_DMH3510_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-H3510_User_Manual-1.pdf?v=1767987404",
+     "DM-H3510_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-h3510-v10-motor-instruction-manual",
+     "DAMIAO DM-H3510 V1.0 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DMH3510",
+    "Nominal Voltage": "24 V",
+    "Nominal Current": "1.1A",
+    "Peak Current": "3.2A",
+    "Nominal Torque": "0.18 N.M",
+    "Peak Torque": "0.45 N.M",
+    "Nominal Speed": "500rpm",
+    "Max. No-load Speed": "1800rpm",
+    "Reduction Ratio": "1：1",
+    "Pole Pairs": "7",
+    "Phase Inductance": "1.67μH",
+    "Phase Resistance": "2.25Ω",
+    "Outer Diameter": "42mm",
+    "Height": "31.5mm",
+    "Motor Weight": "116g",
+    "Encoder Type": "Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps、CANFD@5Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x15-450-motor",
+   "title": "MyActuator RMD-X15-450 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X15_450.STEP?v=1757516221",
+     "MyActuator_RMD_X15_450.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394",
+     "User_Manual_for_X_Series_Products.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X15-450_Interface_Description.pdf?v=1755678996",
+     "X15-450_Interface_Description.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X15-450_Structure_diagram.pdf?v=1755678996",
+     "X15-450_Structure_diagram.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X12-320_Structure_diagram.pdf?v=1755672929",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "20.25",
+    "Input Voltage": "72V",
+    "No Load Speed": "108RPM",
+    "No-Load Input Current": "3.5A",
+    "Rated Speed": "98RPM",
+    "Rated Torque": "145N.m",
+    "Rated Output Power": "1480W",
+    "Rated Phase Current": "25A(rms)",
+    "Peak Torque": "450N.m",
+    "Peak Phase Current": "69.2A(rms)",
+    "Efficiency": "82.4%",
+    "Motor Back-EMF Constant": "29.9Vdc/Krpm",
+    "Module Torque Constant": "5.8N.m/A",
+    "Motor Phase Resistance": "0.08Ω",
+    "Motor Phase Inductance": "0.14mH",
+    "Pole Pair": "20",
+    "3 Phase Connection": "Y",
+    "Back Drive Torque": "4N.m",
+    "Backlash": "10Arcmin",
+    "Output Bearing Type": "Crossed Roller Bearings",
+    "Axial Load Suffer": "5.4KN",
+    "Axial Load Stress": "5.4KN",
+    "Radial Load": "6KN",
+    "Inertia": "31.6Kg.cm²",
+    "Encoder Type & Interface": "Dual Encoder ABS-17BIT(Input)/17BIT (Output)",
+    "Control Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight": "3.5Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x12-320-motor",
+   "title": "MyActuator RMD-X12-320 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X12_320.STEP?v=1757514991",
+     "MyActuator_RMD_X12_320.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394",
+     "User_Manual_for_X_Series_Products.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X12-320_Interface_Description.pdf?v=1755672929",
+     "X12-320_Interface_Description.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X12-320_Structure_diagram.pdf?v=1755672929",
+     "X12-320_Structure_diagram.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "20",
+    "Input Voltage": "48V",
+    "No Load Speed": "125RPM",
+    "No-Load Input Current": "2.7A",
+    "Rated Speed": "100RPM",
+    "Rated Torque": "85N.m",
+    "Rated Output Power": "900W",
+    "Rated Phase Current": "30A(rms)",
+    "Peak Torque": "320N.m",
+    "Peak Phase Current": "100A(rms)",
+    "Efficiency": "75%",
+    "Motor Back-EMF Constant": "17.9Vdc/Krpm",
+    "Module Torque Constant": "3.3N.m/A",
+    "Motor Phase Resistance": "0.12Ω",
+    "Motor Phase Inductance": "0.05mH",
+    "Pole Pair": "20",
+    "3 Phase Connection": "Y",
+    "Back Drive Torque": "3.8N.m",
+    "Backlash": "10Arcmin",
+    "Output Bearing Type": "Crossed Roller Bearings",
+    "Axial Load Suffer": "4.5KN",
+    "Axial Load Stress": "4.5KN",
+    "Radial Load": "5KN",
+    "Inertia": "12.9Kg.cm²",
+    "Encoder Type & Interface": "Dual Encoder ABS-17BIT(Input)/17BIT (Output)",
+    "Control Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight": "2.37Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x4-10-motor",
+   "title": "MyActuator RMD-X4-10 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMDX4_P12.5_10.STEP?v=1762914866",
+     "MyActuator_RMDX4_P12.5_10.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394",
+     "User_Manual_for_X_Series_Products.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X4-10_Installation_Drawing.pdf?v=1752400068",
+     "X4-10_Installation_Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X4-10_Accessories.pdf?v=1752400490",
+     "X4-10_Accessories.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-STEP-1.STEP?v=1794536334",
+     "MyActuator-RMD-X4-10-L.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-Drawing-1.pdf.pdf?v=1794536170",
+     "MyActuator-RMD-X4-10-L-Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X4-10-L-Product-Specification-1.pdf.pdf?v=1794536170",
+     "MyActuator-RMD-X4-10-L-Product-Specification.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "12.6",
+    "Input Voltage": "24V",
+    "No Load Speed": "317RPM",
+    "No-Load Input Current": "1A",
+    "Rated Speed": "238RPM",
+    "Rated Torque": "4N.m",
+    "Rated Output Power": "100W",
+    "Rated Phase Current": "7.8A(rms)",
+    "Peak Torque": "10N.m",
+    "Peak Phase Current": "19.5A(rms)",
+    "Efficiency": "69.5%",
+    "Motor Back-EMF Constant": "6Vdc/Krpm",
+    "Module Torque Constant": "0.8N.m/A",
+    "Motor Phase Resistance": "0.32Ω",
+    "Motor Phase Inductance": "0.14mH",
+    "Pole Pair": "13",
+    "3 Phase Connection": "Y",
+    "Back Drive Torque": "0.8N.m",
+    "Backlash": "10Arcmin",
+    "Output Bearing Type": "Deep Groove Ball Bearings",
+    "Axial Load Suffer": "1.2KN",
+    "Axial Load Stress": "1.2KN",
+    "Radial Load": "1.2KN",
+    "Inertia": "0.25Kg.cm²",
+    "Encoder Type & Interface": "Dual Encoder ABS-17BIT(Input)/18BIT (Output)",
+    "Control Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight": "0.33Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rh-32-motor",
+   "title": "MyActuator RH-32 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RH_32_stp.zip?v=1757498884",
+     "MyActuator_RH_32_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/1MT.055.023_RH-32-100-E-N_-_ECAT.pdf?v=1751684727",
+     "1MT.055.023_RH-32-100-E-N_ECAT.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RH-32_Accessories.pdf?v=1751684727",
+     "RH-32_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "100 / 50",
+    "Input Voltage": "48V",
+    "No Load Speed": "20RPM / 40RPM",
+    "No-Load Input Current": "2.8A / 2.6A",
+    "Rated Speed": "18RPM / 36RPM",
+    "Rated Torque": "150N.m / 75N.m",
+    "Rated Output Power": "282W",
+    "Rated Phase Current": "21.8A(rms)",
+    "Peak Torque": "229N.m / 114.5N.m",
+    "Peak Phase Current": "32.1A(rms)",
+    "Motor Back-EMF Constant": "26.7Vdc/Krpm",
+    "Module Torque Constant": "6.9N.m/A / 3.45N.m/A",
+    "Motor Phase Resistance": "0.08Ω",
+    "Motor Phase Inductance": "0.18mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Backlash": "<40 Arcsec",
+    "Radial Load Static load": "65.4KN",
+    "Radial Load Dynamic load": "38.2KN",
+    "Axial Load Static load": "342.6KN",
+    "Axial Load Dynamic load": "81.8KN",
+    "Inertia N": "6.86Kg.cm² / 0.82Kg.cm²",
+    "Encoder Type": "Dual Encoder ABS-17BIT(Input) | ABS-17BIT(Output)",
+    "Repeat Position Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight N": "4.32Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rh-25-motor",
+   "title": "MyActuator RH-25 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RH_25_stp.zip?v=1757498862",
+     "MyActuator_RH_25_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/1MT.055.022_RH-25-100-E-N.pdf?v=1751629977",
+     "1MT.055.022_RH-25-100-E-N.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RH-25_Accessories.pdf?v=1751629977",
+     "RH-25_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "100 / 50",
+    "Input Voltage": "48V",
+    "No Load Speed": "30RPM / 60RPM",
+    "No-Load Input Current": "2A / 1.8A",
+    "Rated Speed": "25RPM / 50RPM",
+    "Rated Torque": "108N.m / 54N.m",
+    "Rated Output Power": "282W",
+    "Rated Phase Current": "10.6A(rms)",
+    "Peak Torque": "157N.m / 78.5N.m",
+    "Peak Phase Current": "14.1A(rms)",
+    "Motor Back-EMF Constant": "19.2Vdc/Krpm",
+    "Module Torque Constant": "10.1N.m/A / 5.05N.m/A",
+    "Motor Phase Resistance": "0.16Ω",
+    "Motor Phase Inductance": "0.33mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Backlash": "<40 Arcsec",
+    "Radial Load Static load": "35.8KN",
+    "Radial Load Dynamic load": "21.8KN",
+    "Axial Load Static load": "198.2KN",
+    "Axial Load Dynamic load": "49.1KN",
+    "Inertia N": "1.94Kg.cm² / 0.51Kg.cm²",
+    "Encoder Type": "Dual Encoder ABS-17BIT(Input) | ABS-17BIT(Output)",
+    "Repeat Position Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight N": "2.42Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rh-17-motor",
+   "title": "MyActuator RH-17 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RH_17_stp.zip?v=1757497847",
+     "MyActuator_RH_17_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RH-17_Accessories.pdf?v=1751626204",
+     "RH-17_Accessories.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/1MT.055.024_RH-17-100-E-B.pdf?v=1751626203",
+     "1MT.055.024_RH-17-100-E-B.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/1MT.055.020_RH-17-100-E-N.pdf?v=1751626203",
+     "1MT.055.020_RH-17-100-E-N.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "100 / 50",
+    "Input Voltage": "48V",
+    "No Load Speed": "30RPM / 60RPM",
+    "No-Load Input Current": "0.6A",
+    "Rated Speed": "25RPM / 500RPM",
+    "Rated Torque": "35N.m / 17.5N.m",
+    "Rated Output Power": "91W",
+    "Rated Phase Current": "4.7A(rms)",
+    "Peak Torque": "54N.m / 27N.m",
+    "Peak Phase Current": "7.4A(rms)",
+    "Motor Back-EMF Constant": "19.2Vdc/Krpm",
+    "Module Torque Constant": "7.4N.m/A / 3.7N.m/A",
+    "Motor Phase Resistance": "0.7Ω",
+    "Motor Phase Inductance": "0.47mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Backlash": "<40 Arcsec",
+    "Radial Load Static load": "16.3KN",
+    "Radial Load Dynamic load": "10.4KN",
+    "Axial Load Static load": "78.2KN",
+    "Axial Load Dynamic load": "20.8KN",
+    "Inertia N": "0.52Kg.cm² / 0.16Kg.cm²",
+    "Inertia B": "0.56Kg.cm² / 0.18Kg.cm²",
+    "Encoder Type": "Dual Encoder ABS-17BIT(Input) | ABS-17BIT(Output)",
+    "Repeat Position Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight N": "1.11Kg",
+    "Weight B": "1.28Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rh-14-motor",
+   "title": "MyActuator RH-14 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RH_14_Motor_stp.zip?v=1757497758",
+     "MyActuator_RH_14_Motor_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/1MT.055.019_RH-14-100-E-N.pdf?v=1751620426",
+     "1MT.055.019_RH-14-100-E-N.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RH-14_Accessories.pdf?v=1751620426",
+     "RH-14_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "100 / 50",
+    "Input Voltage": "48V",
+    "No Load Speed": "30RPM / 60RPM",
+    "No-Load Input Current": "0.4A",
+    "Rated Speed": "25RPM / 50RPM",
+    "Rated Torque": "11N.m / 5.5N.m",
+    "Rated Output Power": "28W",
+    "Rated Phase Current": "2.8A(rms)",
+    "Peak Torque": "28N.m / 14N.m",
+    "Peak Phase Current": "5.7A(rms)",
+    "Motor Back-EMF Constant": "19.2Vdc/Krpm",
+    "Module Torque Constant": "4N.m/A / 2N.m/A",
+    "Motor Phase Resistance": "0.62Ω",
+    "Motor Phase Inductance": "0.43mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Backlash": "<40 Arcsec",
+    "Radial Load Static load": "8.6KN",
+    "Radial Load Dynamic load": "5.8KN",
+    "Axial Load Static load": "58.7KN",
+    "Axial Load Dynamic load": "16.2KN",
+    "Inertia N": "0.29Kg.cm² / 0.11Kg.cm²",
+    "Encoder Type": "Dual Encoder ABS-17BIT(Input) | ABS-17BIT(Output)",
+    "Repeat Position Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight N": "0.78Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rh-20-motor",
+   "title": "MyActuator RH-20 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RH_20_stp.zip?v=1757497861",
+     "MyActuator_RH_20_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/1MT.055.021_RH-20-100-E-N.pdf?v=1751613816",
+     "1MT.055.021_RH-20-100-E-N.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RH-20_Accessories.pdf?v=1751613816",
+     "RH-20_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "100 / 50",
+    "Input Voltage": "48V",
+    "No Load Speed": "30RPM / 60RPM",
+    "No-Load Input Current": "1.2A / 1.1A",
+    "Rated Speed": "25RPM / 50RPM",
+    "Rated Torque": "50N.m / 25N.m",
+    "Rated Output Power": "130W",
+    "Rated Phase Current": "6.8A(rms)",
+    "Peak Torque": "80N.m / 40N.m",
+    "Peak Phase Current": "10.6A(rms)",
+    "Motor Back-EMF Constant": "19.2Vdc/Krpm",
+    "Module Torque Constant": "7.3N.m/A / 3.65N.m/A",
+    "Motor Phase Resistance": "0.36Ω",
+    "Motor Phase Inductance": "0.51mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Backlash": "<40 Arcsec",
+    "Radial Load Static load": "22KN",
+    "Radial Load Dynamic load": "14.6KN",
+    "Axial Load Static load": "132.7KN",
+    "Axial Load Dynamic load": "34KN",
+    "Inertia N": "0.87Kg.cm² / 0.21Kg.cm²",
+    "Encoder Type": "Dual Encoder ABS-17BIT(Input) | ABS-17BIT(Output)",
+    "Repeat Position Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight N": "1.45Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-flo-90-motor",
+   "title": "MyActuator RMD-FLO-90 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FLO_90.STEP?v=1757459843",
+     "MyActuator_RMD_FLO_90.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FLO-90-INSTALLATION_DRAWING.pdf?v=1751484577",
+     "RMD-FLO-90-INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Motor_Assembly_Drawing.pdf?v=1751436799",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "RMD-FLO-90-15",
+    "Input Voltage": "48V",
+    "No-Load Current": "0.35A",
+    "Rated Speed": "1600RPM",
+    "Rated Torque": "1.5N.m",
+    "Rated Power": "252W",
+    "Rated Current": "6.6A(rms)",
+    "Peak Torque": "3.75N.m",
+    "Peak Current": "19.8A(rms)",
+    "Efficiency": ">83%",
+    "Motor Back-EMF Constant": "21.1Vdc/Krpm",
+    "Module Torque Constant": "0.23N.m/A",
+    "Motor Phase Resistance": "0.35Ω",
+    "Motor Phase Inductance": "0.28mH",
+    "Pole Pair": "17",
+    "Cogging Torque": "64 N.m",
+    "3 Phase Connection": "Y",
+    "Encoder Type&Interface": "Hall+INC",
+    "Weight": "0.46Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-flo-70-motor",
+   "title": "MyActuator RMD-FLO-70 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FLO_70.STEP?v=1757459516",
+     "MyActuator_RMD_FLO_70.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FLO-70-INSTALLATION_DRAWING.pdf?v=1751483768",
+     "RMD-FLO-70-INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Motor_Assembly_Drawing.pdf?v=1751436799",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "RMD-FLO-70-15",
+    "Input Voltage": "48V",
+    "No-Load Current": "0.21A",
+    "Rated Speed": "2400RPM",
+    "Rated Torque": "0.8N.m",
+    "Rated Power": "200W",
+    "Rated Current": "4.4A(rms)",
+    "Peak Torque": "2N.m",
+    "Peak Current": "13.2A(rms)",
+    "Efficiency": ">84%",
+    "Motor Back-EMF Constant": "17Vdc/Krpm",
+    "Module Torque Constant": "0.18N.m/A",
+    "Motor Phase Resistance": "0.5Ω",
+    "Motor Phase Inductance": "0.55mH",
+    "Pole Pair": "13",
+    "Cogging Torque": "30.83 N.m",
+    "3 Phase Connection": "Y",
+    "Encoder Type&Interface": "Hall-NC",
+    "Weight": "0.33Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-flo-50-motor",
+   "title": "MyActuator RMD-FLO-50 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FLO_50.STEP?v=1757459367",
+     "MyActuator_RMD_FLO_50.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FLO-50-INSTALLATION_DRAWING.pdf?v=1751482489",
+     "RMD-FLO-50-INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Motor_Assembly_Drawing.pdf?v=1751436799",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "RMD-FLO-50-15",
+    "Input Voltage": "24V",
+    "No-Load Current": "0.32A",
+    "Rated Speed": "2500RPM",
+    "Rated Torque": "0.35N.m",
+    "Rated Power": "91.6W",
+    "Rated Current": "4.9A(rms)",
+    "Peak Torque": "0.87N.m",
+    "Peak Current": "14.7A(rms)",
+    "Efficiency": ">83%",
+    "Motor Back-EMF Constant": "7.93Vdc/Krpm",
+    "Module Torque Constant": "0.07N.m/A",
+    "Motor Phase Resistance": "0.4Ω",
+    "Motor Phase Inductance": "0.19mH",
+    "Pole Pair": "13",
+    "Cogging Torque": "12N.m",
+    "3 Phase Connection": "Y",
+    "Encoder Type&Interface": "Hall-NC",
+    "Weight": "0.19Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-fl-70-motor",
+   "title": "MyActuator RMD-FL-70 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD_FL_70_16_Hall_stp.zip?v=1757458880",
+     "RMD_FL_70_16_Hall_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD_FL_70_10_Hall_stp.zip?v=1757458917",
+     "RMD_FL_70_10_Hall_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-70-10_INSTALLATION_DRAWING.pdf?v=1751479586",
+     "RMD-FL-70-10_INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-70-16_INSTALLATION_DRAWING.pdf?v=1751479585",
+     "RMD-FL-70-16_INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Motor_Assembly_Drawing.pdf?v=1751436799",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "RMD-FL-70-10 / RMD-FL-70-16",
+    "Input Voltage": "48V",
+    "No-Load Current": "0.42A / 0.41A",
+    "Rated Speed": "3500RPM / 3000RPM",
+    "Rated Torque": "0.55N.m / 1.3N.m",
+    "Rated Power": "201W / 408W",
+    "Rated Current": "4.4A(rms) / 9.2A(rms)",
+    "Peak Torque": "1.65N.m / 2.6N.m",
+    "Peak Current": "13.8A(rms) / 27.6A(rms)",
+    "Efficiency": ">82% / >83%",
+    "Motor Back-EMF Constant": "8.34Vdc/Krpm / 9.86Vdc/Krpm",
+    "Module Torque Constant": "0.12N.m/A / 0.14N.m/A",
+    "Motor Phase Resistance": "0.36Ω / 0.25Ω",
+    "Motor Phase Inductance": "0.51mH / 0.38mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Encoder/Sensor Type": "Hall+INC",
+    "Weight": "0.25Kg / 0.32Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-fl-85-motor",
+   "title": "MyActuator RMD-FL-85 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-85_INSTALLATION_DRAWING.pdf?v=1751477677",
+     "RMD-FL-85_INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD_FL_85_Hall.zip?v=1757457174",
+     "RMD_FL_85_Hall_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Motor_Assembly_Drawing.pdf?v=1751436799",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "RMD-FL-85-13",
+    "Input Voltage": "48V",
+    "No-Load Current": "0.37A",
+    "Rated Speed": "2400RPM",
+    "Rated Torque": "1.3N.m",
+    "Rated Power": "408W",
+    "Rated Current": "9.4A(rms)",
+    "Peak Torque": "3.9N.m",
+    "Peak Current": "28.2A(rms)",
+    "Efficiency": ">82%",
+    "Motor Back-EMF Constant": "9.65Vdc/Krpm",
+    "Module Torque Constant": "0.14N.m/A",
+    "Motor Phase Resistance": "0.16Ω",
+    "Motor Phase Inductance": "0.33mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Encoder/Sensor Type": "Hall+INC",
+    "Weight": "0.46Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-fl-50-motor",
+   "title": "MyActuator RMD-FL-50 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FL_50_08_Hall.STEP?v=1757456705",
+     "MyActuator_RMD_FL_50_08_Hall.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FL_50_15_Hall.STEP?v=1757456668",
+     "MyActuator_RMD_FL_50_15_Hall.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-50-08-INSTALLATION_DRAWING.pdf?v=1751472829",
+     "RMD-FL-50-08-INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-50-15-INSTALLATION_DRAWING.pdf?v=1751472829",
+     "RMD-FL-50-15-INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Motor_Assembly_Drawing.pdf?v=1751436799",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "RMD-FL-50-15 / RMD-FL-50-08",
+    "Input Voltage": "48V",
+    "No-Load Current": "0.38A / 0.35A",
+    "Rated Speed": "3800RPM / 5200RPM",
+    "Rated Torque": "0.51N.m / 0.3N.m",
+    "Rated Power": "203W / 163W",
+    "Rated Current": "4.3A(rms) / 3.9A(rms)",
+    "Peak Torque": "1.5N.m / 0.96N.m",
+    "Peak Current": "12.9A(rms) / 12.48A(rms)",
+    "Efficiency": ">81% / >83%",
+    "Motor Back-EMF Constant": "8.12Vdc/Krpm / 5.37Vdc/Krpm",
+    "Module Torque Constant": "0.12N.m/A / 0.08N.m/A",
+    "Motor Phase Resistance": "0.7Ω / 0.62Ω",
+    "Motor Phase Inductance": "0.47mH / 0.43mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Encoder/Sensor Type": "Hall+INC",
+    "Weight": "0.16Kg / 0.12Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x8-120-motor",
+   "title": "MyActuator RMD-X8-120 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X8_120.STEP?v=1757455874",
+     "MyActuator_RMD_X8_120.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394",
+     "User_Manual_for_X_Series_Products.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Accessories.pdf?v=1751436799",
+     "X8-120_Accessories.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X8-120_Motor_Assembly_Drawing.pdf?v=1751436799",
+     "X8-120_Motor_Assembly_Drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "19.612",
+    "Input Voltage": "48V",
+    "No Load Speed": "158RPM",
+    "No-Load Input Current": "1.6A",
+    "Rated Speed": "127RPM",
+    "Rated Torque": "43N.m",
+    "Rated Output Power": "574W",
+    "Rated Phase Current": "17.6A(rms)",
+    "Peak Torque": "120N.m",
+    "Peak Phase Current": "43.8A(rms)",
+    "Efficiency": "79%",
+    "Motor Back-EMF Constant": "19.2Vdc/Krpm",
+    "Module Torque Constant": "2.4N.m/A",
+    "Motor Phase Resistance": "0.18Ω",
+    "Motor Phase Inductance": "0.31mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Back Drive Torque": "3.21N.m",
+    "Backlash": "10Arcmin",
+    "Output Bearing Type": "Crossed Roller Bearings",
+    "Axial Load Suffer": "4KN",
+    "Axial Load Stress": "1KN",
+    "Radial Load": "4.5KN",
+    "Inertia": "1.5Kg.cm²",
+    "Encoder Type & Interface": "Dual Encoder ABS-17BIT(Input)/17BIT (Output)",
+    "Control Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight": "1.4Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x2-7-motor",
+   "title": "MyActuator RMD-X2-7 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X2_7.STEP?v=1757455686",
+     "MyActuator_RMD_X2_7.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394",
+     "User_Manual_for_X_Series_Products.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X2-7_Motor_Assembly_Drawing.pdf?v=1751434926",
+     "RMD-X2-7_Motor_Assembly_Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X2-7_Accessories.pdf?v=1751434926",
+     "X2-7_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "28.17",
+    "Input Voltage": "24V",
+    "No Load Speed": "178RPM",
+    "No-Load Input Current": "1A",
+    "Rated Speed": "142RPM",
+    "Rated Torque": "2.5N.m",
+    "Rated Output Power": "37W",
+    "Rated Phase Current": "3A(rms)",
+    "Peak Torque": "7N.m",
+    "Peak Phase Current": "8.1A(rms)",
+    "Efficiency": "63%",
+    "Motor Back-EMF Constant": "4.3Vdc/Krpm",
+    "Module Torque Constant": "0.8N.m/A",
+    "Motor Phase Resistance": "0.61Ω",
+    "Motor Phase Inductance": "0.13mH",
+    "Pole Pair": "13",
+    "3 Phase Connection": "Y",
+    "Back Drive Torque": "0.4N.m",
+    "Backlash": "12Arcmin",
+    "Output Bearing Type": "Deep Groove Ball Bearings",
+    "Axial Load Suffer": "0.25KN",
+    "Axial Load Stress": "0.25KN",
+    "Radial Load": "1KN",
+    "Inertia": "0.17Kg.cm²",
+    "Encoder Type & Interface": "Dual Encoder ABS-17BIT(Input)/18BIT (Output)",
+    "Control Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight": "0.26Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x6-60-motor",
+   "title": "MyActuator RMD-X6-60 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X6_60.STEP?v=1757455511",
+     "MyActuator_RMD_X6_60.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394",
+     "User_Manual_for_X_Series_Products.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X6-60Motor_Assembly_Drawing.pdf?v=1751435837",
+     "RMD-X6-60 Motor_Assembly_Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X6-60_Accessories.pdf?v=1751435836",
+     "RMD-X6-60_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "19.612",
+    "Input Voltage": "48V",
+    "No Load Speed": "176RPM",
+    "No-Load Input Current": "0.9A",
+    "Rated Speed": "153RPM",
+    "Rated Torque": "20N.m",
+    "Rated Output Power": "320W",
+    "Rated Phase Current": "9.5A(rms)",
+    "Peak Torque": "60N.m",
+    "Peak Phase Current": "29.1A(rms)",
+    "Efficiency": "72.7%",
+    "Motor Back-EMF Constant": "16Vdc/Krpm",
+    "Module Torque Constant": "2.1N.m/A",
+    "Motor Phase Resistance": "0.41Ω",
+    "Motor Phase Inductance": "0.51mH",
+    "Pole Pair": "10",
+    "3 Phase Connection": "Y",
+    "Back Drive Torque": "1.6N.m",
+    "Backlash": "10Arcmin",
+    "Output Bearing Type": "Crossed Roller Bearings",
+    "Axial Load Suffer": "1.8KN",
+    "Axial Load Stress": "0.8KN",
+    "Radial Load": "2KN",
+    "Inertia": "0.66Kg.cm²",
+    "Encoder Type & Interface": "Dual Encoder ABS-17BIT(Input)/17BIT (Output)",
+    "Control Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight": "0.82Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x4-36-motor",
+   "title": "MyActuator RMD-X4-36 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_X4_36.STEP?v=1757455350",
+     "MyActuator_RMD_X4_36.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Motor_Motion_Protocol.pdf?v=1756635504",
+     "Motor_Motion_Protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/EtherCAT_control_protocol.pdf?v=1756635407",
+     "EtherCAT_control_protocol.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/User_Manual_for_X_Series_Products.pdf?v=1756635394",
+     "User_Manual_for_X_Series_Products.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-X4-36_Motor_Combination_Diagram.PDF?v=1751281635",
+     "RMD-X4-36_Motor_Combination_Diagram.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/X4-36_Accessories.pdf?v=1751281573",
+     "X4-36_Accessories.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Gear Ratio": "36",
+    "Input Voltage": "24V",
+    "No Load Speed": "111RPM",
+    "No-Load Input Current": "0.9A",
+    "Rated Speed": "83RPM",
+    "Rated Torque": "10.5N.m",
+    "Rated Output Power": "100W",
+    "Rated Phase Current": "6.1A(rms)",
+    "Peak Torque": "34N.m",
+    "Peak Phase Current": "21.5A(rms)",
+    "Efficiency": "63.1%",
+    "Motor Back-EMF Constant": "6Vdc/Krpm",
+    "Module Torque Constant": "1.9N.m/A",
+    "Motor Phase Resistance": "0.35Ω",
+    "Motor Phase Inductance": "0.17mH",
+    "Pole Pair": "13",
+    "3 Phase Connection": "Y",
+    "Back Drive Torque": "1.14N.m",
+    "Backlash": "10Arcmin",
+    "Output Bearing Type": "Crossed Roller Bearings",
+    "Axial Load Suffer": "1.3KN",
+    "Axial Load Stress": "1.3KN",
+    "Radial Load": "1.5KN",
+    "Inertia": "0.3Kg.cm²",
+    "Encoder Type & Interface": "Dual Encoder ABS-17BIT(Input)/18BIT (Output)",
+    "Control Accuracy": "<0.01Degree",
+    "Communication": "CAN BUS/EtherCAT",
+    "Weight": "0.36Kg",
+    "Insulation Grade": "F"
+   }
+  },
+  {
+   "handle": "damiao-dm-s3519-1ec-servo-motor",
+   "title": "DAMIAO DM-S3519-1EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_S3519_1EC_Motor.stp?v=1757503552",
+     "DAMIAO_DM_S3519_1EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S3519-1EC_instalation_drawing.pdf?v=1748836819",
+     "DM-S3519-1EC_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S3519-1EC_User_Manual-1-1.pdf?v=1767964194",
+     "DM-S3519-1EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-s3519-1ec-v11-motor-instruction-manual",
+     "DAMIAO DM-S3519-1EC V1.1 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-S3519-1EC",
+    "Nominal Voltage": "24 V (wide-voltage version, supporting power supply of 15V—52V)",
+    "Nominal Current": "9.2A",
+    "Peak Current": "20.5A",
+    "Nominal Torque": "3.5 N.M",
+    "Peak Torque": "7.8 N.M",
+    "Nominal Speed": "395rpm",
+    "Max. No-load Speed": "435rpm",
+    "Reduction Ratio": "3591/187(1:19.2)",
+    "Pole Pairs": "7",
+    "Phase Inductance": "55μH",
+    "Phase Resistance": "0.2Ω",
+    "Outer Diameter": "42mm",
+    "Height": "91.5mm",
+    "Motor Weight": "396g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Incremental Encoder",
+    "Control Interface": "CAN",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-h6215-servo-motor",
+   "title": "DAMIAO DM-H6215 Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_H6215_Motor.stp?v=1757503549",
+     "DAMIAO_DM_H6215_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-H6215_instalation_drawing.pdf?v=1748836799",
+     "DM-H6215_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-H6215_User_Manual-1.pdf?v=1767964189",
+     "DM-H6215_User_Manual.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-h6215-v10-motor-instruction-manual",
+     "DAMIAO DM-H6215 V1.0 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-H6215",
+    "Nominal Voltage": "24 V",
+    "Nominal Current": "2.5A",
+    "Peak Current": "4.3A",
+    "Nominal Torque": "1 N.M",
+    "Peak Torque": "2 N.M",
+    "Nominal Speed": "120rpm",
+    "Max. No-load Speed": "320rpm",
+    "Reduction Ratio": "1:1",
+    "Pole Pairs": "14",
+    "Phase Inductance": "2000μH",
+    "Phase Resistance": "2.5Ω",
+    "Outer Diameter": "68mm",
+    "Height": "44.5mm",
+    "Motor Weight": "360g",
+    "Encoder Type": "Hall",
+    "Control Interface": "CAN",
+    "Configuration Interface": "CAN"
+   }
+  },
+  {
+   "handle": "damiao-dm-j10010-2ec-servo-motor",
+   "title": "DAMIAO DM-J10010-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010_2EC_Motor.zip?v=1757500149",
+     "DAMIAO_DM_J10010_2EC_Motor_st[p.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10010-2EC_User_Manual-1.pdf?v=1767901068",
+     "DM-J10010-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J10010_instalation_drawing.pdf?v=1748581698",
+     "DM_J10010_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j10010-2ec-v10-motor-instruction-manual",
+     "DAMIAO DM-J10010-2EC V1.0 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J10010-2EC",
+    "Nominal Voltage": "48 V",
+    "Nominal Current": "20A",
+    "Peak Current": "70A",
+    "Nominal Torque": "40 N.M",
+    "Peak Torque": "150 N.M",
+    "Nominal Speed": "100rpm",
+    "Max. No-load Speed": "150rpm",
+    "Reduction Ratio": "10:1",
+    "Pole Pairs": "21",
+    "Phase Inductance": "100μH",
+    "Phase Resistance": "0.13Ω",
+    "Outer Diameter": "112mm",
+    "Height": "62mm",
+    "Motor Weight": "1485g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-j10010l-2ec-servo-motor",
+   "title": "DAMIAO DM-J10010L-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J10010L_2EC_Motor.zip?v=1757491133",
+     "DAMIAO_DM_J10010L_2EC_Motor_stp.zip"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J10010L-2EC-User_Manual-1-1.pdf?v=1767901070",
+     "DM-J10010L-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J10010L_instalation_drawing.pdf?v=1748580206",
+     "DM_J10010L_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j10010l-2ec-v11-motor-instruction-manual",
+     "DAMIAO DM-J10010L-2EC V1.1 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J10010L-2EC",
+    "Nominal Voltage": "48 V (wide-voltage version, supporting power supply of 24V—48V)",
+    "Nominal Current": "23.5A",
+    "Peak Current": "95A",
+    "Nominal Torque": "40 N.M",
+    "Peak Torque": "120 N.M",
+    "Nominal Speed": "70rpm@24V 100rpm@48V",
+    "Max. No-load Speed": "100rpm@24V 200rpm@48V",
+    "Reduction Ratio": "10:1",
+    "Pole Pairs": "21",
+    "Phase Inductance": "85μH",
+    "Phase Resistance": "0.11Ω",
+    "Outer Diameter": "120mm",
+    "Height": "53mm(Excluding the protruding portion of the positioning pin, protrusion dimensions: Ø3×3mm)",
+    "Motor Weight": "1372g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-j6006-2ec-servo-motor",
+   "title": "DAMIAO DM-J6006-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/3d/models/aede282beb752b7a/DAMIAO_DM_J6006_2EC_Motor.glb",
+     "DAMIAO_DM_J6006_2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J6006-2EC-User_Manual-1-1.pdf?v=1767901068",
+     "DM-J6006-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J6006_instalation_drawing.pdf?v=1748577805",
+     "DM_J6006_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j6006-2ec-motor-instruction-manual",
+     "DAMIAO DM-J6006-2EC Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J6006-2EC",
+    "Nominal Voltage": "24 V (wide-voltage version, supporting power supply of 24V—48V)",
+    "Nominal Current": "4A",
+    "Peak Current": "13A",
+    "Nominal Torque": "4 N.M",
+    "Peak Torque": "12 N.M",
+    "Nominal Speed": "150rpm",
+    "Max. No-load Speed": "240rpm",
+    "Reduction Ratio": "6:1",
+    "Pole Pairs": "14",
+    "Phase Inductance": "305μH(25℃)",
+    "Phase Resistance": "0.33Ω(25℃)",
+    "Outer Diameter": "76mm",
+    "Height": "36.5mm",
+    "Motor Weight": "335g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-j8009p-2ec-servo-motor",
+   "title": "DAMIAO DM-J8009P-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://docs.openarm.dev/hardware/specifications/motor",
+     "▶ OpenArm"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J8009P_2EC_Motor.stp?v=1757501105",
+     "DAMIAO_DM_J8009P_2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J8009P-2EC-User_Manual-1-1.pdf?v=1767901069",
+     "DM-J8009P-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J8009P_instalation_drawing.pdf?v=1748574723",
+     "DM_J8009P_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/8009_RAU_5005_20240809.stp?v=1757257669",
+     "8009_RAU_5005_20240809.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8009P-2EC_Gear_Motor_User_Manual_V1.1.pdf?v=1777302101",
+     "DM-J8009P-2EC_Gear_Motor_User_Manual_V1.1.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j8009p-2ec-motor-instruction-manual",
+     "DAMIAO DM-J8009P-2EC Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J8009P-2EC",
+    "Nominal Voltage": "24 V (wide-voltage version, supporting power supply of 24V—48V)",
+    "Nominal Current": "20A",
+    "Peak Current": "50A",
+    "Nominal Torque": "20 N.M",
+    "Peak Torque": "40 N.M",
+    "Nominal Speed": "100rpm",
+    "Max. No-load Speed": "24V：160rpm 48V：320rpm",
+    "Reduction Ratio": "9:1",
+    "Pole Pairs": "21",
+    "Phase Inductance": "80μH",
+    "Phase Resistance": "0.145Ω",
+    "Outer Diameter": "98mm",
+    "Height": "61.7mm",
+    "Motor Weight": "930g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-j8009-2ec-servo-motor",
+   "title": "DAMIAO DM-J8009-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/3d/models/3221de5bfef7ca47/DAMIAO_DM_J8009_2EC_Motor.glb",
+     "DAMIAO_DM_J8009_2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J8009-2EC-User_Manual-1-1.pdf?v=1767901068",
+     "DM-J8009-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J8009_instalation_drawing.pdf?v=1748573276",
+     "DM_J8009_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J8009-2EC_Gear_Motor_User_Manual_V1.1.pdf?v=1776620181",
+     "DM-J8009-2EC_Gear_Motor_User_Manual_V1.1.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j8009-2ec-motor-instruction-manual",
+     "DAMIAO DM-J8009-2EC Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J8009-2EC",
+    "Nominal Voltage": "24 V (wide-voltage version, supporting power supply of 24V—48V)",
+    "Nominal Current": "20A",
+    "Peak Current": "50A",
+    "Nominal Torque": "20 N.M",
+    "Peak Torque": "40 N.M",
+    "Nominal Speed": "24V：100rpm 48V：200rpm",
+    "Max. No-load Speed": "24V：160rpm 48V：320rpm",
+    "Reduction Ratio": "9:1",
+    "Pole Pairs": "21",
+    "Phase Inductance": "61μH(@25℃)",
+    "Phase Resistance": "0.09Ω(@25℃)",
+    "Outer Diameter": "98mm",
+    "Height": "61.7mm",
+    "Motor Weight": "896g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-j8006-2ec-v1-1-servo-motor",
+   "title": "DAMIAO DM-J8006-2EC V1.1 Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/3d/models/34ae49a6a583749d/DAMIAO_DM_J8006_2EC_V1_1_Motor.glb",
+     "DAMIAO_DM_J8006_2EC_V1.1_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J8006_V1.1_instalation_drawing.pdf?v=1748570737",
+     "DM_J8006_V1.1_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J8006-2EC-User_Manual-1.pdf?v=1767860242",
+     ""
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J8006-2EC-User_Manual-1-1.pdf?v=1767901069",
+     "DM-J8006-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j8006-2ec-motor-instruction-manual",
+     "DAMIAO DM-J8006-2EC Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J8006-2EC V1.1",
+    "Nominal Voltage": "24 V (wide-voltage version, supporting power supply of 24V—48V)",
+    "Nominal Current": "9A",
+    "Peak Current": "21A",
+    "Nominal Torque": "8 N.M",
+    "Peak Torque": "20 N.M",
+    "Nominal Speed": "120RPM",
+    "Max. No-load Speed": "190 RPM@24V 390RPM@24V",
+    "Reduction Ratio": "6:1",
+    "Pole Pairs": "21",
+    "Phase Inductance": "215μH",
+    "Phase Resistance": "0.4Ω",
+    "Outer Diameter": "96mm",
+    "Height": "40mm",
+    "Motor Weight": "559g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-j4310-2ec-v1-1-servo-motor",
+   "title": "DAMIAO DM-J4310-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://docs.openarm.dev/hardware/specifications/motor",
+     "▶ OpenArm"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J4310_2EC_V1.1_Motor.stp?v=1757500077",
+     "DAMIAO_DM_J4310_2EC_V1.1_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J4310-2EC_V1.1-User_Manual-1.pdf?v=1767860239",
+     ""
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J4310-2EC_V1.1-User_Manual-1-1.pdf?v=1767901069",
+     "DAMIAO-DM-J4310-2EC_V1.1-User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J4310-2EC_V1.2_User_Manual_V1.2.pdf?v=1776532217",
+     "DM-J4310-2EC_V1.2_User_Manual_V1.2.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_J4310_V1.1_instalation_drawing.pdf?v=1747764642",
+     "DM_J4310_V1.1_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j4310-2ec-v12-motor-instruction-manual",
+     "DAMIAO DM-J4310-2EC V1.2 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J4310-2EC V4 (24V) / DM-J4310-2EC V4 (48V)",
+    "Rated Voltage": "24 V / 48V",
+    "Rated Phase / Supply Current": "4.9A/3.1A@24V / 4.8A/1.6A@48V",
+    "Peak Phase / Supply Current": "20A/16.44A@24V / 20A/12.8A@48V",
+    "Rated Torque": "3.5 N.M",
+    "Peak Torque": "12.5 N.M",
+    "Rated speed": "120 RPM",
+    "Max. No-load Speed": "200 RPM / 200rpm",
+    "Reduction Ratio": "10:1",
+    "Pole Pairs": "14",
+    "Phase Inductance": "320uH",
+    "Phase Resistance": "580mΩ",
+    "Outer Diameter": "57mm",
+    "Height": "46mm",
+    "Motor Weight": "325g",
+    "Encoder Resolution": "16bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-j4340p-2ec-servo-motor",
+   "title": "DAMIAO DM-J4340P-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://docs.openarm.dev/hardware/specifications/motor",
+     "▶ OpenArm"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J4340P_2EC_Motor.stp?v=1757500069",
+     "DAMIAO_DM_J4340P_2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM4340P_-instalation_drawing.pdf?v=1747711989",
+     "DM4340P_-instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J4340P-2EC-User_Manual-1-1.pdf?v=1767901069",
+     "DM-J4340P-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J4340P-2EC_V1.1_User_Manual_V1.1.pdf?v=1776616748",
+     "DM-J4340P-2EC_V1.1_User_Manual_V1.1.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j4340p-2ec-v11-motor-instruction-manual",
+     "DAMIAO DM-J4340P-2EC V1.1 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J4340P-2EC V4 (24V) / DM-J4340P-2EC V4 (48V)",
+    "Nominal Voltage": "24 V / 48V",
+    "Rated Phase Current / Rated Supply Current": "4.11A/3.1A@24V / 4.11A/1.8A@48V",
+    "Peak Phase Current/ Peak Supply Current": "19.85A/16.00A@24V / 19.85A/11.2A@48V",
+    "Nominal Torque": "14 N.M / 14N.M",
+    "Peak Torque": "40 N.M",
+    "Nominal Speed": "36 RPM / 36RPM",
+    "Max. No-load Speed": "56 RPM / 112RPM",
+    "Reduction Ratio": "1 : 40",
+    "Pole Pairs": "14",
+    "Phase Inductance": "290uH (@25℃)",
+    "Phase Resistance": "0.72mΩ (@25℃)",
+    "Outer Diameter": "57mm",
+    "Height": "56.5mm",
+    "Motor Weight": "~ 362g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "damiao-dm-j4340-2ec-servo-motor",
+   "title": "DAMIAO DM-J4340-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://docs.openarm.dev/hardware/specifications/motor",
+     "▶ OpenArm"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_J4340_2EC_Motor.stp?v=1757500069",
+     "DAMIAO_DM_J4340_2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM4340_Geared_Motor.pdf?v=1747538269",
+     "DM4340_Geared_Motor.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J4340-2EC-User_Manual-1-1.pdf?v=1767901068",
+     "DM-J4340-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J4340-2EC_V1.1_User_Manual_V1.1.pdf?v=1776533415",
+     "DM-J4340-2EC_V1.1_User_Manual_V1.1.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j4340-2ec-v11-motor-instruction-manual",
+     "DAMIAO DM-J4340-2EC V1.1 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J4340-2EC V4 (24V) / DM-J4340-2EC V4 (48V)",
+    "Nominal Voltage": "24 V / 48V",
+    "Rated Phase / Supply Current": "4.11A/3.1A@24V / 4.11A/1.8A@48V",
+    "Peak Phase / Supply Current": "19.85A/16.0A@24V / 19.85A/11.2A@48V",
+    "Nominal Torque": "14NM",
+    "Peak Torque": "40NM",
+    "Nominal Speed": "36 RPM / 36RPM",
+    "Max. No-load Speed": "56rpm / 112RPM",
+    "Reduction Ratio": "1:40",
+    "Pole Pairs": "14",
+    "Phase Inductance": "290uH (@25℃)",
+    "Phase Resistance": "0.72mΩ (@25℃)",
+    "Outer Diameter": "57mm",
+    "Height": "53.3mm",
+    "Motor Weight": "362g",
+    "Encoder Resolution": "14Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-fl-38-motor",
+   "title": "MyActuator RMD-FL-38 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FL_38_12_Motor.STEP?v=1757492539",
+     "MyActuator_RMD_FL_38_12_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_FL_38_08_Motor.STEP?v=1757492579",
+     "MyActuator_RMD_FL_38_08_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-38-08_INSTALLATION_DRAWING.pdf?v=1757167742",
+     "RMD-FL-38-08_INSTALLATION_DRAWING.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/RMD-FL-38-12_INSTALLATION_DRAWING.pdf?v=1757168078",
+     "RMD-FL-38-12_INSTALLATION_DRAWING.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "FL-38-08 / FL-38-12",
+    "Input Voltage": "48V",
+    "No-Load Current": "0.28A / 0.3A",
+    "Rated Speed": "9000RPM / 9970RPM",
+    "Rated Torque": "0.1N·m / 0.23N·m",
+    "Rated Power": "94W / 240W",
+    "Rated Current": "2.75A / 6.1A(REF)",
+    "Peak Torque": "0.32N·m / 0.47N·m(REF)",
+    "Peak Current": "8.25A / 10.87A",
+    "Efficiency": ">80%",
+    "Motor Back-EMF Constant": "2.54Vdc/Krpm / 2.4Vdc/Krpm",
+    "Motor Torque Constant": "0.04N·m/A",
+    "Motor Winding Resistance": "1.07Ω / 0.5Ω",
+    "Motor Winding Inductance": "0.89mH / 0.27mH",
+    "Pole Pair": "7",
+    "Wiring Method": "Y",
+    "Encoder Type": "Absolute / —",
+    "Weight": "0.05kg / 0.1kg",
+    "Insulation Class": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-x10-200-motor",
+   "title": "MyActuator RMD-X10-200 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD-X10-200_Motor_Accessories-1.pdf?v=1792599345",
+     "MyActuator_RMD-X10-200_Motor_Accessories.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X10-P20-200-E_V4.1.pdf?v=1786079015",
+     "MyActuator-RMD-X10-P20-200-E V4.1.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator-RMD-X10-P20-200-E_V4.1.STEP?v=1786079026",
+     "MyActuator-RMD-X10-P20-200-E V4.1.STEP"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "RMD-X10-P20-200-E",
+    "Brake Type": "Non‑brake",
+    "Communication": "EtherCAT / CANBUS",
+    "Reduction Ratio": "20",
+    "Input Voltage": "48 V",
+    "No‑Load Speed": "80 RPM",
+    "No‑Load Current": "1 A",
+    "Rated Speed": "74 RPM",
+    "Rated Torque": "60 N·m",
+    "Rated Power": "465 W",
+    "Rated Current": "12.7 A(rms)",
+    "Peak Torque": "200 N·m",
+    "Peak Current": "80 A(rms)",
+    "Efficiency": "74 %",
+    "Motor Back‑EMF Constant": "24.94 Vdc/krpm",
+    "Module Torque Constant": "4.6 N·m/A",
+    "Motor Phase Resistance": "0.27 Ω",
+    "Motor Phase Inductance": "0.3 mH",
+    "Pole Pairs": "20",
+    "Backlash": "≤15 Arcmin",
+    "Output Bearing Type": "Crossed Roller Bearing",
+    "Encoder Type": "Dual Encoder ABS‑17BIT / 19BIT",
+    "Control Accuracy": "<0.01 Degree",
+    "Communication Interface": "EtherCAT / CANBUS",
+    "Weight": "1.64 Kg",
+    "Insulation Class": "F"
+   }
+  },
+  {
+   "handle": "damiao-dm-g8518-motor",
+   "title": "DAMIAO DM-G8518 Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-G8518-Drawing.pdf?v=1787586559",
+     "DAMIAO-DM-G8518-Drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Motor Model": "DM-G8518",
+    "Rated Voltage": "24 V (Supports 24–48 V)",
+    "Rated Phase / Supply Current": "9.55 A / 10.51 A @ 24 V 9.55 A / 10.05 A @ 48 V",
+    "Peak Phase / Supply Current": "36.1 A / 33.05 A @ 24 V 36.1 A / 18.05 A @ 48 V",
+    "Rated Torque": "1.9 N·m",
+    "Peak Torque": "8.78 N·m",
+    "Rated Speed": "1000 rpm @ 24 V 2000 rpm @ 48 V",
+    "Peak Speed": "1290 rpm @ 24 V 2590 rpm @ 48 V",
+    "Slot Count": "36",
+    "Pole-Pair Count": "16",
+    "Phase Inductance": "105 μH @ 25 °C",
+    "Phase Resistance": "0.225 Ω @ 25 °C",
+    "Outer Diameter": "96 mm",
+    "Height": "52.5 mm",
+    "Central Bore Diameter": "33 mm",
+    "Motor Weight": "831 g",
+    "Encoder Resolution": "17 Bit",
+    "Encoder Accuracy": "±0.03°",
+    "Encoder Quantity": "1",
+    "Encoder Type": "Single Encoder (Single-Turn)",
+    "Control Interface": "CAN @ 5 Mbps (Maximum)",
+    "Parameter-Tuning Interface": "UART @ 921600 bps",
+    "Control Modes": "MIT Mode; Position Mode; Velocity Mode; Force-position hybrid control mode",
+    "Protection": "Drive over-temperature protection: Protection temperature: 120°C. If overtemperature occurs, the motor will exit \"enable mode\". Motor over-temperature protection: Set according to usage requirements; recommended not to exceed 100°C. If overtemperature occurs, the motor will exit \"enable mode\". Motor over-voltage protection: Set according to usage requirements; recommended not to exceed 54V. If overvoltage occurs, it will exit \"enable mode\". Communication loss protection: If no CAN command is received within the set period, it will automatically exit \"enable mode\". Motor over-current protection: Set according to usage requirements; recommended not to exceed 0.98. If overcurrent occurs, it will exit \"enable mode\". Motor under-voltage protection: If the supply voltage falls below the set value, it will exit \"enable mode\". The supply voltage should not be lower than 20V."
+   }
+  },
+  {
+   "handle": "damiao-dm-h55-motor",
+   "title": "DAMIAO DM-H55 Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-H55-Motor-step.STEP?v=1783435443",
+     "DAMIAO-DM-H55-Motor.step"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM-H55_Motor_Dimension_Drawing.pdf?v=1783435429",
+     "DAMIAO_DM-H55_Motor_Dimension_Drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Rated Voltage": "24V (supports 24-48V)",
+    "Rated Phase / Supply Current": "13.05A / 7.89A @ 24V; 13.05A / 5.36A @ 36V; 13.05A / 4.08A @ 48V",
+    "Peak Phase / Supply Current": "33.55A / 22.62A @ 24V; 33.55A / 15.83A @ 36V; 33.55A / 12.38A @ 48V",
+    "Rated Torque": "3.5 N·m",
+    "Peak Torque": "9.0 N·m",
+    "Rated Speed": "350 rpm",
+    "Max No-Load Speed": "587 rpm @ 24V; 883 rpm @ 36V; 1185 rpm @ 48V",
+    "Modulus": "18",
+    "Number of Pole Pairs": "10",
+    "Phase Inductance": "336 µH (@25°C)",
+    "Phase Resistance": "0.281 Ω (@25°C)",
+    "Outer Diameter": "141 mm",
+    "Height": "66.9 mm",
+    "Motor Weight": "Approx. 2100g",
+    "Encoder Resolution": "17 bit",
+    "Encoder Accuracy": "±0.03 degrees",
+    "Number of Encoders": "1",
+    "Control Interface": "CAN @ 5Mbps (Max)",
+    "Tuning Interface": "UART @ 921600 bps",
+    "Control Modes": "MIT Mode, Position & Velocity Mode, Velocity Mode, Force-Position Hybrid Control",
+    "Protection": "Driver over-temperature protection: 120°C, motor will exit enable mode. Motor over-temperature protection: configurable, recommended ≤100°C, motor will exit enable mode. Over-voltage protection: configurable, recommended ≤65V, motor will exit enable mode. Communication loss protection: if no CAN command is received within the set period, motor will exit enable mode. Over-current protection: configurable, recommended ≤0.98, motor will exit enable mode. Under-voltage protection: motor will exit enable mode if supply voltage falls below set value; supply voltage should not be lower than 20V."
+   }
+  },
+  {
+   "handle": "damiao-power-adapter-board",
+   "title": "DAMIAO Power Adapter Board",
+   "vendor": "DAMIAO",
+   "product_type": "",
+   "links": [],
+   "specs_raw": {
+    "Product Name": "DAMIAO 35 Series Adapter Board / Breakout Board",
+    "Function": "Adapter for power and CAN bus signal, simplifies wiring",
+    "Dimensions": "Approx. 30mm x 25mm (varies by model)",
+    "Voltage Range": "12V – 24V DC"
+   }
+  },
+  {
+   "handle": "damiao-motor-connection-cable",
+   "title": "DAMIAO Motor Connection Cable",
+   "vendor": "DAMIAO",
+   "product_type": "",
+   "links": [],
+   "specs_raw": {
+    "XT30 (2+2) dual-end cable": "200mm",
+    "XT30 (2+2) single-end cable": "100mm",
+    "XT30 dual-end cable": "200mm",
+    "GH1.25-4pin non-coplanar cable": "150mm",
+    "GH1.25-3pin non-coplanar cable": "300mm",
+    "GH1.25-2pin non-coplanar cable": "300mm"
+   }
+  },
+  {
+   "handle": "damiao-usb-to-can-canfd-module",
+   "title": "DAMIAO USB to CAN/CANFD Module",
+   "vendor": "DAMIAO",
+   "product_type": "",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_dual-channel_CAN_FD.step?v=1776158280",
+     "DAMIAO DM-USB to CANFD Dual Module.step"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USBFDCAN.step?v=1776156020",
+     "DAMIAO USB to CANFD module.step"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/damiao_usbcan.step?v=1776153698",
+     "DAMIAO USB to CAN module.step"
+    ]
+   ],
+   "specs_raw": {
+    "USB to CANFD module": "1",
+    "Power cable: Type-C data cable": "1",
+    "Debug serial cable: GH1.25 connecting cable – 3-pin (opposite-side, 300mm)": "1",
+    "Debug CAN cable: GH1.25 connecting cable – 2-pin (opposite-side, 300mm)": "1",
+    "USB to TTL": "Supports",
+    "SDK for secondary development": "Supports",
+    "SocketCAN": "Supports",
+    "CAN FD": "Supports",
+    "Baud rate from 1000 to 5 KBPS": "Supports",
+    "MIT motor debugging": "Supports",
+    "USB to UART function": "Supports",
+    "Compact size": "39*18mm",
+    "USB to 4-channel CAN FD": "Supports",
+    "ECAT to 4-channel CAN FD": "Supports",
+    "Gigabit Ethernet to 4-channel CAN FD": "Supports",
+    "UDP to SocketCAN": "Supports"
+   }
+  },
+  {
+   "handle": "damiao-dm-jh17-2ec-motor",
+   "title": "DAMIAO DM-JH17-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17-2EC-step.STEP?v=1790598543",
+     "DAMIAO DM-JH17-2EC.step"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17-51_101-2EC_Gear_Motor_User_Manual_V1.0.pdf?v=1790598540",
+     "DM-JH17-51/101-2EC-Gear-Motor-User-Manual-V1.0.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH17--2Product-instalation-drawing.pdf?v=1790598514",
+     "DM-JH17--2Product-instalation-drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-JH17-51-2EC / DM-JH17-101-2EC",
+    "Rated Voltage": "24V (supports 24-48V)",
+    "Rated Phase / Supply Current": "4.62A / 4.04A @ 24V; 4.62A / 3.98A @ 48V / 6.31A / 3.23A @ 24V; 6.31A / 1.72A @ 48V",
+    "Peak Phase / Supply Current": "12.94A / 7.88A @ 24V; 12.94A / 7.68A @ 48V / 16.85A / 6.56A @ 24V; 16.85A / 3.72A @ 48V",
+    "Rated Torque": "16 N·m / 24 N·m",
+    "Peak Torque": "24 N·m / 54 N·m",
+    "Rated Speed": "40 rpm / 20 rpm",
+    "Max Allowable Speed": "60 rpm / 30 rpm",
+    "Gear Ratio": "51:1 / 101:1",
+    "Number of Pole Pairs": "10",
+    "Phase Inductance": "107 µH (@25°C)",
+    "Phase Resistance": "0.161 Ω (@25°C)",
+    "Outer Diameter": "80 mm",
+    "Height": "70 mm",
+    "Through Hole Size": "15 mm",
+    "Motor Weight": "Approx. 985g",
+    "Encoder Resolution": "17 bit",
+    "Number of Encoders": "2",
+    "Encoder Accuracy": "±0.03 degrees",
+    "Control Interface": "CAN @ 5Mbps (Max)",
+    "Tuning Interface": "UART @ 921600 bps",
+    "MIT Mode": "Position & Velocity Mode",
+    "Control Modes": "Force-Position Hybrid Control, Cyclic Synchronous Position Mode, Cyclic Synchronous Velocity Mode, Cyclic Synchronous Torque Mode",
+    "Protection": "Driver over-temperature protection: 100°C, motor will exit enable mode. Motor over-temperature protection: configurable, recommended ≤90°C, motor will exit enable mode. Over-voltage protection: configurable, recommended ≤54V, motor will exit enable mode. Communication loss protection: if no CAN command is received within the set period, motor will exit enable mode. Over-current protection: configurable, recommended ≤0.98, motor will exit enable mode. Under-voltage protection: motor will exit enable mode if supply voltage falls below set value; supply voltage should not be lower than 20V."
+   }
+  },
+  {
+   "handle": "damiao-dm-jh14-2ec-motor",
+   "title": "DAMIAO DM-JH14-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm_3507_3d.STEP?v=1759679560",
+     ""
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH14-2EC-step.STEP?v=1790598543",
+     "DAMIAO DM-JH14-2EC.step"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH14-51_101-2EC_Gear_Motor_User_Manual_V1.0.pdf?v=1790598540",
+     "DM-JH14-51/101-2EC-Gear-Motor-User-Manual-V1.0.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH14-2EC-2Product-instalation-drawing.pdf?v=1790598514",
+     "DM-JH14-2EC-2Product-instalation-drawing.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-JH14-51-2EC / DM-JH14-101-2EC",
+    "Nominal Voltage": "24 V ( Supports 24–48V ) / 24V (Supports 24–48V)",
+    "Rated phase / supply current": "4.89A/1.36A@24V 4.89A/0.69A@48V / 4.12A/1.56A @24V 4.12A/0.80A @48V",
+    "Peak phase / supply current": "13.70A/5.84A@24V 13.70A/2.97A@48V / 10.97A/4.04V@24V 10.97A/2.04A@48V",
+    "Rated torque": "5.4N.M / 7.8N.M",
+    "Peak Torque": "18N.M / 28N.M",
+    "Rated speed": "40rpm / 20rpm",
+    "Maximum allowable speed": "60rpm / 30rpm",
+    "Reduction Ratio": "51:1 / 101:1",
+    "Pole Pairs": "10",
+    "Phase Inductance": "170uH (@25°C)",
+    "Phase Resistance": "0.243Q (@25°C",
+    "Outer Diameter": "70mm",
+    "Height": "70mm",
+    "Center hole dimensions": "13mm",
+    "Motor Weight": "775g",
+    "Encoder Resolution": "17-bit",
+    "Number of Encoders": "2",
+    "Encoder Type": "Dual encoder (single-turn)",
+    "Control Interface": "CAN@5Mbps (Max)",
+    "Configuration Interface": "UART@921600bps",
+    "Control Modes": "MIT mode Speed mode Position mode Force-position hybrid control mode Cyclic synchronous position mode (CSP) Cyclic synchronous velocity mode (CSV) Cyclic synchronous torque mode (CST)",
+    "Protection": "Drive over-temperature protection: Protection temperature: 100°C. If overtemperature occurs, the motor will exit \"enable mode\". Motor over-temperature protection: Set according to usage requirements; recommended not to exceed 90°C. If overtemperature occurs, the motor will exit \"enable mode\". Motor over-voltage protection: Set according to usage requirements; recommended not to exceed 54V. If overvoltage occurs, it will exit \"enable mode\". Communication loss protection: If no CAN command is received within the set period, it will automatically exit \"enable mode\". Motor over-current protection: Set according to usage requirements; recommended not to exceed 0.98. If overcurrent occurs, it will exit \"enable mode\". Motor under-voltage protection: If the supply voltage falls below the set value, it will exit \"enable mode\". The supply voltage should not be lower than 20V."
+   }
+  },
+  {
+   "handle": "myactuator-usb-to-uart-module",
+   "title": "MyActuator USB to UART Module",
+   "vendor": "MyActuator",
+   "product_type": "",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DJI-Development_Board_Type_C.stp?v=1775895112",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "USB-to-UART",
+    "Weight": "2.6g",
+    "Size": "19mm*25.1mm"
+   }
+  },
+  {
+   "handle": "myactuator-usb-to-can-module",
+   "title": "MyActuator USB to CAN Module",
+   "vendor": "MyActuator",
+   "product_type": "",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DJI-Development_Board_Type_C.stp?v=1775895112",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "USB-to-CAN",
+    "Weight": "15.7g",
+    "Terminal resistor": "120Ω"
+   }
+  },
+  {
+   "handle": "myactuator-rj45-to-ethercat-module",
+   "title": "MyActuator RJ45 to EtherCAT Module",
+   "vendor": "MyActuator",
+   "product_type": "",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DJI-Development_Board_Type_C.stp?v=1775895112",
+     ""
+    ]
+   ],
+   "specs_raw": {
+    "Model": "RJ45-to-ETHERCAT",
+    "Weight": "6.8g"
+   }
+  },
+  {
+   "handle": "myactuator-rb-c002-robotic-cerebellum",
+   "title": "MyActuator RB-C002 Robotic Cerebellum",
+   "vendor": "MyActuator",
+   "product_type": "",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/Raybot_Controller_Quick_Start_Guide.pdf?v=1778498469",
+     "Raybot_Controller_Quick_Start_Guide.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Master Stack": "IgH EtherCAT Master",
+    "Control Frequency": "Up to 4kHz",
+    "DC Synchronization": "Supported",
+    "Slave Type": "Myactuator Motors",
+    "Real-Time System": "Ubuntu + PREEMPT_RT",
+    "Network Interface": "Dual 2.5GbE Ethernet Interfaces",
+    "Hardware Platform": "Orange Pi Development Board",
+    "Memory": "16GB",
+    "Storage": "64GB sd card",
+    "Power Input": "DC 5V",
+    "Operating Temperature": "0°C ~ 50°C",
+    "Interface Expansion": "USB 3.0, GPIO, UART, I2C, SPI",
+    "Software Support": "ROS 2, Python, C++, Isaac",
+    "Technical Highlights": "1. Based on mature IgH EtherCAT Master, providing stable and reliable real-time communication 2. PREEMPT_RT real-time kernel ensures microsecond-level response accuracy 3. Complete toolchain support, including PDO/SDO mapping and debugging tools 4. Rich interface expansion capabilities, supporting various sensors and actuators"
+   }
+  },
+  {
+   "handle": "damiao-dm-imu-l1-bmi088",
+   "title": "DAMIAO DM-IMU-L1 (BMI088)",
+   "vendor": "DAMIAO",
+   "product_type": "",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-IMU-L1_BMI088_-nstallation_Dimension_Drawing.pdf.pdf?v=1772890767",
+     "DM-IMU-L1 (BMI088)-nstallation_Dimension_Drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-IMU-L1_BMI088_-stp.zip?v=1772891187",
+     "DM-IMU-L1 (BMI088)-stp.zip"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-IMU-L1 (BMI088)",
+    "Input voltage": "5-28V",
+    "Power": "@24V when temperature rises 2.5W when stabilized 0.47W",
+    "Communication interface": "USB 、 RS485 、 CAN",
+    "Output frequency": "100-1000Hz",
+    "Size": "36x26x9mm",
+    "Weight": "11.5g",
+    "Gyroscope specifications(range)": "± 2000 °/s",
+    "Gyroscope specifications(Degrees of Freedom)": "3",
+    "Gyroscope specifications(Nonlinearity)": "± 0.05 %FS",
+    "Gyroscope specifications(Zero-point offset)": "± 1 °/s",
+    "Gyroscope specifications(Bandwidth)": "116Hz",
+    "Accelerometer indicators(range)": "± 6G",
+    "Accelerometer indicators(Degrees of Freedom)": "3",
+    "Accelerometer indicators(Nonlinearity)": "±0.5 %FS",
+    "Accelerometer indicators(Zero-point offset)": "20mg",
+    "Accelerometer indicators(Bandwidth)": "230Hz",
+    "Posture Angle Index(Roll-range)": "± 180 °",
+    "Posture Angle Index(Yaw-range)": "± 180 °",
+    "Posture Angle Index(Pitch_range)": "±90 °",
+    "Posture Angle Index(Roll_1 hour zero driftafter calibration)": "0.02 °",
+    "Posture Angle Index(Yaw_1 hour zero driftafter calibration)": "12.686 °",
+    "Posture Angle Index(Pitch_1 hour zero driftafter calibration)": "0.064°"
+   }
+  },
+  {
+   "handle": "damiao-dm-j10422p-2ec-motor",
+   "title": "DAMIAO DM-J10422P-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10422P-2EC.STEP?v=1772199351",
+     "DAMIAO_DM_J10422P_2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-J10422P-Product_structure_diagram.pdf?v=1772199346",
+     "DM_J10422P_Product_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM-J10422P-2EC_motor_User_Manual_V1.0.pdf?v=1773887647",
+     "DAMIAO_DM-J10422P-2EC_motor_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J10422P-2EC_Gear_Motor_User_Manual_V1.1.pdf?v=1776616695",
+     "DM-J10422P-2EC_Gear_Motor_User_Manual_V1.1.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j10422p-2ec-v11-motor-instruction-manual",
+     "DAMIAO DM-J10422P-2EC V1.1 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J10422P-2EC",
+    "Nominal Voltage": "48 V",
+    "Rated Phase/Source Current": "44.5A / 27.5A",
+    "Peak Phase/Source Current": "165.0A / 48.9A",
+    "Rated Torque": "100.0N.M",
+    "Peak Torque": "400.0N.M",
+    "Rated Speed": "100 RPM",
+    "Max. No-load Speed": "120 RPM",
+    "Slot Number": "36",
+    "Pole Pairs": "16",
+    "Reduction Ratio": "1:22",
+    "Phase Inductance": "38uH (@25°C)",
+    "Phase Resistance": "81mΩ (@25°C)",
+    "Bore Size": "12mm",
+    "Outer Diameter": "110mm",
+    "Height": "89.9mm",
+    "Motor Weight": "2700g",
+    "Encoder Resolution": "17Bit",
+    "Encoder Accuracy": "±0.03 degrees",
+    "Number of Encoders": "2",
+    "Control Interface": "CAN@5Mbps (Max)",
+    "Tuning Interface": "UART@921600bps",
+    "Control Modes": "MIT Mode / Velocity Mode / Position Mode / Torque Control Mode",
+    "Protection": "Driver over-temperature protection: Protection temperature is 120°C. The motor will exit \"Enable Mode\" when over-temperature occurs. Motor over-temperature protection: Can be set according to usage requirements. It is recommended not to exceed 100°C (setting above 110°C may burn the coil). The motor will exit \"Enable Mode\" when over-temperature occurs. Motor over-voltage protection: Can be set according to usage requirements. It is recommended not to exceed 65V. The motor will exit \"Enable Mode\" when over-voltage occurs. Communication loss protection: The motor will automatically exit \"Enable Mode\" if no CAN command is received within the set period. Motor over-current protection: Can be set according to usage requirements. It is recommended not to exceed 0.98. The motor will exit \"Enable Mode\" when over-current occurs. Motor under-voltage protection: If the power supply voltage is lower than the set value, the motor will exit \"Enable Mode\" (power supply voltage shall not be lower than 20V)."
+   }
+  },
+  {
+   "handle": "damiao-dm-j3507-2ec-motor",
+   "title": "DAMIAO DM-J3507-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm_3507_3d.STEP?v=1759679560",
+     "DM_J3507-2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_3508-7-Motor_Installation_Dimension_Drawing.PDF?v=1759679546",
+     "DM-J3507-2EC_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J3507-2EC-V1.0_User_Manual.pdf?v=1767975063",
+     "DAMIAO-DM-J3507-_2EC-V1.0_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J3507-2EC_Gear_Motor_User_Manual_V1.1.pdf?v=1776534871",
+     "DM-J3507-2EC_Gear_Motor_User_Manual_V1.1.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j3507-2ec-v11-motor-instruction-manual",
+     "DAMIAO DM-J3507-2EC V1.1 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J3507-2EC",
+    "Nominal Voltage": "24 V",
+    "Nominal Current": "3.0A(1.2A)",
+    "Peak Current": "8.3A(4A)",
+    "Nominal Torque": "0.8N.M",
+    "Peak Torque": "3N.M",
+    "Nominal Speed": "150rpm",
+    "Max. No-load Speed": "460rpm",
+    "Reduction Ratio": "7:1",
+    "Pole Pairs": "14",
+    "Phase Inductance": "235μH",
+    "Phase Resistance": "0.8Ω",
+    "Outer Diameter": "46mm",
+    "Height": "37.9mm",
+    "Motor Weight": "150g",
+    "Encoder Resolution": "14-bit",
+    "Number of Encoders": "2",
+    "Encoder Type": "Magnetic",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps",
+    "Control Modes": "MIT mode Speed Mode Position Mode",
+    "Protection": "Drive over temperature protection, protection temperature: 120℃, over temperature motor will exit the \"enable mode\" Motor overtemperature protection, set according to the use requirements, it is recommended not to exceed 100℃, the motor overtemperature will exit the \"enable mode\" Overvoltage protection of the motor, which can be set according to the use requirements. It is recommended not to exceed 30V. Overvoltage will exit the \"enable mode\". Communication loss protection, no CAN command received within the set period will automatically exit the \"enable mode\" Motor overcurrent protection, set according to the use requirements, it is recommended not to exceed 9.8A, the overcurrent will exit the \"enable mode\" Motor under-voltage protection, if the power supply voltage is lower than the set value, exit the \"enable mode\", the power supply voltage is not less than 15V"
+   }
+  },
+  {
+   "handle": "damiao-dm-h65-1ec-motor",
+   "title": "DAMIAO DM-H65-1EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH11-2EC-20251015.pdf?v=1764307345",
+     ""
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM-H65-1EC_instalation_drawing.pdf?v=1765097473",
+     "DAMIAO_DM-H65-1EC_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-H65-1EC_User_Manual-1-3.pdf?v=1767977091",
+     "DM-H65-1EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM_H65_1EC.STEP?v=1765097473",
+     "DAMIAO_DM_H65_1EC.stp"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-h65-v11-motor-instruction-manual",
+     "DAMIAO DM-H65 V1.1 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-H65-1EC",
+    "Nominal Voltage": "24V/36V/48V (wide-voltage version, supporting power supply of 24V/36V/48V.)",
+    "Nominal Current": "9.4A/5.10A@24V 9.4A/3.45A@36V 9.4A/2.56A@48V",
+    "Peak Current": "33.6A/21.55A@24V 33.6A/14.00A@36V 33.6A/10.40A@48V",
+    "Nominal Torque": "6.0Nm",
+    "Peak Torque": "21.5Nm",
+    "Nominal Speed": "120rpm",
+    "Max. No-load Speed": "260rpm@24V 395rpm@36V 480rpm@48V",
+    "Number of slots": "27",
+    "Pole Pairs": "15",
+    "Phase Inductance": "750uH(@25℃)",
+    "Phase Resistance": "420Ω(@25℃)",
+    "Outer Diameter": "171mm",
+    "Height": "66.3mm",
+    "Motor Weight": "3150g",
+    "Encoder Resolution": "17Bits",
+    "Encoder Accuracy": "±0.05°",
+    "Number of Encoders": "1",
+    "Control Interface": "CAN@5Mbps(Max)",
+    "Configuration Interface": "UART@921600bps",
+    "Control Mode": "MIT Mode Velocity Mode Position Mode Impedance/Force-Position Mixed Mode"
+   }
+  },
+  {
+   "handle": "damiao-dm-jh11-2ec-motor",
+   "title": "DAMIAO DM-JH11-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH11-2EC-20251015.STEP?v=1764307418",
+     "DAMIAO_DM_JH11_2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH11-2EC-20251015.pdf?v=1764307345",
+     "DM_JH11_2EC_Product_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-JH11-2EC-User_Manual-1.pdf?v=1767902132",
+     "DM-JH11-2EC-User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-jh11-2ec-v10-motor-instruction-manual",
+     "DAMIAO DM-JH11-2EC V1.0 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-JH11-101-ZEC / DM-JH11-51-2EC",
+    "Dimensions (Diameter*Height)": "52*60mm",
+    "Encoder": "Inductive Dual Encoder",
+    "Supply Voltage": "24-48V ( wide-voltage version, supporting power supply of 24V—48V. )",
+    "Rated Torque": "4.8Nm / 3.2Nm",
+    "Peak Torque": "10.5Nm / 7.8Nm",
+    "Rated Phase Current": "2.3A / 2.23A",
+    "Peak Phase Current": "3.6A / 4.26A",
+    "Rated Speed": "20rpm / 40rpm",
+    "No-load Speed": "30rpm / 60rpm",
+    "Rated Power": "10W / 13W",
+    "Reduction Ratio": "101 / 51",
+    "Number of Pole Pairs": "7",
+    "Phase Inductance": "538uH",
+    "Phase Resistance": "1.1Ω",
+    "Communication": "CAN, CANFD"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-h-90-15-motor",
+   "title": "MyActuator RMD-H-90-15 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_RMD-H-90-15-400-C_Motor_installation_drawing.pdf?v=1755844556",
+     "MYACTUATOR RMD-H-90-15-400-C Motor installation drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_90_15.STEP?v=1764177165",
+     "MyActuator_RMD_H_90_15.stp"
+    ]
+   ],
+   "specs_raw": {
+    "Input Voltage": "48V",
+    "No-load Speed": "2000RPM",
+    "No-load Input Current": "0.35A",
+    "Nominal Speed": "1600RPM",
+    "Nominal Torque": "1.5N·m",
+    "Nominal Output Power": "252W",
+    "Nominal Phase Current": "6.6A",
+    "Peak Torque": "3.75N·m",
+    "Peak Phase Current": "19.8A",
+    "Efficiency": ">83%",
+    "Motor Back EMF Constant": "21.1Vdc/Krpm",
+    "Module Torque Constant": "0.23N·m/A",
+    "Motor Winding Resistance": "0.35Ω",
+    "Motor Winding Inductance": "0.28mH",
+    "Number of Pole Pairs": "16 pairs",
+    "Cogging Torque": "64mN·m",
+    "Wiring Method": "Y",
+    "Max Axial Load": "2.35kN",
+    "Max Radial Load": "0.77kN",
+    "Moment of Inertia": "4.2kg·cm²",
+    "Encoder Type": "ABS-17bit",
+    "Repeat Positioning Accuracy": "<0.01°",
+    "Communication Protocol": "CAN BUS",
+    "Weight": "0.71kg",
+    "Insulation Class": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-h-70-15-motor",
+   "title": "MyActuator RMD-H-70-15 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_RMD-H-70-15-200-C_Motor_installation_drawing.pdf?v=1755844270",
+     "MYACTUATOR RMD-H-70-15-200-C Motor installation drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_70_15.STEP?v=1764177184",
+     "MyActuator_RMD_H_70_15.stp"
+    ]
+   ],
+   "specs_raw": {
+    "Input Voltage": "48V",
+    "No-load Speed": "2800RPM",
+    "No-load Input Current": "0.18A",
+    "Nominal Speed": "2400RPM",
+    "Nominal Torque": "0.8N·m",
+    "Nominal Output Power": "200W",
+    "Nominal Phase Current": "4.4A",
+    "Peak Torque": "2N·m",
+    "Peak Phase Current": "13.2A",
+    "Efficiency": ">84%",
+    "Motor Back EMF Constant": "17Vdc/Krpm",
+    "Module Torque Constant": "0.18N·m/A",
+    "Motor Winding Resistance": "0.5Ω",
+    "Motor Winding Inductance": "0.55mH",
+    "Number of Pole Pairs": "13 pairs",
+    "Cogging Torque": "31mN·m",
+    "Wiring Method": "Y",
+    "Max Axial Load": "1.87kN",
+    "Max Radial Load": "0.44kN",
+    "Moment of Inertia": "1.8kg·cm²",
+    "Encoder Type": "ABS-17bit",
+    "Repeat Positioning Accuracy": "<0.01°",
+    "Communication Protocol": "CAN BUS",
+    "Weight": "0.47kg",
+    "Insulation Class": "F"
+   }
+  },
+  {
+   "handle": "myactuator-rmd-h-50-15-motor",
+   "title": "MyActuator RMD-H-50-15 Motor",
+   "vendor": "MyActuator",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MYACTUATOR_RMD-H-50-15-100-C_Motor_installation_drawing.pdf?v=1755693812",
+     "MYACTUATOR RMD-H-50-15-100-C Motor installation drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/MyActuator_RMD_H_50_15.STEP?v=1764177167",
+     "MyActuator_RMD_H_50_15.stp"
+    ]
+   ],
+   "specs_raw": {
+    "Input Voltage": "24V",
+    "No-load Speed": "3200RPM",
+    "No-load Input Current": "0.4A",
+    "Nominal Speed": "2500RPM",
+    "Nominal Torque": "0.35N·m",
+    "Nominal Output Power": "91.6W",
+    "Nominal Phase Current": "4.9A",
+    "Peak Torque": "0.9N·m",
+    "Peak Phase Current": "12.4A",
+    "Efficiency": ">83%",
+    "Motor Back EMF Constant": "7.93Vdc/Krpm",
+    "Module Torque Constant": "0.07N·m/A",
+    "Motor Winding Resistance": "0.4Ω",
+    "Motor Winding Inductance": "0.19mH",
+    "Number of Pole Pairs": "13 pairs",
+    "Cogging Torque": "12mN·m",
+    "Wiring Method": "Y",
+    "Max Axial Load": "0.489kN",
+    "Max Radial Load": "0.1kN",
+    "Moment of Inertia": "0.57kg·cm²",
+    "Encoder Type": "ABS-17bit",
+    "Repeat Positioning Accuracy": "<0.01°",
+    "Communication Protocol": "CAN BUS",
+    "Weight": "0.24kg",
+    "Insulation Class": "F"
+   }
+  },
+  {
+   "handle": "damiao-dm-d5730-1ec-motor",
+   "title": "DAMIAO DM-D5730-1EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-5730-1EC.STEP?v=1763731108",
+     "DM-D5730-1EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-D5730-1EC-User_Manua-1-1.pdf?v=1767901071",
+     ""
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-D5730-1EC-User_Manual-1-1.pdf?v=1767976035",
+     "DAMIAO-DM-D5730-1EC-User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_6248P-Motor_Installation_Dimension_Drawing.PDF?v=1759683256",
+     ""
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-5730-1EC-Drawing.pdf?v=1763731192",
+     "DM-D5730-1EC_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ]
+   ],
+   "specs_raw": {
+    "Rated Voltage": "24V (wide-voltage version, supporting power supply of 24V—48V)",
+    "Rated Phase/Power Current": "5.4A/4.2A@24V; 5.4A/2.2A@48V;",
+    "Peak Phase/Power Current": "16.2A/9.0A@24V; 16.2A/6.2A@48V;",
+    "Rated Torque": "0.65N.M",
+    "Peak Torque": "1.9N.M",
+    "Rated Speed": "1100rpm",
+    "Max. No-load Speed": "1500rpm",
+    "Number of Slots": "27",
+    "Number of Pole Pairs": "14",
+    "Phase Inductance": "85μH(@25℃)",
+    "Phase Resistance": "0.17Ω(@25℃)",
+    "Outer Diameter": "57.0mm",
+    "Height": "62.5mm",
+    "Motor Weight": "About 628g",
+    "Encoder Resolution": "17 bit",
+    "Encoder Accuracy": "±0.05°",
+    "Number of Encoders": "1",
+    "Control Interface": "CAN@5Mbps (Max)",
+    "Configuration Interface": "UART@921600bps",
+    "Control Mode": "MIT mode Speed Mode Position Mode Position Mix Mode",
+    "Protection": "Drive over temperature protection, protection temperature: 120℃, over temperature motor will exit the \"enable mode\" Motor overtemperature protection, set according to the use requirements, it is recommended not to exceed 100℃, the motor overtemperature will exit the \"enable mode\" Overvoltage protection of the motor, which can be set according to the use requirements. It is recommended not to exceed 55V. Overvoltage will exit the \"enable mode\". Communication loss protection, no CAN command received within the set period will automatically exit the \"enable mode\" Motor overcurrent protection, set according to the use requirements, it is recommended not to exceed 9.8A, the overcurrent will exit the \"enable mode\" Motor under-voltage protection, if the power supply voltage is lower than the set value, exit the \"enable mode\", the power supply voltage is not less than 20V"
+   }
+  },
+  {
+   "handle": "damiao-dm-j4310p-2ec-motor",
+   "title": "DAMIAO DM-J4310P-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO_DM-J4310P-2EC_Motor.zip?v=1763548892",
+     "DAMIAO_DM_J4310P_2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-4310P-Product_structure_diagram.pdf?v=1763548804",
+     "DM_J4310P_Product_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAO-DM-J4310P-2EC_User_Manual-1.pdf?v=1767972388",
+     "DAMIAO-DM-J4310P-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J4310P-2EC_User_Manual_V1.1.pdf?v=1776616554",
+     "DM-J4310P-2EC_User_Manual_V1.1.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j4310p-2ec-v11-motor-instruction-manual",
+     "DAMIAO DM-J4310P-2EC V1.1 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J4310P-2EC (24V) / DM-J4310P-2EC (48V)",
+    "Nominal Voltage": "24 V / 48V",
+    "Nominal Current": "4.9A / 3.1A @ 24V / 4.8A / 1.6A @ 48V",
+    "Peak Current": "20A / 15.6A @2 4V / 20A / 12.8A @ 48V",
+    "Nominal Torque": "3.5 N.M",
+    "Peak Torque": "12.5N.M",
+    "Nominal Speed": "120 RPM",
+    "Max. No-load Speed": "200 RPM / 450 RPM",
+    "Reduction Ratio": "10:1",
+    "Pole Pairs": "14",
+    "Phase Inductance": "320μH",
+    "Phase Resistance": "580mΩ",
+    "Outer Diameter": "57mm",
+    "Height": "49mm",
+    "Motor Weight": "325g",
+    "Encoder Resolution": "16Bit",
+    "Encoder Quantity": "2",
+    "Encoder Type": "Single-Turn Magnetic Encoder",
+    "Control Interface": "CAN@1Mbps",
+    "Configuration Interface": "UART@921600bps",
+    "Control Mode": "MIT Mode / Position Mode / Speed Mode"
+   }
+  },
+  {
+   "handle": "damiao-dm-2325-motor",
+   "title": "DAMIAO DM-2325 Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S2325-1EC.stp?v=1759666722",
+     "DM_2325_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/dm-s2325-1ec_armature.stp?v=1759666708",
+     "DM_2325_Motor_armature.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S2325-1EC-Motor_Installation_Dimension_Drawing.pdf?v=1759666695",
+     "DM-2325_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S2325-1EC-armature-Motor_Installation_Dimension_Drawing.PDF?v=1759666663",
+     "DM-2325_armature_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-S2325-1EC_User_Manual-1.pdf?v=1767964203",
+     "DM-S2325-1EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-s2325-1ec-v10-motor-instruction-manual",
+     "DAMIAO DM-S2325-1EC V1.0 Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-2325",
+    "Nominal Voltage": "24 V (Wide-voltage drive supporting 24V—48V power supply.)",
+    "Nominal Current": "5A/3.2A",
+    "Peak Current": "13A/7.5A",
+    "Nominal Torque": "5N.M",
+    "Peak Torque": "2 N.M",
+    "Nominal Speed": "380rpm",
+    "Max. No-load Speed": "560rpm",
+    "Reduction Ratio": "1:25",
+    "Pole Pairs": "7",
+    "Phase Inductance": "75μH",
+    "Phase Resistance": "0.2915Ω",
+    "Maximum radial load": "395N",
+    "Outer Diameter": "28mm",
+    "Height": "77.6mm",
+    "Motor Weight": "172.2g",
+    "Encoder Type": "Incremental encoder",
+    "Control Interface": "CAN@1Mbps(Max)、FD CAN@5Mbps(Max)",
+    "Configuration Interface": "UART@921600bps",
+    "Control Modes": "MIT mode Speed Mode Position Mode",
+    "Protection": "Drive over temperature protection, protection temperature: 120℃, over temperature motor will exit the \"enable mode\" Motor overtemperature protection, set according to the use requirements, it is recommended not to exceed 100℃, the motor overtemperature will exit the \"enable mode\" Overvoltage protection of the motor, which can be set according to the use requirements. It is recommended not to exceed 60V. Overvoltage will exit the \"enable mode\". Communication loss protection, no CAN command received within the set period will automatically exit the \"enable mode\" Motor overcurrent protection, set according to the use requirements, it is recommended not to exceed 13A, the overcurrent will exit the \"enable mode\" Motor under-voltage protection, if the power supply voltage is lower than the set value, exit the \"enable mode\", the power supply voltage is not less than 15V"
+   }
+  },
+  {
+   "handle": "damiao-dm-j6248p-2ec-motor",
+   "title": "DAMIAO DM-J6248P-2EC Motor",
+   "vendor": "DAMIAO",
+   "product_type": "Servo Motor",
+   "links": [
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_6248P.stp?v=1759683260",
+     "DM-J6248P-2EC_Motor.stp"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DAMIAODM-J6248P-2EC_User_Manual-1.pdf?v=1767974372",
+     "DAMIAODM-J6248P-2EC_User_Manual.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM-J6248P-2EC_Gear_Motor_User_Manual_V1.1.pdf?v=1776534876",
+     "DM-J6248P-2EC_Gear_Motor_User_Manual_V1.1.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/DM_6248P-Motor_Installation_Dimension_Drawing.PDF?v=1759683256",
+     "DM-J6248P-2EC_instalation_drawing.pdf"
+    ],
+    [
+     "https://cdn.shopify.com/s/files/1/0673/6848/5000/files/USB_to_CANFD_Module_User_Manual_V1.0.pdf?v=1771812292",
+     "USB_to_CANFD_Module_User_Manual_V1.0.pdf"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/dm-j6248p-2ec-motor-instruction-manual",
+     "DAMIAO DM-J6248P-2EC Motor Instruction Manual (Wiki)"
+    ],
+    [
+     "https://wiki.aifitlab.com/damiao-docs/damiao-host-computer-user-manual",
+     "DAMIAO Host Computer User Manual (Wiki)"
+    ]
+   ],
+   "specs_raw": {
+    "Model": "DM-J6248P-2EC",
+    "Nominal Voltage": "24 V (wide-voltage version, supporting power supply of 24V—48V.)",
+    "Rated phase/power current": "11.3A/7A@24V 11.3A/3.7A@48V",
+    "Peak phase/power current": "38.7A/16A@24V 38.7A/8A@48V",
+    "Nominal Torque": "30N.M",
+    "Peak Torque": "97N.M",
+    "Nominal Speed": "40rpm",
+    "Max. No-load Speed": "60rpm",
+    "Reduction Ratio": "48:1",
+    "Pole Pairs": "14",
+    "Phase Inductance": "85uh(@25℃)",
+    "Phase Resistance": "0.17Ω(@25℃)",
+    "Outer Diameter": "76mm",
+    "Height": "62.5mm",
+    "Motor Weight": "628g",
+    "Number of bit in the Encoder": "16 bit",
+    "Number of encoders": "2",
+    "Encoder Type": "Magnetic Encoder (Single-turn)",
+    "Control Interface": "CAN@5Mbps(Max)",
+    "Configuration Interface": "UART@921600bps",
+    "Control Modes": "MIT mode Speed Mode Position Mode",
+    "Protection": "Drive over temperature protection, protection temperature: 120℃, over temperature motor will exit the \"enable mode\" Motor overtemperature protection, set according to the use requirements, it is recommended not to exceed 100℃, the motor overtemperature will exit the \"enable mode\" Overvoltage protection of the motor, which can be set according to the use requirements. It is recommended not to exceed 65V. Overvoltage will exit the \"enable mode\". Communication loss protection, no CAN command received within the set period will automatically exit the \"enable mode\" Motor overcurrent protection, set according to the use requirements, it is recommended not to exceed 0.98A, the overcurrent will exit the \"enable mode\" Motor under-voltage protection, if the power supply voltage is lower than the set value, exit the \"enable mode\", the power supply voltage is not less than 15V"
+   }
+  }
+ ]
+}

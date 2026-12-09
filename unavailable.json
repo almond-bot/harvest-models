@@ -1,0 +1,104 @@
+{
+ "aifitlab": [
+  {
+   "vendor": "damiao",
+   "name": "DAMIAO Motor Connection Cable",
+   "product": "damiao-motor-connection-cable",
+   "reason": "no STEP/CAD link on the aifitlab product page",
+   "page": "https://aifitlab.com/products/damiao-motor-connection-cable"
+  },
+  {
+   "vendor": "damiao",
+   "name": "DAMIAO Power Adapter Board",
+   "product": "damiao-power-adapter-board",
+   "reason": "no STEP/CAD link on the aifitlab product page",
+   "page": "https://aifitlab.com/products/damiao-power-adapter-board"
+  },
+  {
+   "vendor": "myactuator",
+   "name": "MyActuator EPS-CEM-25 Motor",
+   "product": "myactuator-eps-cem-25-motor",
+   "reason": "no STEP/CAD link on the aifitlab product page; myactuator.com blocks automated clients with a bot check, so not followed",
+   "page": "https://aifitlab.com/products/myactuator-eps-cem-25-motor"
+  },
+  {
+   "vendor": "myactuator",
+   "name": "MyActuator EPS-CEM-45 Motor",
+   "product": "myactuator-eps-cem-45-motor",
+   "reason": "no STEP/CAD link on the aifitlab product page; myactuator.com blocks automated clients with a bot check, so not followed",
+   "page": "https://aifitlab.com/products/myactuator-eps-cem-45-motor"
+  },
+  {
+   "vendor": "myactuator",
+   "name": "MyActuator RB-C002 Robotic Cerebellum",
+   "product": "myactuator-rb-c002-robotic-cerebellum",
+   "reason": "no STEP/CAD link on the aifitlab product page",
+   "page": "https://aifitlab.com/products/myactuator-rb-c002-robotic-cerebellum"
+  },
+  {
+   "vendor": "myactuator",
+   "name": "MyActuator RJ45 to EtherCAT Module",
+   "product": "myactuator-rj45-to-ethercat-module",
+   "reason": "aifitlab links a DJI RoboMaster development board model on the MyActuator USB-CAN / USB-UART / RJ45-EtherCAT module pages; not a MyActuator part",
+   "page": "https://aifitlab.com/products/myactuator-rj45-to-ethercat-module"
+  },
+  {
+   "vendor": "myactuator",
+   "name": "MyActuator USB to CAN Module",
+   "product": "myactuator-usb-to-can-module",
+   "reason": "aifitlab links a DJI RoboMaster development board model on the MyActuator USB-CAN / USB-UART / RJ45-EtherCAT module pages; not a MyActuator part",
+   "page": "https://aifitlab.com/products/myactuator-usb-to-can-module"
+  },
+  {
+   "vendor": "myactuator",
+   "name": "MyActuator USB to UART Module",
+   "product": "myactuator-usb-to-uart-module",
+   "reason": "aifitlab links a DJI RoboMaster development board model on the MyActuator USB-CAN / USB-UART / RJ45-EtherCAT module pages; not a MyActuator part",
+   "page": "https://aifitlab.com/products/myactuator-usb-to-uart-module"
+  },
+  {
+   "vendor": "damiao",
+   "name": "DAMIAO USB to CAN FD module",
+   "reason": "byte-identical to same file as damiao/modules/usb2canfd-dual; not stored twice",
+   "page": "https://aifitlab.com/products/damiao-usb-to-can-canfd-module"
+  }
+ ],
+ "stereolabs": [
+  {
+   "vendor": "stereolabs",
+   "name": "ZED 2",
+   "reason": "3dmodels page offers this model only behind a HubSpot lead form (not submitted) and the docs site does not link it",
+   "page": "https://www.stereolabs.com/en-us/3dmodels"
+  },
+  {
+   "vendor": "stereolabs",
+   "name": "ZED R One GS - Wide lens",
+   "reason": "3dmodels page offers this model only behind a HubSpot lead form (not submitted) and the docs site does not link it",
+   "page": "https://www.stereolabs.com/en-us/3dmodels"
+  },
+  {
+   "vendor": "stereolabs",
+   "name": "ZED R One GS - Narrow lens",
+   "reason": "3dmodels page offers this model only behind a HubSpot lead form (not submitted) and the docs site does not link it",
+   "page": "https://www.stereolabs.com/en-us/3dmodels"
+  },
+  {
+   "vendor": "stereolabs",
+   "name": "ZED R One HDR - Wide lens",
+   "reason": "3dmodels page offers this model only behind a HubSpot lead form (not submitted) and the docs site does not link it",
+   "page": "https://www.stereolabs.com/en-us/3dmodels"
+  },
+  {
+   "vendor": "stereolabs",
+   "name": "ZED R One HDR - Narrow lens",
+   "reason": "3dmodels page offers this model only behind a HubSpot lead form (not submitted) and the docs site does not link it",
+   "page": "https://www.stereolabs.com/en-us/3dmodels"
+  },
+  {
+   "vendor": "stereolabs",
+   "name": "ZED Box Xavier",
+   "reason": "3dmodels page offers this model only behind a HubSpot lead form (not submitted) and the docs site does not link it",
+   "page": "https://www.stereolabs.com/en-us/3dmodels"
+  }
+ ]
+}

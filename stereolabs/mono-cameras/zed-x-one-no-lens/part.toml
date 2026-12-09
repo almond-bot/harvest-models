@@ -1,0 +1,58 @@
+# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)
+
+[part]
+name = "ZED X One GS and ZED X One 4K - No lens"
+vendor = "stereolabs"
+number = "ZED X One GS and ZED X One 4K - No lens"
+mpn = "ZED X One GS and ZED X One 4K - No lens"
+manufacturer = "Stereolabs"
+description = "Stereolabs ZED X One GS and ZED X One 4K - No lens (Monocular Camera)"
+category = "camera"
+product_url = "https://docs.stereolabs.com/docs/products/cameras/zedxone/specifications"
+source = "https://cdn.sanity.io/files/s18ewfw4/staging/fe9102aa071a94c243e0884b738be13751fbaf74.step/%5BZEDX%20One%5D%20ZEDX%20One%20without%20lens.step"
+subcategory = "mono-cameras"
+
+[model]
+file = "[ZEDX One] ZEDX One without lens.step"
+url = "https://cdn.sanity.io/files/s18ewfw4/staging/fe9102aa071a94c243e0884b738be13751fbaf74.step/%5BZEDX%20One%5D%20ZEDX%20One%20without%20lens.step"
+sha256 = "f183cc99808de0e6e58655895112ec25825715eaed8d776f54a18bdebcdf8433"
+size_bytes = 1523301
+format = "step"
+units = "mm"
+units_declared = true
+bodies = 11
+solids = 9
+assembly = true
+body_names = ["[ZED One S-Mount] ZED One EVT_prt", "[ZED One S-Mount] Upper Case EVT_prt", "[Zed One S-Mount] Lower Case EVT", "ZED-XG120-ASM_SMB-JACK-TO-FAKRA-PLUG-ADAPTER", "Stainless screw M2x5", "Vis t阾e plate M2x5"]
+authoring_tool = "Autodesk Translation Framework v12.14.0.127"
+schema = "AUTOMOTIVE_DESIGN { 1 0 10303 214 3 1 1 }"
+thumbnail_sha256 = "f183cc99808de0e6e58655895112ec25825715eaed8d776f54a18bdebcdf8433"
+loads_in_ocp = true
+triangles = 42260
+volume_mm3 = 22662.67
+bbox_mm = [[-15.5, -15.88, -15.5], [15.5, 22.75, 15.5]]
+size_mm = [31.0, 38.63, 31.0]
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "Stereolabs proprietary; downloaded from Stereolabs on use, not redistributed"
+attribution = "Stereolabs ZED X One GS and ZED X One 4K - No lens"
+model_url = "https://cdn.sanity.io/files/s18ewfw4/staging/fe9102aa071a94c243e0884b738be13751fbaf74.step/%5BZEDX%20One%5D%20ZEDX%20One%20without%20lens.step"
+terms_url = "https://store.stereolabs.com/policies/terms-of-service"
+terms_quote = "You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided, without express written permission by us."
+redistribution = "not-allowed"
+distribution = "link-only"
+assessment = "Stereolabs publishes the models as free design downloads with no CAD-specific licence; the site terms forbid reproducing site content without written permission. This catalog therefore does not contain the file: it links to Stereolabs' own download URL, and Harvest fetches it from there on first use (verified against the pinned sha256)."
+
+[catalog]
+source_url = "https://cdn.sanity.io/files/s18ewfw4/staging/fe9102aa071a94c243e0884b738be13751fbaf74.step/%5BZEDX%20One%5D%20ZEDX%20One%20without%20lens.step"
+source_page = "https://docs.stereolabs.com/docs/products/cameras/zedxone/specifications"
+downloaded = "2026-12-09"
+checked = "2026-12-09"
+collector = "harvest-models/scripts/collect.py v1"
+tags = ["stereolabs", "zed", "mono-cameras"]
+
+[specs]
+dimensions = "31mm x 31mm x 38.63 mm"
+mass = "48 g"
+product_range = "Monocular Camera"

@@ -1,0 +1,50 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "din-7991-m4x25"
+description = "Flat (countersunk) head cap screw DIN 7991 M4×25"
+manufacturer = "DIN 7991 (generated)"
+mpn = "DIN 7991 M4x25"
+category = "fastener"
+subcategory = "flat-head-screws"
+tags = ["a2", "belmetric", "din 7991", "fastener", "flat-head-screws", "generated", "m4", "stainless"]
+source = "generated from the DIN 7991 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the shank is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/"
+
+[model]
+file = "din-7991-m4x25.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "din7991", size = "M4", pitch = 0.7, length = 25.0, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-4.0, -4.0, -25.0], [4.0, 4.0, 0.0]]
+size_mm = [8.0, 8.0, 25.0]
+volume_mm3 = 346.2688
+sha256 = "4df1532b2f868ac8e10cfda72c41a926a5504498db60258171e179faf738f703"
+size_bytes = 45334
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the DIN 7991 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "DIN 7991"
+size = "M4"
+pitch_mm = 0.7
+length_mm = 25.0
+head_diameter_mm = 8.0
+head_height_mm = 2.3
+key_mm = 2.5
+threads = "cosmetic (nominal diameter)"
+materials = "A2-50 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "SF4X25SS", url = "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/", material = "A2-50 Stainless Steel", finish = "Plain", standard = "ISO 10642 (DIN 7991)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pSF4X25SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/SF4X25SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/flat-head-screws/iso-10642-a2-m4x25"]
+collector = "harvest-models/scripts/fasteners.py"

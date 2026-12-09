@@ -1,0 +1,49 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "iso-4026-m8x12"
+description = "Set screw, flat point ISO 4026 M8×12"
+manufacturer = "ISO 4026 (generated)"
+mpn = "ISO 4026 M8x12"
+category = "fastener"
+subcategory = "set-screws"
+tags = ["a2", "belmetric", "din 913", "fastener", "generated", "iso 4026", "m8", "set-screws", "stainless"]
+source = "generated from the ISO 4026 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the shank is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/m8x1-25-a2-stainless-iso-4026-flat-point-allen-socket-set-screw/"
+
+[model]
+file = "iso-4026-m8x12.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "iso4026", size = "M8", pitch = 1.25, length = 12.0, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-4.0, -4.0, -12.0], [4.0, 4.0, 0.0]]
+size_mm = [8.0, 8.0, 12.0]
+volume_mm3 = 529.3603
+sha256 = "fc90714295b33a659571577ad325ddf672d3924a3ac9923bd86ad7cab15f6130"
+size_bytes = 42854
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the ISO 4026 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "ISO 4026"
+size = "M8"
+pitch_mm = 1.25
+also_known_as = "DIN 913"
+length_mm = 12.0
+key_mm = 4.0
+threads = "cosmetic (nominal diameter)"
+materials = "A2 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "SS8X12FLATSS", url = "https://belmetric.com/m8x1-25-a2-stainless-iso-4026-flat-point-allen-socket-set-screw/", material = "A2 Stainless Steel", finish = "Plain", standard = "ISO 4026 (DIN 913)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pSS8X12FLATSS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/SS8X12FLATSS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/set-screws/iso-4026-a2-m8x12"]
+collector = "harvest-models/scripts/fasteners.py"

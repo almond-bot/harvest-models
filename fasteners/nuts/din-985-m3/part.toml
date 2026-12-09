@@ -1,0 +1,49 @@
+# Harvest part (written by harvest-models/scripts/fasteners.py; re-run to refresh)
+
+[part]
+name = "din-985-m3"
+description = "Nylon insert lock nut DIN 985 M3"
+manufacturer = "DIN 985 (generated)"
+mpn = "DIN 985 M3"
+category = "fastener"
+subcategory = "nuts"
+tags = ["a2", "belmetric", "din 985", "fastener", "generated", "iso 10511", "m3", "nuts", "stainless"]
+source = "generated from the DIN 985 dimension table by Harvest's fastener generator v1 (build123d==0.13.0); not a vendor file"
+notes = "thread not modelled: the bore is at the nominal diameter"
+vendor = "belmetric"
+product_url = "https://belmetric.com/nylon-locking-nut-a2-stainless-din-985/"
+
+[model]
+file = "din-985-m3.step"
+format = "step"
+generator = "fastener"
+generator_version = 1
+params = { standard = "din985", size = "M3", pitch = 0.5, threads = "simple" }
+units = "mm"
+bodies = 1
+bbox_mm = [[-3.1754, -2.75, 0.0], [3.1754, 2.75, 4.0]]
+size_mm = [6.351, 5.5, 4.0]
+volume_mm3 = 68.0053
+sha256 = "34e072b0405c45e8e27680068f1840577837ed6bb99c821b34fa36dcedaa416e"
+size_bytes = 43474
+thumbnail = ".harvest/preview.png"
+
+[license]
+license = "generated from the DIN 985 dimensions: no vendor file, free to use and share"
+
+[specs]
+standard = "DIN 985"
+size = "M3"
+pitch_mm = 0.5
+also_known_as = "ISO 10511"
+height_mm = 4.0
+across_flats_mm = 5.5
+threads = "cosmetic (nominal diameter)"
+materials = "A2-50 Stainless Steel"
+
+[purchase]
+options = [{ vendor = "belmetric", sku = "NN3SS", url = "https://belmetric.com/nylon-locking-nut-a2-stainless-din-985/", material = "A2-50 Stainless Steel", finish = "Plain", standard = "DIN 985 (ISO 10511)", datasheet = "https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pNN3SS_en_US_datasheet_template_1_ecommerce-en_US.pdf", drawing = "https://belmetric.com/content/A-PDF_Drawings/NN3SS.pdf" }]
+
+[catalog]
+replaces = ["belmetric/nuts/din-985-a2-m3"]
+collector = "harvest-models/scripts/fasteners.py"
