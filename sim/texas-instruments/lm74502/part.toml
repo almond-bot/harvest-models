@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "texas-instruments/lm74502"
+name = "LM74502-Q1"
+manufacturer = "Texas Instruments"
+mpn = ["LM74502*"]
+mpns_for = ["LM74502QDDFRQ1"]
+category = "power"
+subcategory = "protection"
+description = "Reverse-polarity protection controller for back-to-back N-FETs, with UVLO and over-voltage cut-off"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "behavioural"
+has = ["pin data", "rails", "configuration checks", "spice (behavioural)"]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/lm74502-q1.pdf"
+datasheet_doc = "SNOSDE0A"
+datasheet_revision = "A, May 2022"
+vendor_models_note = "TI lists no simulation model for the LM74502-Q1 (product support page, checked 2026-12-11)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

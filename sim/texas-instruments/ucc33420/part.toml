@@ -1,0 +1,37 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "texas-instruments/ucc33420"
+name = "UCC33420-Q1"
+manufacturer = "Texas Instruments"
+mpn = ["UCC33420*"]
+mpns_for = ["UCC33420QRAQRQ1"]
+category = "power"
+subcategory = "isolated-dcdc"
+description = "1.5 W isolated DC/DC module, 4.5 V to 5.5 V in, 5.0 V or 5.5 V out"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "pin data"
+has = ["pin data", "rails", "configuration checks"]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/ucc33420-q1.pdf"
+datasheet_doc = "SLUSF93E"
+datasheet_revision = "E, December 2024"
+
+[[sim.vendor_models]]
+title = "UCC3342x and UCC3342x-Q1 SIMPLIS Model (Rev. B)"
+kind = "simplis"
+url = "https://www.ti.com/lit/zip/SLUM888"
+file = "SLUM888B.ZIP"
+sha256 = "e59204fd29014e4dc8985667ce0873beba093e6ca7d4849ce3cc2d9f65bd35dd"
+size_bytes = 91096
+terms_url = "https://www.ti.com/legal/terms-conditions/terms-of-use.html"
+distribution = "link-only"
+note = "UCC3342x_V2_enc.sxsch: encrypted SIMPLIS schematic, not usable with ngspice"
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

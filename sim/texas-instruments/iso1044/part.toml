@@ -1,0 +1,48 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "texas-instruments/iso1044"
+name = "ISO1044"
+manufacturer = "Texas Instruments"
+mpn = ["ISO1044*"]
+mpns_for = ["ISO1044BDR"]
+category = "interface"
+subcategory = "can-transceiver"
+description = "Isolated CAN FD transceiver, 1.71 V to 5.5 V logic, 5 V bus side"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "pin data"
+has = ["pin data", "configuration checks"]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/iso1044.pdf"
+datasheet_doc = "SLLSFB0A"
+datasheet_revision = "A, July 2020"
+
+[[sim.vendor_models]]
+title = "ISO1044 PSpice Model"
+kind = "pspice"
+url = "https://www.ti.com/lit/zip/SLLM514"
+file = "SLLM514.ZIP"
+sha256 = "458b8f5ad526ac8eb673efc503567fb18f9dd75ff05987e99111ee92ae433e15"
+size_bytes = 13226
+terms_url = "https://www.ti.com/legal/terms-conditions/terms-of-use.html"
+distribution = "link-only"
+note = "iso1044.lib with an OrCAD project; not used by the boardsim model"
+
+[[sim.vendor_models]]
+title = "ISO1044BD IBIS Model"
+kind = "ibis"
+url = "https://www.ti.com/lit/zip/SLLM450"
+file = "SLLM450.ZIP"
+sha256 = "6a9e5cd39ac1541a1fd0f64f95ff0b189b947d3815726c487e34b0a27452868c"
+size_bytes = 83320
+terms_url = "https://www.ti.com/legal/terms-conditions/terms-of-use.html"
+distribution = "link-only"
+note = "iso1044.ibs"
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

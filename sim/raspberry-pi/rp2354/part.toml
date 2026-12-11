@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "raspberry-pi/rp2354"
+name = "RP2354"
+manufacturer = "Raspberry Pi"
+mpn = ["RP2354*"]
+mpns_for = ["RP2354A"]
+category = "mcu"
+subcategory = "microcontroller"
+description = "RP2350 microcontroller with 2 MB stacked flash, QFN-60 (RP2354A)"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "pin data"
+has = ["pin data", "rails", "configuration checks", "crystal data"]
+datasheet_url = "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf"
+datasheet_doc = "RP2350 Datasheet"
+datasheet_revision = "build d126e9e-clean, 2025-07-29"
+vendor_models_note = "Raspberry Pi publishes no SPICE or IBIS model for the RP2350 / RP2354 in the data sheet or on datasheets.raspberrypi.com."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

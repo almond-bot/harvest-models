@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "abracon/abm8-272-t3"
+name = "ABM8-272-T3"
+manufacturer = "Abracon"
+mpn = ["ABM8-272-T3*", "ABM8-272*"]
+mpns_for = ["ABM8-272-T3"]
+category = "timing"
+subcategory = "crystal"
+description = "12 MHz crystal, 10 pF load, +/-30 ppm, 3.2 x 2.5 mm"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "pin data"
+has = ["pin data", "crystal ratings"]
+datasheet_url = "https://abracon.com/datasheets/ABM8-272-T3.pdf"
+datasheet_doc = "Abracon drawing 456603"
+datasheet_revision = "B, September 16 2024"
+vendor_models_note = "Abracon publishes no simulation model for this crystal."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

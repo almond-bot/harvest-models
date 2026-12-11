@@ -24,6 +24,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DOWNLOADS = ROOT / "downloads"  # vendor files fetched by collect.py (git-ignored: never committed)
+SIM = ROOT / "sim"  # simulation models: sim/<manufacturer>/<family>/{model.py, pins.py, part.toml}
+
+
+def part_tomls() -> list[Path]:
+    """The 3D parts' part.toml files: <vendor>/<category>/<slug>/part.toml, sim/ excluded."""
+    return sorted(t for t in ROOT.glob("*/*/*/part.toml") if t.relative_to(ROOT).parts[0] != "sim")
+
+
+def sim_tomls() -> list[Path]:
+    """The simulation models' part.toml files: sim/<manufacturer>/<family>/part.toml."""
+    return sorted(SIM.glob("*/*/part.toml"))
 HEADER = "# Harvest part (written by harvest-models/scripts/collect.py; re-run to refresh)"
 # Vendor sub-category (folder name) -> Harvest category (docs/parts.md in Harvest)
 CATEGORY_MAP = {

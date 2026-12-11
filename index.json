@@ -1,6 +1,6 @@
 {
  "schema": "harvest-models/index@2",
- "generated": "2026-12-09",
+ "generated": "2026-12-11",
  "count": 269,
  "vendors": {
   "damiao": {
@@ -15654,6 +15654,329 @@
    "redistribution": "not-allowed",
    "terms_url": "https://store.stereolabs.com/policies/terms-of-service",
    "downloaded": "2026-12-09"
+  }
+ ],
+ "sim_count": 9,
+ "sim_models": [
+  {
+   "id": "abracon/abm8-272-t3",
+   "path": "sim/abracon/abm8-272-t3",
+   "name": "ABM8-272-T3",
+   "manufacturer": "Abracon",
+   "mpn": [
+    "ABM8-272-T3*",
+    "ABM8-272*"
+   ],
+   "mpns_for": [
+    "ABM8-272-T3"
+   ],
+   "category": "timing",
+   "subcategory": "crystal",
+   "description": "12 MHz crystal, 10 pF load, +/-30 ppm, 3.2 x 2.5 mm",
+   "kind": "boardsim",
+   "fidelity": "pin data",
+   "has": [
+    "pin data",
+    "crystal ratings"
+   ],
+   "model": "sim/abracon/abm8-272-t3/model.py",
+   "pins": "sim/abracon/abm8-272-t3/pins.py",
+   "datasheet_url": "https://abracon.com/datasheets/ABM8-272-T3.pdf",
+   "datasheet_doc": "Abracon drawing 456603",
+   "datasheet_revision": "B, September 16 2024",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "panasonic/aqy212gs",
+   "path": "sim/panasonic/aqy212gs",
+   "name": "AQY212GS",
+   "manufacturer": "Panasonic",
+   "mpn": [
+    "AQY212GS*"
+   ],
+   "mpns_for": [
+    "AQY212GSX"
+   ],
+   "category": "relay",
+   "subcategory": "solid-state-relay",
+   "description": "PhotoMOS solid-state relay, 1 Form A, 60 V, 1.0 A, SOP4",
+   "kind": "boardsim",
+   "fidelity": "behavioural",
+   "has": [
+    "pin data",
+    "configuration checks",
+    "spice (behavioural)"
+   ],
+   "model": "sim/panasonic/aqy212gs/model.py",
+   "pins": "sim/panasonic/aqy212gs/pins.py",
+   "datasheet_url": "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy212gsx",
+   "datasheet_doc": "ASCTB133E 202601",
+   "datasheet_revision": "2026.1",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "raspberry-pi/rp2354",
+   "path": "sim/raspberry-pi/rp2354",
+   "name": "RP2354",
+   "manufacturer": "Raspberry Pi",
+   "mpn": [
+    "RP2354*"
+   ],
+   "mpns_for": [
+    "RP2354A"
+   ],
+   "category": "mcu",
+   "subcategory": "microcontroller",
+   "description": "RP2350 microcontroller with 2 MB stacked flash, QFN-60 (RP2354A)",
+   "kind": "boardsim",
+   "fidelity": "pin data",
+   "has": [
+    "pin data",
+    "rails",
+    "configuration checks",
+    "crystal data"
+   ],
+   "model": "sim/raspberry-pi/rp2354/model.py",
+   "pins": "sim/raspberry-pi/rp2354/pins.py",
+   "datasheet_url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+   "datasheet_doc": "RP2350 Datasheet",
+   "datasheet_revision": "build d126e9e-clean, 2025-07-29",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "texas-instruments/drv8245",
+   "path": "sim/texas-instruments/drv8245",
+   "name": "DRV8245-Q1",
+   "manufacturer": "Texas Instruments",
+   "mpn": [
+    "DRV8245*"
+   ],
+   "mpns_for": [
+    "DRV8245SQRXZRQ1"
+   ],
+   "category": "motor",
+   "subcategory": "h-bridge",
+   "description": "Automotive H-bridge driver, 4.5 V to 35 V, current sense, SPI or hardware configured",
+   "kind": "boardsim",
+   "fidelity": "pin data",
+   "has": [
+    "pin data",
+    "configuration checks"
+   ],
+   "model": "sim/texas-instruments/drv8245/model.py",
+   "pins": "sim/texas-instruments/drv8245/pins.py",
+   "datasheet_url": "https://www.ti.com/lit/ds/symlink/drv8245-q1.pdf",
+   "datasheet_doc": "SLVSFJ1E",
+   "datasheet_revision": "E, June 2026",
+   "vendor_models": [
+    {
+     "title": "DRV8245SPWPQ1 PSpice Unencrypted Transient Model",
+     "kind": "pspice",
+     "url": "https://www.ti.com/lit/zip/SLVMDV4",
+     "sha256": "37970f99ae56fba99aae6170fd5d633ab207872ce4a566500d4c1fa037b3797d",
+     "size_bytes": 210179,
+     "terms_url": "https://www.ti.com/legal/terms-conditions/terms-of-use.html",
+     "distribution": "link-only"
+    }
+   ],
+   "license": "MIT"
+  },
+  {
+   "id": "texas-instruments/iso1044",
+   "path": "sim/texas-instruments/iso1044",
+   "name": "ISO1044",
+   "manufacturer": "Texas Instruments",
+   "mpn": [
+    "ISO1044*"
+   ],
+   "mpns_for": [
+    "ISO1044BDR"
+   ],
+   "category": "interface",
+   "subcategory": "can-transceiver",
+   "description": "Isolated CAN FD transceiver, 1.71 V to 5.5 V logic, 5 V bus side",
+   "kind": "boardsim",
+   "fidelity": "pin data",
+   "has": [
+    "pin data",
+    "configuration checks"
+   ],
+   "model": "sim/texas-instruments/iso1044/model.py",
+   "pins": "sim/texas-instruments/iso1044/pins.py",
+   "datasheet_url": "https://www.ti.com/lit/ds/symlink/iso1044.pdf",
+   "datasheet_doc": "SLLSFB0A",
+   "datasheet_revision": "A, July 2020",
+   "vendor_models": [
+    {
+     "title": "ISO1044 PSpice Model",
+     "kind": "pspice",
+     "url": "https://www.ti.com/lit/zip/SLLM514",
+     "sha256": "458b8f5ad526ac8eb673efc503567fb18f9dd75ff05987e99111ee92ae433e15",
+     "size_bytes": 13226,
+     "terms_url": "https://www.ti.com/legal/terms-conditions/terms-of-use.html",
+     "distribution": "link-only"
+    },
+    {
+     "title": "ISO1044BD IBIS Model",
+     "kind": "ibis",
+     "url": "https://www.ti.com/lit/zip/SLLM450",
+     "sha256": "6a9e5cd39ac1541a1fd0f64f95ff0b189b947d3815726c487e34b0a27452868c",
+     "size_bytes": 83320,
+     "terms_url": "https://www.ti.com/legal/terms-conditions/terms-of-use.html",
+     "distribution": "link-only"
+    }
+   ],
+   "license": "MIT"
+  },
+  {
+   "id": "texas-instruments/lm74502",
+   "path": "sim/texas-instruments/lm74502",
+   "name": "LM74502-Q1",
+   "manufacturer": "Texas Instruments",
+   "mpn": [
+    "LM74502*"
+   ],
+   "mpns_for": [
+    "LM74502QDDFRQ1"
+   ],
+   "category": "power",
+   "subcategory": "protection",
+   "description": "Reverse-polarity protection controller for back-to-back N-FETs, with UVLO and over-voltage cut-off",
+   "kind": "boardsim",
+   "fidelity": "behavioural",
+   "has": [
+    "pin data",
+    "rails",
+    "configuration checks",
+    "spice (behavioural)"
+   ],
+   "model": "sim/texas-instruments/lm74502/model.py",
+   "pins": "sim/texas-instruments/lm74502/pins.py",
+   "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm74502-q1.pdf",
+   "datasheet_doc": "SNOSDE0A",
+   "datasheet_revision": "A, May 2022",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "texas-instruments/lmr51430",
+   "path": "sim/texas-instruments/lmr51430",
+   "name": "LMR51430",
+   "manufacturer": "Texas Instruments",
+   "mpn": [
+    "LMR51430*"
+   ],
+   "mpns_for": [
+    "LMR51430XDDCR"
+   ],
+   "category": "power",
+   "subcategory": "buck",
+   "description": "4.5 V to 36 V, 3 A synchronous buck converter, SOT-23-6",
+   "kind": "boardsim",
+   "fidelity": "averaged",
+   "has": [
+    "pin data",
+    "rails",
+    "configuration checks",
+    "spice (averaged)"
+   ],
+   "model": "sim/texas-instruments/lmr51430/model.py",
+   "pins": "sim/texas-instruments/lmr51430/pins.py",
+   "datasheet_url": "https://www.ti.com/lit/ds/symlink/lmr51430.pdf",
+   "datasheet_doc": "SLUSEF4A",
+   "datasheet_revision": "A, November 2022",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "texas-instruments/tlv755p",
+   "path": "sim/texas-instruments/tlv755p",
+   "name": "TLV755P",
+   "manufacturer": "Texas Instruments",
+   "mpn": [
+    "TLV755*P*"
+   ],
+   "mpns_for": [
+    "TLV75533PDBVR"
+   ],
+   "category": "power",
+   "subcategory": "ldo",
+   "description": "500 mA low-dropout regulator, fixed output, 1.45 V to 5.5 V input",
+   "kind": "boardsim",
+   "fidelity": "pin data",
+   "has": [
+    "pin data",
+    "rails",
+    "configuration checks"
+   ],
+   "model": "sim/texas-instruments/tlv755p/model.py",
+   "pins": "sim/texas-instruments/tlv755p/pins.py",
+   "datasheet_url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+   "datasheet_doc": "SBVS320D",
+   "datasheet_revision": "D, September 2024",
+   "vendor_models": [
+    {
+     "title": "TLV75533P PSpice Transient Model",
+     "kind": "pspice",
+     "url": "https://www.ti.com/lit/zip/SBVM835",
+     "sha256": "01e210d1f719d37c96a0dbdd749034ebbc1591475cf4465a9c1dfd9caead96e0",
+     "size_bytes": 39770,
+     "terms_url": "https://www.ti.com/legal/terms-conditions/terms-of-use.html",
+     "distribution": "link-only"
+    },
+    {
+     "title": "TLV75533P Unencrypted PSpice Transient Model",
+     "kind": "pspice",
+     "url": "https://www.ti.com/lit/zip/SBVM831",
+     "sha256": "2792e5695c960b7823bf63bb137a50e28abbce25979031886d901036fcadb0d6",
+     "size_bytes": 2963,
+     "terms_url": "https://www.ti.com/legal/terms-conditions/terms-of-use.html",
+     "distribution": "link-only"
+    }
+   ],
+   "license": "MIT"
+  },
+  {
+   "id": "texas-instruments/ucc33420",
+   "path": "sim/texas-instruments/ucc33420",
+   "name": "UCC33420-Q1",
+   "manufacturer": "Texas Instruments",
+   "mpn": [
+    "UCC33420*"
+   ],
+   "mpns_for": [
+    "UCC33420QRAQRQ1"
+   ],
+   "category": "power",
+   "subcategory": "isolated-dcdc",
+   "description": "1.5 W isolated DC/DC module, 4.5 V to 5.5 V in, 5.0 V or 5.5 V out",
+   "kind": "boardsim",
+   "fidelity": "pin data",
+   "has": [
+    "pin data",
+    "rails",
+    "configuration checks"
+   ],
+   "model": "sim/texas-instruments/ucc33420/model.py",
+   "pins": "sim/texas-instruments/ucc33420/pins.py",
+   "datasheet_url": "https://www.ti.com/lit/ds/symlink/ucc33420-q1.pdf",
+   "datasheet_doc": "SLUSF93E",
+   "datasheet_revision": "E, December 2024",
+   "vendor_models": [
+    {
+     "title": "UCC3342x and UCC3342x-Q1 SIMPLIS Model (Rev. B)",
+     "kind": "simplis",
+     "url": "https://www.ti.com/lit/zip/SLUM888",
+     "sha256": "e59204fd29014e4dc8985667ce0873beba093e6ca7d4849ce3cc2d9f65bd35dd",
+     "size_bytes": 91096,
+     "terms_url": "https://www.ti.com/legal/terms-conditions/terms-of-use.html",
+     "distribution": "link-only"
+    }
+   ],
+   "license": "MIT"
   }
  ]
 }

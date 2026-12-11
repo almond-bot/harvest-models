@@ -1,0 +1,37 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "texas-instruments/drv8245"
+name = "DRV8245-Q1"
+manufacturer = "Texas Instruments"
+mpn = ["DRV8245*"]
+mpns_for = ["DRV8245SQRXZRQ1"]
+category = "motor"
+subcategory = "h-bridge"
+description = "Automotive H-bridge driver, 4.5 V to 35 V, current sense, SPI or hardware configured"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "pin data"
+has = ["pin data", "configuration checks"]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/drv8245-q1.pdf"
+datasheet_doc = "SLVSFJ1E"
+datasheet_revision = "E, June 2026"
+
+[[sim.vendor_models]]
+title = "DRV8245SPWPQ1 PSpice Unencrypted Transient Model"
+kind = "pspice"
+url = "https://www.ti.com/lit/zip/SLVMDV4"
+file = "SLVMDV4.ZIP"
+sha256 = "37970f99ae56fba99aae6170fd5d633ab207872ce4a566500d4c1fa037b3797d"
+size_bytes = 210179
+terms_url = "https://www.ti.com/legal/terms-conditions/terms-of-use.html"
+distribution = "link-only"
+note = "SPI (S) variant in HTSSOP; TI lists no model for the VQFN-HR (RXZ) package. Not used by the boardsim model"
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

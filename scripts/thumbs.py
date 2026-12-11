@@ -26,6 +26,7 @@ import tomllib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import common  # noqa: E402
 from common import CACHE, DOWNLOADS, HEADER, ROOT, dumps_toml  # noqa: E402
 import harvest_engine  # noqa: E402
 
@@ -71,7 +72,7 @@ def main() -> int:
         sys.exit("Harvest engine not found; set HARVEST_ENGINE to the Harvest repo")
     py = ocp_python()
     worker = Path(__file__).with_name("thumbs_worker.py")
-    todo = [t for t in ROOT.glob("*/*/*/part.toml") if model_path(t) is not None]
+    todo = [t for t in common.part_tomls() if model_path(t) is not None]
     todo.sort(key=lambda t: model_path(t).stat().st_size)
     done = failed = 0
     for toml_path in todo:

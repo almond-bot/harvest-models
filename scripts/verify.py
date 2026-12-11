@@ -25,6 +25,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import common  # noqa: E402
 from common import DOWNLOADS, ROOT, sha256_file  # noqa: E402
 
 REQUIRED_LINK = {
@@ -39,7 +40,45 @@ REQUIRED_GEN = {
     "specs": ["standard", "size"],
     "purchase": ["options"],
 }
+REQUIRED_SIM = {
+    "part": ["id", "name", "manufacturer", "mpn", "mpns_for", "category", "description"],
+    "sim": ["kind", "model", "pins", "fidelity", "datasheet_url", "datasheet_doc", "datasheet_revision"],
+    "license": ["license", "distribution"],
+}
+SIM_FILES = {".py", ".toml", ".md"}  # our code and metadata only: vendor SPICE / IBIS / SIMPLIS files are link-only
 SHA = re.compile(r"^[0-9a-f]{64}$")
+
+
+def verify_sim(errors: list[str], index: dict) -> int:
+    """sim/<manufacturer>/<family>/: model.py + pins.py + part.toml, vendor models link-only."""
+    tomls = common.sim_tomls()
+    for t in tomls:
+        rel = t.parent.relative_to(ROOT).as_posix()
+        d = tomllib.loads(t.read_text())
+        for table, keys in REQUIRED_SIM.items():
+            for k in keys:
+                if not d.get(table, {}).get(k):
+                    errors.append(f"{rel}: missing [{table}].{k}")
+        if d.get("part", {}).get("id") != rel.removeprefix("sim/"):
+            errors.append(f"{rel}: [part].id is not the folder under sim/")
+        for name in ("model.py", "pins.py"):
+            if not (t.parent / name).is_file():
+                errors.append(f"{rel}: {name} missing")
+        if d.get("license", {}).get("distribution") != "ours":
+            errors.append(f"{rel}: [license].distribution must be \"ours\" (our transcription and code)")
+        for vm in d.get("sim", {}).get("vendor_models", []):
+            if vm.get("distribution") != "link-only":
+                errors.append(f"{rel}: vendor model {vm.get('title')} is not link-only")
+            if not re.match(r"https://", vm.get("url", "")) or not re.match(r"https://", vm.get("terms_url", "")):
+                errors.append(f"{rel}: vendor model {vm.get('title')} needs url and terms_url")
+            if not SHA.match(str(vm.get("sha256", ""))) or not vm.get("size_bytes"):
+                errors.append(f"{rel}: vendor model {vm.get('title')} needs sha256 and size_bytes")
+    for f in (ROOT / "sim").rglob("*") if (ROOT / "sim").is_dir() else []:
+        if f.is_file() and "__pycache__" not in f.parts and f.suffix not in SIM_FILES:
+            errors.append(f"sim/: unexpected file {f.relative_to(ROOT)} (vendor models are link-only)")
+    if index.get("sim_count", 0) != len(tomls):
+        errors.append(f"index.json lists {index.get('sim_count', 0)} sim models, found {len(tomls)}")
+    return len(tomls)
 
 
 def tracked() -> list[tuple[str, int]]:
@@ -63,7 +102,7 @@ def main() -> int:
     hashes: dict[str, list[str]] = defaultdict(list)
     per_vendor: dict[str, list[tuple[int, Path]]] = defaultdict(list)
     linked_bytes = checked = 0
-    tomls = sorted(ROOT.glob("*/*/*/part.toml"))
+    tomls = common.part_tomls()
     gen_rows = []
     for t in tomls:
         rel = t.parent.relative_to(ROOT).as_posix()
@@ -118,6 +157,7 @@ def main() -> int:
     index = json.loads((ROOT / "index.json").read_text())
     if index["count"] != len(tomls):
         errors.append(f"index.json lists {index['count']} parts, found {len(tomls)} part.toml")
+    sims = verify_sim(errors, index)
     known = {t.parent.relative_to(ROOT).as_posix() for t in tomls}
     for old, new in (index.get("aliases") or {}).items():
         if new not in known:
@@ -144,12 +184,15 @@ def main() -> int:
     for f, _ in rows:
         if f.lower().endswith((".step", ".stp")) and not f.startswith("fasteners/"):
             errors.append(f"vendor model file tracked by git: {f}")
+        if f.startswith("sim/") and Path(f).suffix not in SIM_FILES:
+            errors.append(f"non-source file tracked under sim/: {f}")
         if f.startswith("downloads/"):
             errors.append(f"downloads/ file tracked by git: {f}")
 
     gen_bytes = sum((ROOT / rel / m["file"]).stat().st_size for rel, m in gen_rows if (ROOT / rel / m.get("file", "")).is_file())
     print(f"{len(tomls)} parts: {len(tomls) - len(gen_rows)} link-only ({linked_bytes / 1e6:.0f} MB of vendor files "
           f"linked, {checked} present in downloads/ and checked), {len(gen_rows)} generated ({gen_bytes / 1e6:.1f} MB STEP)")
+    print(f"{sims} simulation models in sim/ (check them with scripts/check_sim_models.py)")
     if rows:
         print(f"git tracks {len(rows)} files, {tracked_bytes / 1e6:.1f} MB")
     if args.build123d:

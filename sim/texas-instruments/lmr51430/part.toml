@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "texas-instruments/lmr51430"
+name = "LMR51430"
+manufacturer = "Texas Instruments"
+mpn = ["LMR51430*"]
+mpns_for = ["LMR51430XDDCR"]
+category = "power"
+subcategory = "buck"
+description = "4.5 V to 36 V, 3 A synchronous buck converter, SOT-23-6"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "averaged"
+has = ["pin data", "rails", "configuration checks", "spice (averaged)"]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/lmr51430.pdf"
+datasheet_doc = "SLUSEF4A"
+datasheet_revision = "A, November 2022"
+vendor_models_note = "TI lists no PSpice, TINA or SIMPLIS model for the LMR51430 (product support page, checked 2026-12-11)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

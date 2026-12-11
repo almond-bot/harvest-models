@@ -13,10 +13,14 @@ files.
   coupling nuts, washers) are generated from the ISO/DIN standards' dimension tables by Harvest's
   fastener generator (build123d). Their STEP files are committed. Belmetric product pages are
   listed as places to buy them, with Belmetric's SKU, material and finish.
+- **Simulation models** (`sim/`) are part models of ICs for circuit-synth's board simulator
+  (`cs sim`): pin data, configuration checks and, for some power parts, behavioural SPICE. They are
+  our transcriptions of the manufacturers' data sheets and our code. Vendor SPICE / IBIS models are
+  only linked, with their hash.
 
 <!-- stats:start -->
 
-Generated 2026-12-09: **269 parts**: 111 vendor parts linked (1001 MB of vendor STEP, downloaded on use, not stored here) and 158 generated standard fasteners (7.0 MB of STEP, committed).
+Generated 2026-12-11: **269 parts**: 111 vendor parts linked (1001 MB of vendor STEP, downloaded on use, not stored here) and 158 generated standard fasteners (7.0 MB of STEP, committed).
 
 | source | parts | vendor files (linked) | categories |
 |---|---:|---:|---|
@@ -24,6 +28,15 @@ Generated 2026-12-09: **269 parts**: 111 vendor parts linked (1001 MB of vendor 
 | fasteners (generated) | 158 | none (generated) | button-head-screws 37, coupling-nuts 3, flat-head-screws 32, nuts 13, set-screws 30, socket-head-cap-screws 37, washers 6 |
 | myactuator | 38 | 308 MB | actuators 38 |
 | stereolabs | 42 | 356 MB | cables 6, capture-cards 4, compute 5, mono-cameras 12, mounts 1, stereo-cameras 14 |
+
+**9 simulation models** (`sim/`, ours, for circuit-synth's `cs sim`; 6 vendor SPICE / IBIS / SIMPLIS models linked, not stored here).
+
+| manufacturer | models | fidelity |
+|---|---:|---|
+| Abracon | 1 | ABM8-272-T3 (pin data) |
+| Panasonic | 1 | AQY212GS (behavioural) |
+| Raspberry Pi | 1 | RP2354 (pin data) |
+| Texas Instruments | 6 | DRV8245-Q1 (pin data), ISO1044 (pin data), LM74502-Q1 (behavioural), LMR51430 (averaged), TLV755P (pin data), UCC33420-Q1 (pin data) |
 
 <!-- stats:end -->
 
@@ -44,6 +57,52 @@ When a download fails: a changed file is refused ("the vendor changed this file"
 with `harvest library fetch <part> --accept-changed`, which pins the new hash in your library);
 a blocked or dead link explains where to get the file by hand, and
 `harvest library fetch <part> --file <path>` checks and caches what you downloaded.
+
+## Simulation models
+
+`sim/<manufacturer>/<part-family>/` holds models of ICs for the board simulator of
+[circuit-synth](https://github.com/almond-bot-research/circuit-synth) (`cs sim check`, `cs sim analog`).
+circuit-synth has models of many parts built in; these cover ICs it does not, written the same way.
+
+| file | contents |
+|---|---|
+| `pins.py` | `DOC` (data sheet number and revision) and `PINS`: per pin its kind, operating range and absolute maximum, logic levels (numbers or expressions of the part's supply pins), decoupling, internal pulls, and a note citing the table or section each number comes from. `NOTES` lists what else the data sheet says and what it leaves out: a limit the data sheet does not give is never guessed, the note says so |
+| `model.py` | a registered `PartModel`: name, MPN patterns, summary, the pins, `Param.of(min, typ, max, source)` parameters, and a `Fidelity` saying what it captures and omits. Where the data sheet supports it: the rails the part makes, facts computed from the netlist (dividers, straps, components) and checks against the data sheet; a SPICE model for some power parts |
+| `part.toml` | `[part]` id, name, manufacturer, `mpn` patterns, `mpns_for` (part numbers it was tested on), category; `[sim]` kind (`boardsim`), fidelity, data sheet URL, number and revision, and `[[sim.vendor_models]]`; `[license]` |
+
+**Fidelity** (also printed by `cs sim models`): `pin data` (pins, rails and configuration checks, no
+SPICE), `behavioural` (a SPICE model of the part's comparators, timers, switches and drives, each
+threshold and delay a corner parameter from the data sheet), `averaged` (circuit-synth's averaged
+converter model with the part's own parameters).
+
+**Licence.** `pins.py` and `model.py` are ours (MIT): facts transcribed from the public data sheets
+and the code around them. The data sheets are not copied here. Vendor simulation models (TI PSpice,
+IBIS, SIMPLIS) are listed under `[[sim.vendor_models]]` with their URL, sha256, size and the vendor's
+terms, `distribution = "link-only"`; they are never committed, and the circuit-synth models do not
+use them.
+
+**Use.** Point circuit-synth at the folder (circuit-synth's own models win when both match a part):
+
+```sh
+CS_SIM_MODEL_PATH=/path/to/harvest-models/sim cs sim check designs/my_board
+cs sim models                                      # lists them with their fidelity
+```
+
+Harvest collects every enabled catalog's `sim/` (`harvest.library.sim_models.sim_model_paths()`) for
+`CS_SIM_MODEL_PATH` when it runs the simulator, `harvest library sim-models` lists them, and library search marks parts that
+have one (`harvest library search --sim`). A part without a model is not checked by the simulator;
+write one in this format (copy a folder of the same kind of part) and open a pull request.
+
+Checking them (circuit-synth's environment, the Almond fork with `CS_SIM_MODEL_PATH`):
+
+```sh
+uv run --project <circuit-synth> python scripts/check_sim_models.py [--designs ~/circuits-py/designs]
+```
+
+loads every model with circuit-synth's `load_path`, checks each `part.toml` against its model and
+its MPN patterns against `mpns_for`, runs each model on a block of a real design (sim/tests/blocks.py)
+and the SPICE models under ngspice, and with `--designs` runs `cs sim check` on copies of the designs
+that have a `sim/board.toml`.
 
 ## Terms
 
@@ -72,10 +131,13 @@ fasteners/<category>/<standard-size>/   generated, e.g. fasteners/socket-head-ca
     <slug>.step                         the generated model (threads cosmetic: shank / bore at the nominal diameter)
     part.toml                           [model] generator + params, [purchase] options (Belmetric SKUs)
     .harvest/preview.png
-index.json                              every part (search index), plus aliases for moved parts
+index.json                              every part (search index), aliases for moved parts, and sim_models
 link-check.json                         the last scripts/check-links.py run
+sim/<manufacturer>/<part-family>/       simulation models for circuit-synth (see "Simulation models")
+    pins.py  model.py  part.toml
+sim/tests/                              their tests (scripts/check_sim_models.py)
 unavailable.json                        what could not be collected, per source, and why
-scripts/                                collect, fasteners, thumbs, verify, check-links
+scripts/                                collect, fasteners, thumbs, verify, check-links, check_sim_models
 downloads/                              (git-ignored) vendor files fetched by collect.py, to hash and render them
 ```
 
@@ -105,7 +167,8 @@ python3 scripts/collect.py --recheck          # re-download and compare hashes (
 python3 scripts/thumbs.py                     # previews for vendor parts (needs uv + a Harvest checkout)
 uv run --project <harvest>/engine python scripts/fasteners.py [--force]   # generated fasteners + previews
 python3 scripts/check-links.py [--pages]      # one GET (first 1 KB) per link: ok / changed / blocked / dead
-python3 scripts/verify.py [--generated]       # metadata, pins, downloads/ hashes, tracked files
+python3 scripts/verify.py [--generated]       # metadata, pins, downloads/ hashes, tracked files, sim/ metadata
+uv run --project <circuit-synth> python scripts/check_sim_models.py   # sim models against circuit-synth
 ```
 
 Politeness: one request at a time, at least 1.5 s between requests per host (5 s for aifitlab,

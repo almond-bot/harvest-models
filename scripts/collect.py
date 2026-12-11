@@ -32,6 +32,7 @@ from pathlib import Path
 
 sys.path[:0] = [str(Path(__file__).parent), str(Path(__file__).parent / "sources")]
 
+import common  # noqa: E402
 from common import (  # noqa: E402
     CACHE, CATEGORY_MAP, COLLECTOR_VERSION, DOWNLOADS, HEADER, ROOT, TERMS, FetchError, Item, dumps_toml, fetch,
     is_step, load_json, safe_filename, sha256_bytes, sha256_file, zip_members,
@@ -259,7 +260,7 @@ def collect_item(item: Item, recheck: bool, seen: dict[str, str]) -> tuple[str, 
 
 def build_index() -> list[dict]:
     parts = []
-    for toml_path in sorted(ROOT.glob("*/*/*/part.toml")):
+    for toml_path in common.part_tomls():
         d = read_part(toml_path)
         if not d:
             continue
@@ -303,7 +304,40 @@ def build_index() -> list[dict]:
     return parts
 
 
-def write_index(parts: list[dict]) -> None:
+def build_sim_index() -> list[dict]:
+    """Rows for the simulation models in sim/<manufacturer>/<family>/ (see README "Simulation models")."""
+    rows = []
+    for toml_path in common.sim_tomls():
+        d = tomllib.loads(toml_path.read_text())
+        pdir = toml_path.parent.relative_to(ROOT).as_posix()
+        p, s, lic = d.get("part", {}), d.get("sim", {}), d.get("license", {})
+        rows.append({
+            "id": p.get("id") or pdir.removeprefix("sim/"),
+            "path": pdir,
+            "name": p.get("name"),
+            "manufacturer": p.get("manufacturer"),
+            "mpn": p.get("mpn", []),
+            "mpns_for": p.get("mpns_for", []),
+            "category": p.get("category"),
+            "subcategory": p.get("subcategory"),
+            "description": p.get("description"),
+            "kind": s.get("kind"),
+            "fidelity": s.get("fidelity"),
+            "has": s.get("has", []),
+            "model": f"{pdir}/{s.get('model', 'model.py')}",
+            "pins": f"{pdir}/{s.get('pins', 'pins.py')}",
+            "datasheet_url": s.get("datasheet_url"),
+            "datasheet_doc": s.get("datasheet_doc"),
+            "datasheet_revision": s.get("datasheet_revision"),
+            "vendor_models": [{k: v.get(k) for k in ("title", "kind", "url", "sha256", "size_bytes", "terms_url",
+                                                    "distribution")} for v in s.get("vendor_models", [])],
+            "license": lic.get("license"),
+        })
+    return rows
+
+
+def write_index(parts: list[dict], sim: list[dict] | None = None) -> None:
+    sim = build_sim_index() if sim is None else sim
     by_vendor: dict[str, dict] = {}
     for p in parts:
         key = "fasteners (generated)" if p.get("model") == "generated" else p["vendor"]
@@ -323,12 +357,14 @@ def write_index(parts: list[dict]) -> None:
         "terms": {k: {kk: vv for kk, vv in t.items() if kk != "license"} for k, t in TERMS.items()},
         "aliases": dict(sorted(aliases.items())),
         "parts": parts,
+        "sim_count": len(sim),
+        "sim_models": sim,
     }
     (ROOT / "index.json").write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n")
-    write_readme_stats(parts, by_vendor)
+    write_readme_stats(parts, by_vendor, sim)
 
 
-def write_readme_stats(parts: list[dict], by_vendor: dict) -> None:
+def write_readme_stats(parts: list[dict], by_vendor: dict, sim: list[dict] | None = None) -> None:
     """Regenerate the README section between the stats markers."""
     readme = ROOT / "README.md"
     if not readme.is_file():
@@ -348,6 +384,17 @@ def write_readme_stats(parts: list[dict], by_vendor: dict) -> None:
         cats = ", ".join(f"{c} {n}" for c, n in sorted(d["categories"].items()))
         size = f"{d['download_bytes'] / 1e6:.0f} MB" if d["download_bytes"] else "none (generated)"
         lines.append(f"| {v} | {d['parts']} | {size} | {cats} |")
+    if sim:
+        by_mfr: dict[str, list[dict]] = {}
+        for s in sim:
+            by_mfr.setdefault(s.get("manufacturer") or s["path"].split("/")[1], []).append(s)
+        linked = sum(len(s.get("vendor_models") or []) for s in sim)
+        lines += ["", f"**{len(sim)} simulation models** (`sim/`, ours, for circuit-synth's `cs sim`; "
+                  f"{linked} vendor SPICE / IBIS / SIMPLIS models linked, not stored here).", "",
+                  "| manufacturer | models | fidelity |", "|---|---:|---|"]
+        for mfr, rows in sorted(by_mfr.items()):
+            fid = ", ".join(f"{r['name']} ({r['fidelity']})" for r in sorted(rows, key=lambda r: r["name"]))
+            lines.append(f"| {mfr} | {len(rows)} | {fid} |")
     lines += ["", b]
     start, end = text.index(a), text.index(b) + len(b)
     readme.write_text(text[:start] + "\n".join(lines) + text[end:])
@@ -363,7 +410,7 @@ def main() -> int:
 
     unavailable: dict[str, list] = {}
     seen: dict[str, str] = {}
-    for toml_path in ROOT.glob("*/*/*/part.toml"):  # known hashes -> owning part (for dedupe)
+    for toml_path in common.part_tomls():  # known hashes -> owning part (for dedupe)
         d = read_part(toml_path)
         sha = d.get("model", {}).get("sha256")
         if sha:

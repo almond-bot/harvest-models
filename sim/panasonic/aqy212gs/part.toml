@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "panasonic/aqy212gs"
+name = "AQY212GS"
+manufacturer = "Panasonic"
+mpn = ["AQY212GS*"]
+mpns_for = ["AQY212GSX"]
+category = "relay"
+subcategory = "solid-state-relay"
+description = "PhotoMOS solid-state relay, 1 Form A, 60 V, 1.0 A, SOP4"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "behavioural"
+has = ["pin data", "configuration checks", "spice (behavioural)"]
+datasheet_url = "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy212gsx"
+datasheet_doc = "ASCTB133E 202601"
+datasheet_revision = "2026.1"
+vendor_models_note = "Panasonic offers no SPICE model for this PhotoMOS on its product page (CAD downloads only)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

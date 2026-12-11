@@ -1,0 +1,48 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "texas-instruments/tlv755p"
+name = "TLV755P"
+manufacturer = "Texas Instruments"
+mpn = ["TLV755*P*"]
+mpns_for = ["TLV75533PDBVR"]
+category = "power"
+subcategory = "ldo"
+description = "500 mA low-dropout regulator, fixed output, 1.45 V to 5.5 V input"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "pin data"
+has = ["pin data", "rails", "configuration checks"]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+datasheet_doc = "SBVS320D"
+datasheet_revision = "D, September 2024"
+
+[[sim.vendor_models]]
+title = "TLV75533P PSpice Transient Model"
+kind = "pspice"
+url = "https://www.ti.com/lit/zip/SBVM835"
+file = "SBVM835.ZIP"
+sha256 = "01e210d1f719d37c96a0dbdd749034ebbc1591475cf4465a9c1dfd9caead96e0"
+size_bytes = 39770
+terms_url = "https://www.ti.com/legal/terms-conditions/terms-of-use.html"
+distribution = "link-only"
+note = "OrCAD PSpice project; encrypted model (not readable by ngspice)"
+
+[[sim.vendor_models]]
+title = "TLV75533P Unencrypted PSpice Transient Model"
+kind = "pspice"
+url = "https://www.ti.com/lit/zip/SBVM831"
+file = "SBVM831.ZIP"
+sha256 = "2792e5695c960b7823bf63bb137a50e28abbce25979031886d901036fcadb0d6"
+size_bytes = 2963
+terms_url = "https://www.ti.com/legal/terms-conditions/terms-of-use.html"
+distribution = "link-only"
+note = "TLV75533P_TRANS.lib; not used by the boardsim model"
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

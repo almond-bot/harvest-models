@@ -36,6 +36,7 @@ from collections import defaultdict, deque
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import common  # noqa: E402
 from common import ROOT, quote_url  # noqa: E402
 
 USER_AGENT = "Harvest-catalog-link-check (+https://github.com/almond-bot/harvest)"
@@ -54,7 +55,7 @@ def targets(pages: bool, only: str | None) -> list[dict]:
         if part not in r["parts"]:
             r["parts"].append(part)
 
-    for t in sorted(ROOT.glob("*/*/*/part.toml")):
+    for t in common.part_tomls():
         rel = t.parent.relative_to(ROOT).as_posix()
         if only and only not in rel:
             continue
