@@ -88,9 +88,10 @@ CS_SIM_MODEL_PATH=/path/to/harvest-models/sim cs sim check designs/my_board
 cs sim models                                      # lists them with their fidelity
 ```
 
-Harvest collects every enabled catalog's `sim/` (`harvest.library.sim_models.sim_model_paths()`) for
-`CS_SIM_MODEL_PATH` when it runs the simulator, `harvest library sim-models` lists them, and library search marks parts that
-have one (`harvest library search --sim`). A part without a model is not checked by the simulator;
+With Harvest: `harvest library sim-models` lists the models of every enabled catalog, your library's
+`sim/` and the project's `sim_models/`; `--paths` prints those folders for `CS_SIM_MODEL_PATH`
+(`harvest.library.sim_models.sim_model_paths()` in Python); library search marks parts that have a
+model (`harvest library search --sim`, a "sim model" badge in the Library tab). A part without a model is not checked by the simulator;
 write one in this format (copy a folder of the same kind of part) and open a pull request.
 
 Checking them (circuit-synth's environment, the Almond fork with `CS_SIM_MODEL_PATH`):
