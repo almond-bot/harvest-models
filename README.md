@@ -13,14 +13,15 @@ files.
   coupling nuts, washers) are generated from the ISO/DIN standards' dimension tables by Harvest's
   fastener generator (build123d). Their STEP files are committed. Belmetric product pages are
   listed as places to buy them, with Belmetric's SKU, material and finish.
-- **Simulation models** (`sim/`) are part models of ICs for circuit-synth's board simulator
-  (`cs sim`): pin data, configuration checks and, for some power parts, behavioural SPICE. They are
+- **Simulation models** (`sim/`) are part models of ICs, diodes and relays for circuit-synth's board
+  simulator (`cs sim`): pin data, configuration checks and, for power, protection and switching
+  parts, behavioural SPICE. They are
   our transcriptions of the manufacturers' data sheets and our code. Vendor SPICE / IBIS models are
   only linked, with their hash.
 
 <!-- stats:start -->
 
-Generated 2026-12-11: **269 parts**: 111 vendor parts linked (1001 MB of vendor STEP, downloaded on use, not stored here) and 158 generated standard fasteners (7.0 MB of STEP, committed).
+Generated 2026-12-12: **269 parts**: 111 vendor parts linked (1001 MB of vendor STEP, downloaded on use, not stored here) and 158 generated standard fasteners (7.0 MB of STEP, committed).
 
 | source | parts | vendor files (linked) | categories |
 |---|---:|---:|---|
@@ -29,14 +30,21 @@ Generated 2026-12-11: **269 parts**: 111 vendor parts linked (1001 MB of vendor 
 | myactuator | 38 | 308 MB | actuators 38 |
 | stereolabs | 42 | 356 MB | cables 6, capture-cards 4, compute 5, mono-cameras 12, mounts 1, stereo-cameras 14 |
 
-**9 simulation models** (`sim/`, ours, for circuit-synth's `cs sim`; 6 vendor SPICE / IBIS / SIMPLIS models linked, not stored here).
+**20 simulation models** (`sim/`, ours, for circuit-synth's `cs sim`; 6 vendor SPICE / IBIS / SIMPLIS models linked, not stored here).
 
 | manufacturer | models | fidelity |
 |---|---:|---|
 | Abracon | 1 | ABM8-272-T3 (pin data) |
+| Diodes Incorporated | 1 | SMBJ33CA-13-F (data sheet fit) |
+| Littelfuse | 3 | SMBJ26A (data sheet fit), SMBJ33CA (data sheet fit), SMCJ30A (data sheet fit) |
+| Omron | 1 | G2RL-2 DC24 (behavioural) |
 | Panasonic | 1 | AQY212GS (behavioural) |
 | Raspberry Pi | 1 | RP2354 (pin data) |
-| Texas Instruments | 6 | DRV8245-Q1 (pin data), ISO1044 (pin data), LM74502-Q1 (behavioural), LMR51430 (averaged), TLV755P (pin data), UCC33420-Q1 (pin data) |
+| Texas Instruments | 7 | DRV8245-Q1 (pin data), ISO1044 (pin data), LM74502-Q1 (behavioural), LMR50410-Q1 (averaged), LMR51430 (averaged), TLV755P (pin data), UCC33420-Q1 (pin data) |
+| Toshiba | 1 | TLP172AM (behavioural) |
+| Vishay | 1 | B340A (data sheet fit) |
+| WIZnet | 1 | W5500 (pin data) |
+| onsemi | 2 | 1N4148WS (data sheet fit), BAT54S (data sheet fit) |
 
 <!-- stats:end -->
 
@@ -60,7 +68,7 @@ a blocked or dead link explains where to get the file by hand, and
 
 ## Simulation models
 
-`sim/<manufacturer>/<part-family>/` holds models of ICs for the board simulator of
+`sim/<manufacturer>/<part-family>/` holds models of ICs, diodes and relays for the board simulator of
 [circuit-synth](https://github.com/almond-bot-research/circuit-synth) (`cs sim check`, `cs sim analog`).
 circuit-synth has models of many parts built in; these cover ICs it does not, written the same way.
 
@@ -73,7 +81,9 @@ circuit-synth has models of many parts built in; these cover ICs it does not, wr
 **Fidelity** (also printed by `cs sim models`): `pin data` (pins, rails and configuration checks, no
 SPICE), `behavioural` (a SPICE model of the part's comparators, timers, switches and drives, each
 threshold and delay a corner parameter from the data sheet), `averaged` (circuit-synth's averaged
-converter model with the part's own parameters).
+converter model with the part's own parameters), `data sheet fit` (a diode: a SPICE diode fitted through
+the data sheet's forward-voltage points, capacitance and breakdown, with circuit-synth's diode checks
+of reverse or stand-off voltage, forward drop and leakage).
 
 **Licence.** `pins.py` and `model.py` are ours (MIT): facts transcribed from the public data sheets
 and the code around them. The data sheets are not copied here. Vendor simulation models (TI PSpice,

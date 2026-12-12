@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "littelfuse/smbj26a"
+name = "SMBJ26A"
+manufacturer = "Littelfuse"
+mpn = ["SMBJ26A", "SMBJ26A-*", "SMBJ26AHE3*"]
+mpns_for = ["SMBJ26A"]
+category = "protection"
+subcategory = "tvs"
+description = "26 V stand-off, 600 W unidirectional TVS diode, SMB (DO-214AA)"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "data sheet fit"
+has = ["pin data", "configuration checks", "spice (diode fit)"]
+datasheet_url = "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smbj/smbj26a"
+datasheet_doc = "Littelfuse SMBJ series data sheet"
+datasheet_revision = "JC.07/04/25 v4"
+vendor_models_note = "Littelfuse publishes no SPICE model on the SMBJ26A product page (checked 2026-12-12)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

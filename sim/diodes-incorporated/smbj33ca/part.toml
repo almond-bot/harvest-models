@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "diodes-incorporated/smbj33ca"
+name = "SMBJ33CA-13-F"
+manufacturer = "Diodes Incorporated"
+mpn = ["SMBJ33CA-13*", "SMBJ33CA-7*"]
+mpns_for = ["SMBJ33CA-13-F"]
+category = "protection"
+subcategory = "tvs"
+description = "33 V stand-off, 600 W bidirectional TVS diode, SMB (DO-214AA)"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "data sheet fit"
+has = ["pin data", "configuration checks", "spice (diode fit)"]
+datasheet_url = "https://www.diodes.com/assets/Datasheets/ds19002.pdf"
+datasheet_doc = "DS19002"
+datasheet_revision = "Rev. 20 - 2, May 2017"
+vendor_models_note = "Diodes Incorporated publishes SPICE models for some TVS parts; none was found for the SMBJ33CA (checked 2026-12-12)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

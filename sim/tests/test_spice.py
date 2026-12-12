@@ -82,3 +82,62 @@ def test_lmr51430_starts_at_its_enable_threshold(tmp_path, loaded):
     assert m.at(p, "v5v_buck", 19e-3) == pytest.approx(f["vout"].nom, rel=0.015)
     rise = m.cross(p, "v5v_buck", 0.9 * f["vout"].nom) - m.cross(p, "v5v_buck", 0.1 * f["vout"].nom)
     assert f["tss"].lo * 0.6 < rise < f["tss"].hi
+
+
+def test_lmr50410_regulates_its_fixed_output(tmp_path, loaded):
+    board, an = setup(tmp_path, blocks.BUCK_3V3, inputs(V5V=(4.6, 5.0, 5.4)))
+    deck = Deck(board, Corner())
+    deck.include("buck_3v3.*")
+    deck.vsource("tb_in", "V5V", "PWL(0 0 1m 5)")
+    deck.rload("tb_load", "V3V3", 3.3 / 0.8)  # 0.8 A
+    p = simulate(deck, ".tran 2u 8m", save=["v(v3v3)"])
+    assert m.at(p, "v3v3", 7.5e-3) == pytest.approx(3.3, rel=0.015)
+    rise = m.cross(p, "v3v3", 0.9 * 3.3) - m.cross(p, "v3v3", 0.1 * 3.3)
+    assert 0.5e-3 < rise < 3e-3  # tSS 1.8 ms typ
+
+
+def test_tlp172am_closes_the_termination(tmp_path, loaded):
+    board, an = setup(tmp_path, blocks.TERMINATION, inputs(V3V3=(3.25, 3.3, 3.35)))
+    model = an.model(board.parts["U14"])
+    deck = Deck(board, Corner())
+    deck.include("can_0_term*")
+    deck.vsource("tb_v3", "V3V3", 3.3)
+    deck.vsource("tb_en", "CAN0_TERM_EN", "PWL(0 0 1m 0 1.001m 3.3 6m 3.3 6.001m 0)")
+    deck.vsource("tb_h", "CAN0_H", 2.0)
+    deck.vsource("tb_l", "CAN0_L", 0.0)
+    p = simulate(deck, ".tran 5u 10m", save=["v(can0_term)", "i(vu14_if)"])
+    # closed: 2 V across 120 ohm + RON (1 ohm typ): the switch side of the resistor sits near CAN0_L
+    assert m.at(p, "can0_term", 5e-3) < 0.05
+    assert m.at(p, "can0_term", 0.5e-3) > 1.9
+    on = m.cross(p, "can0_term", 1.0, rising=False) - 1e-3
+    assert 0.5 * model.params["t_on"].typ < on < model.params["t_on"].hi
+    # LED current from the VF fit: (3.3 V - about 1.2 V) / 330 ohm
+    assert 5e-3 < abs(m.at(p, "i(vu14_if)", 5e-3)) < 7.5e-3
+
+
+def test_g2rl_pulls_in_on_the_charge_pump_and_drops_out_when_it_stops(tmp_path, loaded):
+    board, an = setup(tmp_path, blocks.RELAY_PUMP, inputs(V24=(18.0, 24.0, 29.5)))
+    deck = Deck(board, Corner())
+    deck.include("k_sw*", "sw_en*")
+    deck.vsource("tb_v24", "V24", 24.0)
+    deck.vsource("tb_estop", "/ESTOP_OK", 24.0)
+    deck.rload("tb_seal", "/SEAL_FEED", 2.4e3)
+    # GPIO20: 10 kHz, 3.3 V, through its ~50 ohm driver, for 60 ms
+    deck.vsource("tb_pump", "SW_EN_PUMP", "PULSE(0 3.3 1m 10n 10n 50u 100u 600)")
+    p = simulate(deck, ".tran 2u 100m", save=["v(sw_en_gate)", "v(seal_feed)", "v(k_sw_coil)"])
+    assert m.vmin(p, "sw_en_gate", 30e-3, 60e-3) > 2.0  # pumped gate holds Q2 on
+    assert m.at(p, "seal_feed", 55e-3) == pytest.approx(24.0, abs=0.1)  # K2 pole A closed
+    t_on = m.cross(p, "seal_feed", 12.0)
+    assert t_on < 20e-3
+    t_off = m.cross(p, "seal_feed", 12.0, rising=False, after=61e-3) - 61e-3
+    assert t_off < 25e-3  # README: K2 drops within about 10 .. 20 ms of the pump stopping
+
+
+def test_smbj26a_clamps_above_its_breakdown(tmp_path, loaded):
+    board, an = setup(tmp_path, blocks.DIODES, inputs(**{"/V24": (18.0, 24.0, 29.5), "V24": (18.0, 24.0, 29.5)}))
+    deck = Deck(board, Corner())
+    deck.include("tvs_24v")
+    deck.vsource("tb_src", "TB_SRC", 40.0)
+    deck.add("Rtb_src tb_src " + deck.node("/V24") + " 100")
+    p = simulate(deck, ".tran 1u 100u", save=["v(v24)"])
+    assert 28.9 < m.at(p, "v24", 90e-6) < 32.0  # VBR 28.9 .. 31.9 V at 1 mA, about 0.1 A here

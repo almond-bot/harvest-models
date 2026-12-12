@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "littelfuse/smcj30a"
+name = "SMCJ30A"
+manufacturer = "Littelfuse"
+mpn = ["SMCJ30A", "SMCJ30A-*", "SMCJ30AHE3*"]
+mpns_for = ["SMCJ30A"]
+category = "protection"
+subcategory = "tvs"
+description = "30 V stand-off, 1500 W unidirectional TVS diode, SMC (DO-214AB)"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "data sheet fit"
+has = ["pin data", "configuration checks", "spice (diode fit)"]
+datasheet_url = "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smcj/smcj30a"
+datasheet_doc = "Littelfuse SMCJ series data sheet"
+datasheet_revision = "revised 11/20/15"
+vendor_models_note = "Littelfuse publishes no SPICE model on the SMCJ30A product page (checked 2026-12-12)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

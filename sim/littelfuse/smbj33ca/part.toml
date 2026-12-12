@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "littelfuse/smbj33ca"
+name = "SMBJ33CA"
+manufacturer = "Littelfuse"
+mpn = ["SMBJ33CA", "SMBJ33CAHE3*", "SMBJ33CA-E3*"]
+mpns_for = ["SMBJ33CA"]
+category = "protection"
+subcategory = "tvs"
+description = "33 V stand-off, 600 W bidirectional TVS diode, SMB (DO-214AA)"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "data sheet fit"
+has = ["pin data", "configuration checks", "spice (diode fit)"]
+datasheet_url = "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smbj/smbj33ca"
+datasheet_doc = "Littelfuse SMBJ series data sheet"
+datasheet_revision = "JC.07/04/25 v4"
+vendor_models_note = "Littelfuse publishes no SPICE model on the SMBJ33CA product page (checked 2026-12-12)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

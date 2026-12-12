@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "vishay/b340a"
+name = "B340A"
+manufacturer = "Vishay"
+mpn = ["B340A", "B340A-E3*", "B340A-M3*", "B340AHE3*"]
+mpns_for = ["B340A-E3/61T"]
+category = "diode"
+subcategory = "schottky"
+description = "40 V, 3 A Schottky rectifier, SMA (DO-214AC)"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "data sheet fit"
+has = ["pin data", "rails", "configuration checks", "spice (diode fit)"]
+datasheet_url = "https://www.vishay.com/doc?88896"
+datasheet_doc = "Vishay 88896"
+datasheet_revision = "08-Mar-2021"
+vendor_models_note = "Vishay's B340A product page offers no SPICE model (checked 2026-12-12)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

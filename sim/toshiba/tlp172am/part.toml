@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "toshiba/tlp172am"
+name = "TLP172AM"
+manufacturer = "Toshiba"
+mpn = ["TLP172AM*"]
+mpns_for = ["TLP172AM(TPR,E"]
+category = "relay"
+subcategory = "solid-state-relay"
+description = "photorelay, 1 Form A, 60 V, 0.5 A, 4-pin SO6"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "behavioural"
+has = ["pin data", "configuration checks", "spice (behavioural)"]
+datasheet_url = "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/isolators-solid-state-relays/photorelay-mosfet-output/detail.TLP172AM.html"
+datasheet_doc = "TLP172AM data sheet"
+datasheet_revision = "Rev. 11.0.A, 2026-04-07"
+vendor_models_note = "Toshiba offers no SPICE model for this photorelay on its product page."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

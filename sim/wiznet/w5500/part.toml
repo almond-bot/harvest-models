@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "wiznet/w5500"
+name = "W5500"
+manufacturer = "WIZnet"
+mpn = ["W5500*"]
+mpns_for = ["W5500"]
+category = "interface"
+subcategory = "ethernet"
+description = "hardwired TCP/IP Ethernet controller, 10/100 PHY, SPI, LQFP-48"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "pin data"
+has = ["pin data", "configuration checks"]
+datasheet_url = "https://docs.wiznet.io/img/products/w5500/W5500_ds_v110e.pdf"
+datasheet_doc = "W5500 Datasheet"
+datasheet_revision = "Version 1.1.0"
+vendor_models_note = "No vendor simulation model is used or linked."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

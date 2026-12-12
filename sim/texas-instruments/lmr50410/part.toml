@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "texas-instruments/lmr50410"
+name = "LMR50410-Q1"
+manufacturer = "Texas Instruments"
+mpn = ["LMR50410*"]
+mpns_for = ["LMR50410Y3FQDBVRQ1"]
+category = "power"
+subcategory = "buck"
+description = "4 V to 36 V, 1 A synchronous buck converter, 2.1 MHz, adjustable or fixed 3.3 V / 5 V, SOT-23-6"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "averaged"
+has = ["pin data", "rails", "configuration checks", "spice (averaged)"]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/lmr50410-q1.pdf"
+datasheet_doc = "SLUSDW4A"
+datasheet_revision = "A, November 2020"
+vendor_models_note = "No vendor SPICE model is used or linked (circuit-synth does not use TI's encrypted PSpice models)."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

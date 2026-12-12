@@ -21,7 +21,7 @@ def rows(report, ref: str) -> dict[str, object]:
     """Results whose name starts with the reference, keyed by the text after the part."""
     out = {}
     for r in report.rows:
-        if r.name.startswith(f"{ref} "):
+        if r.name.startswith(f"{ref} ") and ": " in r.name:
             out[r.name.split(": ", 1)[1]] = r
     return out
 
@@ -131,3 +131,61 @@ def test_aqy212_led_current_and_output(tmp_path, loaded):
     assert r["voltage across the output"].status == PASS  # 30 V <= 48 V
     an, rep = run(tmp_path / "hi", blocks.SSR, inputs(V5V=(4.75, 5.0, 5.25), V24=(40.0, 48.0, 55.0)))
     assert rows(rep, "U1")["voltage across the output"].status == WARN
+
+
+def test_lmr50410_fixed_output_and_checks(tmp_path, loaded):
+    an, rep = run(tmp_path, blocks.BUCK_3V3, inputs(V5V=(4.6, 5.0, 5.4)))
+    rail = an.rail("V3V3")
+    assert (rail.vmin, rail.vnom, rail.vmax) == pytest.approx((3.25, 3.3, 3.35))  # Y3F, 7.5
+    f = an.facts(an.board.parts["U2"])
+    assert f["fsw"].nom == pytest.approx(2.1e6)
+    r = rows(rep, "U2")
+    for name in ("input voltage range", "EN", "bootstrap capacitor", "inductance against table 9-1",
+                 "output capacitance against table 9-1", "input capacitance"):
+        assert r[name].status == PASS, (name, r[name])
+    _an, rep = run(tmp_path / "hi", blocks.BUCK_3V3, inputs(V5V=(30.0, 36.0, 40.0)))
+    assert rows(rep, "U2")["input voltage range"].status == FAIL
+
+
+def test_w5500_bias_parts_and_straps(tmp_path, loaded):
+    _an, rep = run(tmp_path, blocks.ETHERNET, inputs(V3V3=(3.2, 3.3, 3.4)))
+    r = rows(rep, "U3")
+    for name in ("EXRES1 reference resistor", "TOCAP reference capacitor", "1V2O regulator capacitor", "VBG floating",
+                 "RSVD pin 23", "PHY mode (PMODE[2:0])"):
+        assert r[name].status == PASS, (name, r[name])
+    assert "111" in r["PHY mode (PMODE[2:0])"].value
+    assert r["RSTn power-on delay"].status == INFO
+    wrong = [dict(p, value="12kΩ ±1% 100mW") if p["ref"] == "R6" else p for p in blocks.ETHERNET]
+    _an, rep = run(tmp_path / "r", wrong, inputs(V3V3=(3.2, 3.3, 3.4)))
+    assert rows(rep, "U3")["EXRES1 reference resistor"].status == FAIL
+
+
+def test_tlp172am_led_current_through_a_low_side_switch(tmp_path, loaded):
+    _an, rep = run(tmp_path, blocks.TERMINATION, inputs(V3V3=(3.25, 3.3, 3.35)))
+    r = rows(rep, "U14")
+    assert r["LED current"].status == PASS  # (3.25 - 1.4) / 333 .. (3.35 - 1.1) / 327: 5.6 .. 6.9 mA
+    # the LED and its resistor pull the FET's drain up: no open-drain finding on the cathode net
+    assert not any(x.status == FAIL and x.check == "opendrain" and "LED_K" in x.name for x in rep.rows)
+    strong = [dict(p, value="68Ω ±1% 100mW") if p["ref"] == "R49" else p for p in blocks.TERMINATION]
+    _an, rep = run(tmp_path / "s", strong, inputs(V3V3=(3.25, 3.3, 3.35)))
+    assert rows(rep, "U14")["LED current"].status == FAIL  # up to 33 mA > 30 mA
+
+
+def test_tvs_stand_off_and_schottky_reverse_voltage(tmp_path, loaded):
+    _an, rep = run(tmp_path, blocks.DIODES, inputs(**{"/V24": (18.0, 24.0, 29.5), "V24": (18.0, 24.0, 29.5)}))
+    assert rows(rep, "D7")["stand-off voltage"].status == FAIL  # SMBJ26A: 29.5 V > 26 V
+    assert rows(rep, "D5")["stand-off voltage"].status == PASS  # SMCJ30A: 29.5 V <= 30 V
+    assert rows(rep, "D12")["stand-off voltage"].status == PASS  # SMBJ33CA (Diodes): 29.5 V <= 33 V
+    assert rows(rep, "D8")["reverse voltage"].status == PASS  # B340A
+    _an, rep = run(tmp_path / "lo", blocks.DIODES, inputs(**{"/V24": (18.0, 24.0, 26.0), "V24": (18.0, 24.0, 26.0)}))
+    assert rows(rep, "D7")["stand-off voltage"].status == PASS
+
+
+def test_g2rl_coil_and_contacts(tmp_path, loaded):
+    _an, rep = run(tmp_path, blocks.RELAY_PUMP, inputs(V24=(18.0, 24.0, 29.5)))
+    r = rows(rep, "K2")
+    assert r["coil voltage"].status == PASS  # 18 V >= 16.8 V must-operate
+    # the coil is the pull-up of Q2's drain
+    assert not any(x.status == FAIL and x.check == "opendrain" and "K_SW_COIL" in x.name for x in rep.rows)
+    _an, rep = run(tmp_path / "lo", blocks.RELAY_PUMP, inputs(V24=(15.0, 24.0, 29.5)))
+    assert rows(rep, "K2")["coil voltage"].status == FAIL

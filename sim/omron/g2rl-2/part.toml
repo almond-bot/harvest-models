@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "omron/g2rl-2"
+name = "G2RL-2 DC24"
+manufacturer = "Omron"
+mpn = ["G2RL-2 DC24", "G2RL-2-DC24", "G2RL-2DC24", "G2RL-2 24VDC"]
+mpns_for = ["G2RL-2 DC24"]
+category = "relay"
+subcategory = "power-relay"
+description = "DPDT PCB power relay, 8 A at 30 VDC, 24 VDC coil (1440 ohm)"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "behavioural"
+has = ["pin data", "configuration checks", "spice (behavioural)"]
+datasheet_url = "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g2rl.pdf"
+datasheet_doc = "Omron J117-E1-17"
+datasheet_revision = "0621"
+vendor_models_note = "Omron publishes no SPICE model of the G2RL."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

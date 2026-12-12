@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "onsemi/bat54s"
+name = "BAT54S"
+manufacturer = "onsemi"
+mpn = ["BAT54SLT*", "SBAT54SLT*", "BAT54SL"]
+mpns_for = ["BAT54SLT1G"]
+category = "diode"
+subcategory = "schottky"
+description = "30 V, 200 mA dual series Schottky diode, SOT-23"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "data sheet fit"
+has = ["pin data", "configuration checks", "spice (diode fit)"]
+datasheet_url = "https://www.onsemi.com/download/data-sheet/pdf/bat54slt1-d.pdf"
+datasheet_doc = "BAT54SLT1/D"
+datasheet_revision = "Rev. 18, May 2021"
+vendor_models_note = "No vendor SPICE model is used or linked: the SPICE diode is fitted to the data sheet."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

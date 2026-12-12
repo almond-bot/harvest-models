@@ -1,0 +1,27 @@
+# harvest-models simulation model (schema: README.md "Simulation models")
+[part]
+id = "onsemi/1n4148ws"
+name = "1N4148WS"
+manufacturer = "onsemi"
+mpn = ["1N4148WS*"]
+mpns_for = ["1N4148WS"]
+category = "diode"
+subcategory = "switching"
+description = "75 V, 150 mA small-signal switching diode, SOD-323F"
+
+[sim]
+kind = "boardsim"
+model = "model.py"
+pins = "pins.py"
+fidelity = "data sheet fit"
+has = ["pin data", "rails", "configuration checks", "spice (diode fit)"]
+datasheet_url = "https://www.onsemi.com/download/data-sheet/pdf/1n4148ws-d.pdf"
+datasheet_doc = "1N4148WS/D"
+datasheet_revision = "Rev. 4, November 2024"
+vendor_models_note = "No vendor SPICE model is used or linked: the SPICE diode is fitted to the data sheet."
+
+[license]
+license = "MIT"
+copyright = "Almond AI, Inc. and harvest-models contributors"
+distribution = "ours"
+text = "Our transcription of facts stated in the manufacturer's data sheet (pins.py) and our model code (model.py). The data sheet is not included; vendor models are linked, never copied."

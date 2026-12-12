@@ -1,7 +1,8 @@
 """Small synthetic designs for the sim model tests: a KiCad netlist written from a table, plus sim/board.toml.
 
 The same shape as circuit-synth's own boardsim tests: each part is (ref, value, address, pins, mpn), and
-``pins`` maps a pin number to a net or to (pin name, net).
+``pins`` maps a pin number to a net (the pin is then named by its number, as KiCad writes it for symbols whose
+pins carry no name) or to (pin name, net).
 """
 
 from __future__ import annotations
@@ -10,7 +11,7 @@ from pathlib import Path
 
 
 def part(ref: str, value: str, address: str, pins: dict, mpn: str = "") -> dict:
-    table = {str(num): (("", p) if isinstance(p, str) else p) for num, p in pins.items()}
+    table = {str(num): ((str(num), p) if isinstance(p, str) else p) for num, p in pins.items()}
     return {"ref": ref, "value": value, "address": address, "pins": table, "mpn": mpn}
 
 

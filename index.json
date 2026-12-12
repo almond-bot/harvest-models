@@ -1,6 +1,6 @@
 {
  "schema": "harvest-models/index@2",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "count": 269,
  "vendors": {
   "damiao": {
@@ -15656,7 +15656,7 @@
    "downloaded": "2026-12-09"
   }
  ],
- "sim_count": 9,
+ "sim_count": 20,
  "sim_models": [
   {
    "id": "abracon/abm8-272-t3",
@@ -15684,6 +15684,222 @@
    "datasheet_url": "https://abracon.com/datasheets/ABM8-272-T3.pdf",
    "datasheet_doc": "Abracon drawing 456603",
    "datasheet_revision": "B, September 16 2024",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "diodes-incorporated/smbj33ca",
+   "path": "sim/diodes-incorporated/smbj33ca",
+   "name": "SMBJ33CA-13-F",
+   "manufacturer": "Diodes Incorporated",
+   "mpn": [
+    "SMBJ33CA-13*",
+    "SMBJ33CA-7*"
+   ],
+   "mpns_for": [
+    "SMBJ33CA-13-F"
+   ],
+   "category": "protection",
+   "subcategory": "tvs",
+   "description": "33 V stand-off, 600 W bidirectional TVS diode, SMB (DO-214AA)",
+   "kind": "boardsim",
+   "fidelity": "data sheet fit",
+   "has": [
+    "pin data",
+    "configuration checks",
+    "spice (diode fit)"
+   ],
+   "model": "sim/diodes-incorporated/smbj33ca/model.py",
+   "pins": "sim/diodes-incorporated/smbj33ca/pins.py",
+   "datasheet_url": "https://www.diodes.com/assets/Datasheets/ds19002.pdf",
+   "datasheet_doc": "DS19002",
+   "datasheet_revision": "Rev. 20 - 2, May 2017",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "littelfuse/smbj26a",
+   "path": "sim/littelfuse/smbj26a",
+   "name": "SMBJ26A",
+   "manufacturer": "Littelfuse",
+   "mpn": [
+    "SMBJ26A",
+    "SMBJ26A-*",
+    "SMBJ26AHE3*"
+   ],
+   "mpns_for": [
+    "SMBJ26A"
+   ],
+   "category": "protection",
+   "subcategory": "tvs",
+   "description": "26 V stand-off, 600 W unidirectional TVS diode, SMB (DO-214AA)",
+   "kind": "boardsim",
+   "fidelity": "data sheet fit",
+   "has": [
+    "pin data",
+    "configuration checks",
+    "spice (diode fit)"
+   ],
+   "model": "sim/littelfuse/smbj26a/model.py",
+   "pins": "sim/littelfuse/smbj26a/pins.py",
+   "datasheet_url": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smbj/smbj26a",
+   "datasheet_doc": "Littelfuse SMBJ series data sheet",
+   "datasheet_revision": "JC.07/04/25 v4",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "littelfuse/smbj33ca",
+   "path": "sim/littelfuse/smbj33ca",
+   "name": "SMBJ33CA",
+   "manufacturer": "Littelfuse",
+   "mpn": [
+    "SMBJ33CA",
+    "SMBJ33CAHE3*",
+    "SMBJ33CA-E3*"
+   ],
+   "mpns_for": [
+    "SMBJ33CA"
+   ],
+   "category": "protection",
+   "subcategory": "tvs",
+   "description": "33 V stand-off, 600 W bidirectional TVS diode, SMB (DO-214AA)",
+   "kind": "boardsim",
+   "fidelity": "data sheet fit",
+   "has": [
+    "pin data",
+    "configuration checks",
+    "spice (diode fit)"
+   ],
+   "model": "sim/littelfuse/smbj33ca/model.py",
+   "pins": "sim/littelfuse/smbj33ca/pins.py",
+   "datasheet_url": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smbj/smbj33ca",
+   "datasheet_doc": "Littelfuse SMBJ series data sheet",
+   "datasheet_revision": "JC.07/04/25 v4",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "littelfuse/smcj30a",
+   "path": "sim/littelfuse/smcj30a",
+   "name": "SMCJ30A",
+   "manufacturer": "Littelfuse",
+   "mpn": [
+    "SMCJ30A",
+    "SMCJ30A-*",
+    "SMCJ30AHE3*"
+   ],
+   "mpns_for": [
+    "SMCJ30A"
+   ],
+   "category": "protection",
+   "subcategory": "tvs",
+   "description": "30 V stand-off, 1500 W unidirectional TVS diode, SMC (DO-214AB)",
+   "kind": "boardsim",
+   "fidelity": "data sheet fit",
+   "has": [
+    "pin data",
+    "configuration checks",
+    "spice (diode fit)"
+   ],
+   "model": "sim/littelfuse/smcj30a/model.py",
+   "pins": "sim/littelfuse/smcj30a/pins.py",
+   "datasheet_url": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smcj/smcj30a",
+   "datasheet_doc": "Littelfuse SMCJ series data sheet",
+   "datasheet_revision": "revised 11/20/15",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "omron/g2rl-2",
+   "path": "sim/omron/g2rl-2",
+   "name": "G2RL-2 DC24",
+   "manufacturer": "Omron",
+   "mpn": [
+    "G2RL-2 DC24",
+    "G2RL-2-DC24",
+    "G2RL-2DC24",
+    "G2RL-2 24VDC"
+   ],
+   "mpns_for": [
+    "G2RL-2 DC24"
+   ],
+   "category": "relay",
+   "subcategory": "power-relay",
+   "description": "DPDT PCB power relay, 8 A at 30 VDC, 24 VDC coil (1440 ohm)",
+   "kind": "boardsim",
+   "fidelity": "behavioural",
+   "has": [
+    "pin data",
+    "configuration checks",
+    "spice (behavioural)"
+   ],
+   "model": "sim/omron/g2rl-2/model.py",
+   "pins": "sim/omron/g2rl-2/pins.py",
+   "datasheet_url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g2rl.pdf",
+   "datasheet_doc": "Omron J117-E1-17",
+   "datasheet_revision": "0621",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "onsemi/1n4148ws",
+   "path": "sim/onsemi/1n4148ws",
+   "name": "1N4148WS",
+   "manufacturer": "onsemi",
+   "mpn": [
+    "1N4148WS*"
+   ],
+   "mpns_for": [
+    "1N4148WS"
+   ],
+   "category": "diode",
+   "subcategory": "switching",
+   "description": "75 V, 150 mA small-signal switching diode, SOD-323F",
+   "kind": "boardsim",
+   "fidelity": "data sheet fit",
+   "has": [
+    "pin data",
+    "rails",
+    "configuration checks",
+    "spice (diode fit)"
+   ],
+   "model": "sim/onsemi/1n4148ws/model.py",
+   "pins": "sim/onsemi/1n4148ws/pins.py",
+   "datasheet_url": "https://www.onsemi.com/download/data-sheet/pdf/1n4148ws-d.pdf",
+   "datasheet_doc": "1N4148WS/D",
+   "datasheet_revision": "Rev. 4, November 2024",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "onsemi/bat54s",
+   "path": "sim/onsemi/bat54s",
+   "name": "BAT54S",
+   "manufacturer": "onsemi",
+   "mpn": [
+    "BAT54SLT*",
+    "SBAT54SLT*",
+    "BAT54SL"
+   ],
+   "mpns_for": [
+    "BAT54SLT1G"
+   ],
+   "category": "diode",
+   "subcategory": "schottky",
+   "description": "30 V, 200 mA dual series Schottky diode, SOT-23",
+   "kind": "boardsim",
+   "fidelity": "data sheet fit",
+   "has": [
+    "pin data",
+    "configuration checks",
+    "spice (diode fit)"
+   ],
+   "model": "sim/onsemi/bat54s/model.py",
+   "pins": "sim/onsemi/bat54s/pins.py",
+   "datasheet_url": "https://www.onsemi.com/download/data-sheet/pdf/bat54slt1-d.pdf",
+   "datasheet_doc": "BAT54SLT1/D",
+   "datasheet_revision": "Rev. 18, May 2021",
    "vendor_models": [],
    "license": "MIT"
   },
@@ -15862,6 +16078,36 @@
    "license": "MIT"
   },
   {
+   "id": "texas-instruments/lmr50410",
+   "path": "sim/texas-instruments/lmr50410",
+   "name": "LMR50410-Q1",
+   "manufacturer": "Texas Instruments",
+   "mpn": [
+    "LMR50410*"
+   ],
+   "mpns_for": [
+    "LMR50410Y3FQDBVRQ1"
+   ],
+   "category": "power",
+   "subcategory": "buck",
+   "description": "4 V to 36 V, 1 A synchronous buck converter, 2.1 MHz, adjustable or fixed 3.3 V / 5 V, SOT-23-6",
+   "kind": "boardsim",
+   "fidelity": "averaged",
+   "has": [
+    "pin data",
+    "rails",
+    "configuration checks",
+    "spice (averaged)"
+   ],
+   "model": "sim/texas-instruments/lmr50410/model.py",
+   "pins": "sim/texas-instruments/lmr50410/pins.py",
+   "datasheet_url": "https://www.ti.com/lit/ds/symlink/lmr50410-q1.pdf",
+   "datasheet_doc": "SLUSDW4A",
+   "datasheet_revision": "A, November 2020",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
    "id": "texas-instruments/lmr51430",
    "path": "sim/texas-instruments/lmr51430",
    "name": "LMR51430",
@@ -15976,6 +16222,96 @@
      "distribution": "link-only"
     }
    ],
+   "license": "MIT"
+  },
+  {
+   "id": "toshiba/tlp172am",
+   "path": "sim/toshiba/tlp172am",
+   "name": "TLP172AM",
+   "manufacturer": "Toshiba",
+   "mpn": [
+    "TLP172AM*"
+   ],
+   "mpns_for": [
+    "TLP172AM(TPR,E"
+   ],
+   "category": "relay",
+   "subcategory": "solid-state-relay",
+   "description": "photorelay, 1 Form A, 60 V, 0.5 A, 4-pin SO6",
+   "kind": "boardsim",
+   "fidelity": "behavioural",
+   "has": [
+    "pin data",
+    "configuration checks",
+    "spice (behavioural)"
+   ],
+   "model": "sim/toshiba/tlp172am/model.py",
+   "pins": "sim/toshiba/tlp172am/pins.py",
+   "datasheet_url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/isolators-solid-state-relays/photorelay-mosfet-output/detail.TLP172AM.html",
+   "datasheet_doc": "TLP172AM data sheet",
+   "datasheet_revision": "Rev. 11.0.A, 2026-04-07",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "vishay/b340a",
+   "path": "sim/vishay/b340a",
+   "name": "B340A",
+   "manufacturer": "Vishay",
+   "mpn": [
+    "B340A",
+    "B340A-E3*",
+    "B340A-M3*",
+    "B340AHE3*"
+   ],
+   "mpns_for": [
+    "B340A-E3/61T"
+   ],
+   "category": "diode",
+   "subcategory": "schottky",
+   "description": "40 V, 3 A Schottky rectifier, SMA (DO-214AC)",
+   "kind": "boardsim",
+   "fidelity": "data sheet fit",
+   "has": [
+    "pin data",
+    "rails",
+    "configuration checks",
+    "spice (diode fit)"
+   ],
+   "model": "sim/vishay/b340a/model.py",
+   "pins": "sim/vishay/b340a/pins.py",
+   "datasheet_url": "https://www.vishay.com/doc?88896",
+   "datasheet_doc": "Vishay 88896",
+   "datasheet_revision": "08-Mar-2021",
+   "vendor_models": [],
+   "license": "MIT"
+  },
+  {
+   "id": "wiznet/w5500",
+   "path": "sim/wiznet/w5500",
+   "name": "W5500",
+   "manufacturer": "WIZnet",
+   "mpn": [
+    "W5500*"
+   ],
+   "mpns_for": [
+    "W5500"
+   ],
+   "category": "interface",
+   "subcategory": "ethernet",
+   "description": "hardwired TCP/IP Ethernet controller, 10/100 PHY, SPI, LQFP-48",
+   "kind": "boardsim",
+   "fidelity": "pin data",
+   "has": [
+    "pin data",
+    "configuration checks"
+   ],
+   "model": "sim/wiznet/w5500/model.py",
+   "pins": "sim/wiznet/w5500/pins.py",
+   "datasheet_url": "https://docs.wiznet.io/img/products/w5500/W5500_ds_v110e.pdf",
+   "datasheet_doc": "W5500 Datasheet",
+   "datasheet_revision": "Version 1.1.0",
+   "vendor_models": [],
    "license": "MIT"
   }
  ]

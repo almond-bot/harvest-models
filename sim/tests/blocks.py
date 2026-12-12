@@ -1,6 +1,6 @@
 """Blocks of the circuits-py designs as tables: each model is tested on the netlist it will meet.
 
-Copied from the KiCad netlists of ~/circuits-py/designs (jelly_legs, axol_hub, almond_safety) with the
+Copied from the KiCad netlists of ~/circuits-py/designs (jelly_legs, axol_hub, almond_safety, almond_can_hub) with the
 part references, value texts, part numbers and pin names as the schematic generator wrote them. The
 AQY212 block is synthetic (a resistor-driven LED) so that its LED current check has something to compute.
 """
@@ -105,5 +105,55 @@ SSR = [
     part("R1", "150Ω ±1% 100mW", "ssr.r_led", {"1": "V5V", "2": "LED_A"}, mpn="RC0603FR-07150RL"),
     part("U1", "AQY212GSX", "ssr.relay", {"1": ("1", "LED_A"), "2": ("2", "GND"), "3": ("3", "V24"), "4": ("4", "LOAD")}, mpn="AQY212GSX"),
     part("R2", "2.4kΩ ±1% 250mW", "ssr.r_load", {"1": "LOAD", "2": "GND"}, mpn="RC1206FR-072K4L"),
+]
+# almond_can_hub: LMR50410Y3F 5 V -> 3.3 V (fixed output), EN tied to VIN
+BUCK_3V3 = [
+    part('U2', 'LMR50410Y3FQDBVRQ1', 'buck_3v3.regulator', {'1': ('CB', '/buck_3v3/CB'), '2': ('GND', 'GND'), '3': ('FB', 'V3V3'), '4': ('EN', 'V5V'), '5': ('VIN', 'V5V'), '6': ('SW', '/buck_3v3/SW')}, mpn='LMR50410Y3FQDBVRQ1'),
+    part('C7', '100nF ±10% 50V X7R', 'buck_3v3.c_boot', {'1': '/buck_3v3/CB', '2': '/buck_3v3/SW'}, mpn='CC0603KRX7R9BB104'),
+    part('C8', '2.2µF ±10% 50V X7R', 'buck_3v3.c_in_1', {'1': 'V5V', '2': 'GND'}, mpn='UMK212BB7225KG-T'),
+    part('C9', '100nF ±10% 50V X7R', 'buck_3v3.c_in_2', {'1': 'V5V', '2': 'GND'}, mpn='CC0603KRX7R9BB104'),
+    part('C10', '22µF ±20% 10V X7S', 'buck_3v3.c_out', {'1': 'V3V3', '2': 'GND'}, mpn='GMC21X7S226M10NT'),
+    part('L2', '3.3uH', 'buck_3v3.inductor', {'1': '/buck_3v3/SW', '2': 'V3V3'}, mpn='SDCL1V4030-3R3M-R'),
+]
+
+# almond_can_hub: W5500 bias parts (EXRES1, TOCAP, 1V2O) and the RSTn RC
+ETHERNET = [
+    part('U3', 'W5500', 'eth.phy', {'1': ('TXN', '/eth/ETH_TXN_C'), '2': ('TXP', '/eth/ETH_TXP_C'), '3': ('AGND', 'GND'), '4': ('AVDD', '/eth/V3V3A'), '5': ('RXN', '/eth/ETH_RXN_C'), '6': ('RXP', '/eth/ETH_RXP_C'), '7': ('DNC', 'unconnected-(U3-DNC-Pad7)'), '8': ('AVDD', '/eth/V3V3A'), '9': ('AGND', 'GND'), '10': ('EXRES1', '/eth/EXRES1'), '11': ('AVDD', '/eth/V3V3A'), '12': ('NC', 'unconnected-(U3-NC-Pad12)'), '13': ('NC', 'unconnected-(U3-NC-Pad13)'), '14': ('AGND', 'GND'), '15': ('AVDD', '/eth/V3V3A'), '16': ('AGND', 'GND'), '17': ('AVDD', '/eth/V3V3A'), '18': ('VBG', 'unconnected-(U3-VBG-Pad18)'), '19': ('AGND', 'GND'), '20': ('TOCAP', '/eth/TOCAP'), '21': ('AVDD', '/eth/V3V3A'), '22': ('1V2O', '/eth/1V2O'), '23': ('RSVD', 'GND'), '24': ('SPDLED', 'unconnected-(U3-SPDLED-Pad24)'), '25': ('LINKLED', '/eth/ETH_LINKLED'), '26': ('DUPLED', 'unconnected-(U3-DUPLED-Pad26)'), '27': ('ACTLED', '/eth/ETH_ACTLED'), '28': ('VDD', 'V3V3'), '29': ('GND', 'GND'), '30': ('XI/CLKIN', '/eth/ETH_XI'), '31': ('XO', '/eth/ETH_XO'), '32': ('SCSn', 'ETH_CS_N'), '33': ('SCLK', 'ETH_SCK'), '34': ('MISO', 'ETH_MISO'), '35': ('MOSI', 'ETH_MOSI'), '36': ('INTn', 'ETH_INT_N'), '37': ('RSTn', 'ETH_RST_N'), '38': ('RSVD', 'GND'), '39': ('RSVD', 'GND'), '40': ('RSVD', 'GND'), '41': ('RSVD', 'GND'), '42': ('RSVD', 'GND'), '43': ('PMODE2', 'V3V3'), '44': ('PMODE1', 'V3V3'), '45': ('PMODE0', 'V3V3'), '46': ('NC', 'unconnected-(U3-NC-Pad46)'), '47': ('NC', 'unconnected-(U3-NC-Pad47)'), '48': ('AGND', 'GND')}, mpn='W5500'),
+    part('R6', '12.4kΩ ±1% 100mW', 'eth.r_exres', {'1': '/eth/EXRES1', '2': 'GND'}, mpn='ERJ-3EKF1242V'),
+    part('C24', '4.7µF ±10% 16V X5R', 'eth.c_tocap', {'1': '/eth/TOCAP', '2': 'GND'}, mpn='EMK107ABJ475KA-T'),
+    part('C25', '10nF ±10% 50V X7R', 'eth.c_1v2', {'1': '/eth/1V2O', '2': 'GND'}, mpn='CC0603KRX7R9BB103'),
+    part('R9', '10kΩ ±1% 100mW', 'eth.rst_pu', {'1': 'ETH_RST_N', '2': 'V3V3'}, mpn='ERJ-3EKF1002V'),
+    part('C28', '100nF ±10% 50V X7R', 'eth.c_rst', {'1': 'ETH_RST_N', '2': 'GND'}, mpn='CC0603KRX7R9BB104'),
+]
+
+# almond_can_hub: TLP172AM CAN termination switch, LED from V3V3 through 330 ohm into a BSS138P
+TERMINATION = [
+    part('U14', 'TLP172AM', 'can_0_term_relay', {'1': '/CAN0_TERM_LED_A', '3': '/CAN0_TERM_LED_K', '4': 'CAN0_TERM', '6': 'CAN0_L'}, mpn='TLP172AM(TPR,E'),
+    part('R49', '330Ω ±1% 100mW', 'can_0_term_led_res', {'1': 'V3V3', '2': '/CAN0_TERM_LED_A'}, mpn='ERJ-3EKF3300V'),
+    part('Q3', 'BSS138P', 'can_0_term_fet', {'1': ('G', 'CAN0_TERM_EN'), '2': ('S', 'GND'), '3': ('D', '/CAN0_TERM_LED_K')}, mpn='BSS138P,215'),
+    part('R50', '10kΩ ±1% 100mW', 'can_0_term_pulldown', {'1': 'CAN0_TERM_EN', '2': 'GND'}, mpn='ERJ-3EKF1002V'),
+    part('R20', '120Ω ±1% 100mW', 'can_0_term_res.r', {'1': 'CAN0_H', '2': 'CAN0_TERM'}, mpn='ERJ-3EKF1200V'),
+]
+
+# almond_can_hub / almond_safety / jelly_legs: the TVS and Schottky diodes on the 24 V inputs and outputs
+DIODES = [
+    part('D7', 'SMBJ26A', 'tvs_24v', {'1': ('K', '/V24'), '2': ('A', 'GND')}, mpn='SMBJ26A'),
+    part('D8', 'B340A', 'd_24v', {'1': ('K', 'V24_HUB'), '2': ('A', '/V24')}, mpn='B340A-E3/61T'),
+    part('D5', 'SMCJ30A', 'tvs_v24', {'1': ('K', 'V24'), '2': ('A', 'GND')}, mpn='SMCJ30A'),
+    part('D12', 'SMBJ33CA', 'tvs_out', {'1': '/ESTOP_OUT', '2': 'GND'}, mpn='SMBJ33CA-13-F'),
+    part('D18', 'SMBJ33CA', 'm1_out_tvs', {'1': 'M1_OUT1', '2': 'M1_OUT2'}, mpn='SMBJ33CA'),
+    part('R1', '1kΩ ±1% 100mW', 'load', {'1': '/ESTOP_OUT', '2': 'V24'}, mpn='RC0603FR-071KL'),
+]
+
+# almond_safety: K2 (G2RL-2 24 V) switched by Q2 BSS138P, whose gate is held up by the BAT54S charge pump from a GPIO
+RELAY_PUMP = [
+    part('K2', 'G2RL-2 DC24', 'k_sw', {'1': 'V24', '2': 'unconnected-(K2-Pad2)', '3': '/ESTOP_OK', '4': '/SEAL_FEED', '5': '/ESTOP_OUT', '6': '/LATCHED_OUT', '7': 'unconnected-(K2-Pad7)', '8': '/K_SW_COIL'}, mpn='G2RL-2 DC24'),
+    part('D9', '1N4148WS', 'k_sw_flyback', {'1': ('C', 'V24'), '2': ('A', '/K_SW_COIL')}, mpn='1N4148WS'),
+    part('Q2', 'BSS138P', 'k_sw_driver', {'1': ('G', '/SW_EN_GATE'), '2': ('S', 'GND'), '3': ('D', '/K_SW_COIL')}, mpn='BSS138P,215'),
+    part('D10', 'BAT54S', 'sw_en_pump_diodes', {'1': ('A', 'GND'), '2': ('C', '/SW_EN_GATE'), '3': ('A/C', '/SW_EN_X')}, mpn='BAT54SLT1G'),
+    part('R12', '100Ω ±1% 100mW', 'sw_en_pump_res', {'1': 'SW_EN_PUMP', '2': '/SW_EN_DRIVE'}, mpn='ERJ-3EKF1000V'),
+    part('R13', '100kΩ ±1% 100mW', 'sw_en_gate_res', {'1': '/SW_EN_GATE', '2': 'GND'}, mpn='RMCF0603FT100K'),
+    part('C30', '100nF ±10% 50V X7R', 'sw_en_pump_cap', {'1': '/SW_EN_DRIVE', '2': '/SW_EN_X'}, mpn='CC0603KRX7R9BB104'),
+    part('C31', '100nF ±10% 50V X7R', 'sw_en_gate_cap', {'1': '/SW_EN_GATE', '2': 'GND'}, mpn='CC0603KRX7R9BB104'),
 ]
 # fmt: on
